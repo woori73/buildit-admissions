@@ -28,6 +28,7 @@ ROOT = os.path.normpath(os.path.join(HERE, "..", ".."))
 REVIEW_GLOB = os.path.join(ROOT, "data", "youtube", "review", "*.csv")
 VIDEOS = os.path.join(ROOT, "data", "youtube", "videos.json")
 OUT = os.path.join(ROOT, "data", "youtube", "expert_tips.json")
+APPROVALS = os.path.join(ROOT, "data", "youtube", "review", "approvals.json")
 
 VERDICTS = {"맞음": "CONFIRMED", "일부 맞음": "PARTLY", "말하지 않음": "NOT_SAID", "확인 못함": "UNCHECKED"}
 TRUST = {"공식과 맞음": "CONSISTENT_WITH_OFFICIAL", "공식과 다름": "CONFLICTS_OFFICIAL",
@@ -83,7 +84,18 @@ def read_rows(paths: list[str]) -> list[dict]:
     return rows
 
 
-def build(rows: list[dict], videos: dict) -> dict:
+def apply_approvals(tips: list[dict], approvals: list[dict]) -> None:
+    """승인 기록(scope=ALL_CANDIDATES)에 든 파일의 후보 노하우를 APPROVED로 바꾼다. 중복·보류는 그대로 둔다."""
+    for appr in approvals:
+        if appr.get("scope") != "ALL_CANDIDATES":
+            raise ValueError("unknown approval scope: %r" % appr.get("scope"))
+        for tip in tips:
+            if tip["source_file"] in appr["source_files"] and not tip["duplicate_of"] and not tip["hold_reason"]:
+                tip["review_status"] = "APPROVED"
+                tip["approved"] = {"date": appr["date"], "by": appr["by"]}
+
+
+def build(rows: list[dict], videos: dict, approvals: list[dict] | None = None) -> dict:
     checks, tips, by_slot = [], [], {}
     seq: dict[str, int] = {}
     for row in rows:
@@ -116,20 +128,26 @@ def build(rows: list[dict], videos: dict) -> dict:
         tip["hold_reason"] = hold_reason(tip)
         tip["caution"] = caution(tip)
         tips.append(tip)
+    apply_approvals(tips, approvals or [])
     candidates = [t for t in tips if not t["duplicate_of"] and not t["hold_reason"]]
     return {"schema_version": 1, "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
             "source": "사람이 영상 자막을 직접 보고 정리(뮤즈, 2026-12-01). 자막 원문은 저장하지 않음.",
             "usage_rule": "review_status가 APPROVED인 노하우만 상담 자료에 넣는다. 답할 때는 채널·영상 출처와 함께 '전문가 의견'으로 쓰고, 예측은 예측이라고 밝힌다.",
             "counts": {"videos": len({r["video_id"] for r in rows}), "checks": len(checks), "tips": len(tips),
                        "duplicates": sum(1 for t in tips if t["duplicate_of"]),
-                       "held": sum(1 for t in tips if t["hold_reason"]), "approval_candidates": len(candidates)},
+                       "held": sum(1 for t in tips if t["hold_reason"]), "approval_candidates": len(candidates),
+                       "approved": sum(1 for t in tips if t["review_status"] == "APPROVED")},
             "checks": checks, "tips": tips}
 
 
 def main():
     with open(VIDEOS, encoding="utf-8") as handle:
         videos = {v["video_id"]: v for v in json.load(handle)["videos"]}
-    data = build(read_rows(glob.glob(REVIEW_GLOB)), videos)
+    approvals = []
+    if os.path.exists(APPROVALS):
+        with open(APPROVALS, encoding="utf-8") as handle:
+            approvals = json.load(handle)["approvals"]
+    data = build(read_rows(glob.glob(REVIEW_GLOB)), videos, approvals)
     with open(OUT, "w", encoding="utf-8") as handle:
         json.dump(data, handle, ensure_ascii=False, indent=1)
         handle.write("\n")
