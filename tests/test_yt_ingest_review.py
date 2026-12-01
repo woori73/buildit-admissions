@@ -104,3 +104,27 @@ def test_given_guarantee_wording_in_reason_when_built_then_caution_but_still_can
 
     # then
     assert tip["caution"] and tip["hold_reason"] is None
+
+
+def test_given_owner_exclusion_when_approved_then_excluded_tip_held_and_rest_approved():
+    # given
+    rows = [row(77, "A", "노하우", "환산", "2:49", "환산표는 여유 있게 본다"),
+            row(77, "A", "노하우", "티어", "10:03", "학교 등급별 내신 가치")]
+    appr = [{"date": "2026-12-01", "by": "원장", "scope": "ALL_CANDIDATES", "source_files": ["t.csv"],
+             "exclude": {"YT-T-A-02": "학교 등급 기준"}}]
+
+    # when
+    tips = ing.build(rows, VIDEOS, appr)["tips"]
+
+    # then
+    assert tips[0]["review_status"] == "APPROVED"
+    assert tips[1]["review_status"] == "PENDING_OWNER_REVIEW" and tips[1]["hold_reason"].startswith("원장 제외")
+
+
+def test_given_unknown_exclusion_id_when_approved_then_error():
+    # given
+    appr = [{"date": "d", "by": "원장", "scope": "ALL_CANDIDATES", "source_files": ["t.csv"], "exclude": {"없음": "x"}}]
+
+    # when / then
+    with pytest.raises(ValueError):
+        ing.build([row(1, "A", "노하우", "N1", "1:00", "가")], VIDEOS, appr)

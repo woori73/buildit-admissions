@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-01T13:06:54Z",
+ "generated_at": "2026-12-01T13:11:42Z",
  "source": "사람이 영상 자막을 직접 보고 정리(뮤즈, 2026-12-01). 자막 원문은 저장하지 않음.",
  "usage_rule": "review_status가 APPROVED인 노하우만 상담 자료에 넣는다. 답할 때는 채널·영상 출처와 함께 '전문가 의견'으로 쓰고, 예측은 예측이라고 밝힌다.",
  "counts": {
@@ -8,9 +8,9 @@
   "checks": 69,
   "tips": 268,
   "duplicates": 4,
-  "held": 1,
-  "approval_candidates": 263,
-  "approved": 249
+  "held": 3,
+  "approval_candidates": 261,
+  "approved": 261
  },
  "checks": [
   {
@@ -8331,10 +8331,14 @@
    "academic_year": "2028+",
    "reviewer": "muse",
    "source_file": "muse_2026-12-01_batch5.csv",
-   "review_status": "PENDING_OWNER_REVIEW",
+   "review_status": "APPROVED",
    "duplicate_of": null,
    "hold_reason": null,
-   "caution": null
+   "caution": null,
+   "approved": {
+    "date": "2026-12-01",
+    "by": "원장"
+   }
   },
   {
    "id": "YT-T-Cjwcqf_08MM-02",
@@ -8357,10 +8361,14 @@
    "academic_year": "2028+",
    "reviewer": "muse",
    "source_file": "muse_2026-12-01_batch5.csv",
-   "review_status": "PENDING_OWNER_REVIEW",
+   "review_status": "APPROVED",
    "duplicate_of": null,
    "hold_reason": null,
-   "caution": null
+   "caution": null,
+   "approved": {
+    "date": "2026-12-01",
+    "by": "원장"
+   }
   },
   {
    "id": "YT-T-Cjwcqf_08MM-03",
@@ -8383,10 +8391,14 @@
    "academic_year": "2028+",
    "reviewer": "muse",
    "source_file": "muse_2026-12-01_batch5.csv",
-   "review_status": "PENDING_OWNER_REVIEW",
+   "review_status": "APPROVED",
    "duplicate_of": null,
    "hold_reason": null,
-   "caution": null
+   "caution": null,
+   "approved": {
+    "date": "2026-12-01",
+    "by": "원장"
+   }
   },
   {
    "id": "YT-T-Cjwcqf_08MM-04",
@@ -8409,10 +8421,14 @@
    "academic_year": "2028+",
    "reviewer": "muse",
    "source_file": "muse_2026-12-01_batch5.csv",
-   "review_status": "PENDING_OWNER_REVIEW",
+   "review_status": "APPROVED",
    "duplicate_of": null,
    "hold_reason": null,
-   "caution": null
+   "caution": null,
+   "approved": {
+    "date": "2026-12-01",
+    "by": "원장"
+   }
   },
   {
    "id": "YT-T-Cjwcqf_08MM-05",
@@ -8435,10 +8451,14 @@
    "academic_year": "2028+",
    "reviewer": "muse",
    "source_file": "muse_2026-12-01_batch5.csv",
-   "review_status": "PENDING_OWNER_REVIEW",
+   "review_status": "APPROVED",
    "duplicate_of": null,
    "hold_reason": null,
-   "caution": null
+   "caution": null,
+   "approved": {
+    "date": "2026-12-01",
+    "by": "원장"
+   }
   },
   {
    "id": "YT-T-Cjwcqf_08MM-06",
@@ -8461,10 +8481,14 @@
    "academic_year": "2028+",
    "reviewer": "muse",
    "source_file": "muse_2026-12-01_batch5.csv",
-   "review_status": "PENDING_OWNER_REVIEW",
+   "review_status": "APPROVED",
    "duplicate_of": null,
    "hold_reason": null,
-   "caution": null
+   "caution": null,
+   "approved": {
+    "date": "2026-12-01",
+    "by": "원장"
+   }
   },
   {
    "id": "YT-T-ZMqfXuUZrGY-01",
@@ -8487,10 +8511,14 @@
    "academic_year": "2028+",
    "reviewer": "muse",
    "source_file": "muse_2026-12-01_batch5.csv",
-   "review_status": "PENDING_OWNER_REVIEW",
+   "review_status": "APPROVED",
    "duplicate_of": null,
    "hold_reason": null,
-   "caution": null
+   "caution": null,
+   "approved": {
+    "date": "2026-12-01",
+    "by": "원장"
+   }
   },
   {
    "id": "YT-T-ZMqfXuUZrGY-02",
@@ -8513,10 +8541,14 @@
    "academic_year": "2028+",
    "reviewer": "muse",
    "source_file": "muse_2026-12-01_batch5.csv",
-   "review_status": "PENDING_OWNER_REVIEW",
+   "review_status": "APPROVED",
    "duplicate_of": null,
    "hold_reason": null,
-   "caution": null
+   "caution": null,
+   "approved": {
+    "date": "2026-12-01",
+    "by": "원장"
+   }
   },
   {
    "id": "YT-T-ZMqfXuUZrGY-03",
@@ -8539,10 +8571,14 @@
    "academic_year": "2028+",
    "reviewer": "muse",
    "source_file": "muse_2026-12-01_batch5.csv",
-   "review_status": "PENDING_OWNER_REVIEW",
+   "review_status": "APPROVED",
    "duplicate_of": null,
    "hold_reason": null,
-   "caution": null
+   "caution": null,
+   "approved": {
+    "date": "2026-12-01",
+    "by": "원장"
+   }
   },
   {
    "id": "YT-T-ZMqfXuUZrGY-04",
@@ -8567,7 +8603,7 @@
    "source_file": "muse_2026-12-01_batch5.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null,
+   "hold_reason": "원장 제외: 학교를 등급(S~D급)으로 나눈 기준에 기댄 내용",
    "caution": null
   },
   {
@@ -8591,10 +8627,14 @@
    "academic_year": "2028+",
    "reviewer": "muse",
    "source_file": "muse_2026-12-01_batch5.csv",
-   "review_status": "PENDING_OWNER_REVIEW",
+   "review_status": "APPROVED",
    "duplicate_of": null,
    "hold_reason": null,
-   "caution": null
+   "caution": null,
+   "approved": {
+    "date": "2026-12-01",
+    "by": "원장"
+   }
   },
   {
    "id": "YT-T-ZMqfXuUZrGY-06",
@@ -8617,10 +8657,14 @@
    "academic_year": "2028+",
    "reviewer": "muse",
    "source_file": "muse_2026-12-01_batch5.csv",
-   "review_status": "PENDING_OWNER_REVIEW",
+   "review_status": "APPROVED",
    "duplicate_of": null,
    "hold_reason": null,
-   "caution": null
+   "caution": null,
+   "approved": {
+    "date": "2026-12-01",
+    "by": "원장"
+   }
   },
   {
    "id": "YT-T-ZMqfXuUZrGY-07",
@@ -8645,7 +8689,7 @@
    "source_file": "muse_2026-12-01_batch5.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null,
+   "hold_reason": "원장 제외: 학교를 등급(S~D급)으로 나눈 기준에 기댄 내용",
    "caution": null
   },
   {
@@ -8669,10 +8713,14 @@
    "academic_year": "2028+",
    "reviewer": "muse",
    "source_file": "muse_2026-12-01_batch5.csv",
-   "review_status": "PENDING_OWNER_REVIEW",
+   "review_status": "APPROVED",
    "duplicate_of": null,
    "hold_reason": null,
-   "caution": null
+   "caution": null,
+   "approved": {
+    "date": "2026-12-01",
+    "by": "원장"
+   }
   }
  ]
 }
