@@ -1,0 +1,106 @@
+"""사람이 다시 본 유튜브 정리표 반영(yt_ingest_review) 검사 — given/when/then."""
+import os
+import sys
+
+import pytest
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "..", "scripts", "youtube"))
+
+import yt_ingest_review as ing  # noqa: E402
+
+VIDEOS = {vid: {"video_id": vid, "url": "https://www.youtube.com/watch?v=" + vid, "channel": "EBS",
+                "reliability_tier": "TIER_1", "presenter": "", "published_at": "2026-05-05"} for vid in ("A", "B")}
+
+
+def row(no, vid, kind, item, at, text, trust="공식과 맞음", also="", verdict="", reason="근거"):
+    return {"영상번호": str(no), "video_id": vid, "구분": kind, "항목": item, "시각": at, "내용": text,
+            "근거·이유": reason, "대상 학년·상황": "현 고2 이하", "신뢰도": trust, "같은 말 한 영상": also,
+            "판정": verdict, "_file": "t.csv"}
+
+
+def test_given_verdict_with_note_when_coded_then_note_is_ignored():
+    # given / when / then
+    assert ing.verdict_code("일부 맞음(기하 삭제)") == "PARTLY"
+    assert ing.verdict_code("확인 못함(자막 없음)") == "UNCHECKED"
+    assert ing.verdict_code("맞음") == "CONFIRMED"
+
+
+def test_given_mixed_trust_label_when_coded_then_both_kept():
+    # given
+    label = "공식과 맞음(전형 구조) / 예측(지원 성향 조언)"
+
+    # when
+    codes = ing.trust_codes(label)
+
+    # then
+    assert codes == ["CONSISTENT_WITH_OFFICIAL", "PREDICTION"]
+
+
+def test_given_unknown_trust_label_when_coded_then_error():
+    # given / when / then
+    with pytest.raises(ValueError):
+        ing.trust_codes("아마도")
+
+
+def test_given_same_talk_reuploaded_when_built_then_second_is_duplicate():
+    # given: 두 영상이 서로를 '같은 말 한 영상'으로 적었고 시각이 같다
+    rows = [row(5, "A", "노하우", "N1", "7:29", "유리한 반영식 대학 지원", also="4"),
+            row(4, "B", "노하우", "다른 문장", "7:29", "본인에게 유리한 환산식 대학을 노린다", also="5")]
+
+    # when
+    data = ing.build(rows, VIDEOS)
+
+    # then
+    assert data["tips"][1]["duplicate_of"] == data["tips"][0]["id"]
+    assert data["counts"]["approval_candidates"] == 1
+
+
+def test_given_same_time_without_cross_reference_when_built_then_not_duplicate():
+    # given
+    rows = [row(5, "A", "노하우", "N1", "7:29", "가"), row(4, "B", "노하우", "N1", "7:29", "나")]
+
+    # when
+    data = ing.build(rows, VIDEOS)
+
+    # then
+    assert all(t["duplicate_of"] is None for t in data["tips"])
+
+
+def test_given_disparaging_personal_opinion_when_built_then_held():
+    # given
+    rows = [row(11, "A", "노하우", "성적", "32:31", "결국 성적이다", trust="개인 의견", reason="고교학점제는 거짓말이라고 함")]
+
+    # when
+    tip = ing.build(rows, VIDEOS)["tips"][0]
+
+    # then
+    assert tip["hold_reason"] and tip["review_status"] == "PENDING_OWNER_REVIEW"
+
+
+def test_given_existing_item_unchecked_when_built_then_no_said_text():
+    # given
+    rows = [row(1, "A", "기존", "YT-A127", "확인 못함", "확인 못함(자막 없음)", verdict="확인 못함(자막 없음)")]
+
+    # when
+    check = ing.build(rows, VIDEOS)["checks"][0]
+
+    # then
+    assert check["verdict"] == "UNCHECKED" and check["said"] is None and check["at"] is None
+
+
+def test_given_unknown_video_when_built_then_error():
+    # given / when / then
+    with pytest.raises(ValueError):
+        ing.build([row(1, "Z", "노하우", "N1", "1:00", "가")], VIDEOS)
+
+
+def test_given_guarantee_wording_in_reason_when_built_then_caution_but_still_candidate():
+    # given
+    rows = [row(12, "A", "노하우", "최저", "1:01", "목표별 수능 최저 그룹을 기준으로 삼기", reason="4합8이면 중앙대 이상은 보장된다고 설명")]
+
+    # when
+    tip = ing.build(rows, VIDEOS)["tips"][0]
+
+    # then
+    assert tip["caution"] and tip["hold_reason"] is None

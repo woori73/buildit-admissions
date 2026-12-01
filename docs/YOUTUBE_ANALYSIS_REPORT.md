@@ -127,3 +127,15 @@
 5. `verification_status != APPROVED` 데이터는 운영 상담 검색에 자동 반영하지 않음(§8).
 6. `evidence_basis=INFERRED_*`(119건)·`speech_verified=false` 항목은 전문가의 확정 발언으로 인용하지 말고 '설명란·챕터 라벨 기반 복원'임을 함께 표기.
 7. 원문 URL이 없는 항목은 `NEEDS_OFFICIAL_DOC`/`UNSUPPORTED`이므로 "공식 확인 완료"로 말하지 않음.
+
+---
+
+## 2026-12-01 자막 직접 확인(뮤즈 1~3차)
+
+- 원본 표: `data/youtube/review/muse_2026-12-01_batch{1,2,3}.csv` → `python3 scripts/youtube/yt_ingest_review.py` → `data/youtube/expert_tips.json`
+- 영상 30개(요청서 번호 1~5, 11, 12, 16~24, 40~47, 53~58). 나머지 48개는 이후 반영.
+- 기존 항목 대조 56건: 맞음 29 · 일부 맞음 24 · 말하지 않음 1(YT-A107) · 확인 못함 2(자막 없음). `analyses.json`은 그대로 두고 대조 결과만 `checks`에 둔다.
+- 새 노하우 191건(섞인 표시는 둘 다 셈): 공식과 맞음 86 · 개인 의견 67 · 예측 43. 같은 강의 재업로드(EBS뉴스·EBSi) 중복 4건, 제도를 깎아내리는 개인 의견 1건은 승인 후보에서 뺀다 → 승인 후보 186건.
+- 합격 보장 표현이 든 노하우는 `caution`을 붙인다(1건). 답에서 그 표현은 옮기지 않는다.
+- 모든 노하우는 `PENDING_OWNER_REVIEW`. 원장 승인 뒤에만 상담 자료(seed)에 넣는다.
+- 2026-12-01 원장 승인: 1~3차 후보 186건 전부(`data/youtube/review/approvals.json`). `python3 scripts/build_youtube_expert_seed.py` → `data/seed/youtube_expert_2028/ipsi_seed_youtube_expert_2028.json`(youtube_knowledge 186건, 2028). 운영 반영: load/seed → activate-all(2028) → knowledge/reindex.
