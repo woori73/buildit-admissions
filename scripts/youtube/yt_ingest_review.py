@@ -85,10 +85,16 @@ def read_rows(paths: list[str]) -> list[dict]:
 
 
 def apply_approvals(tips: list[dict], approvals: list[dict]) -> None:
-    """승인 기록(scope=ALL_CANDIDATES)에 든 파일의 후보 노하우를 APPROVED로 바꾼다. 중복·보류는 그대로 둔다."""
+    """승인 기록(scope=ALL_CANDIDATES)에 든 파일의 후보 노하우를 APPROVED로 바꾼다. 중복·보류는 그대로 둔다.
+    승인 기록의 exclude({노하우 id: 사유})에 적힌 노하우는 원장이 뺀 것으로 보고 hold_reason을 붙인다."""
+    known = {t["id"] for t in tips}
     for appr in approvals:
         if appr.get("scope") != "ALL_CANDIDATES":
             raise ValueError("unknown approval scope: %r" % appr.get("scope"))
+        for tip_id, reason in (appr.get("exclude") or {}).items():
+            if tip_id not in known:
+                raise ValueError("exclude id not found: %s" % tip_id)
+            next(t for t in tips if t["id"] == tip_id)["hold_reason"] = "원장 제외: " + reason
         for tip in tips:
             if tip["source_file"] in appr["source_files"] and not tip["duplicate_of"] and not tip["hold_reason"]:
                 tip["review_status"] = "APPROVED"
