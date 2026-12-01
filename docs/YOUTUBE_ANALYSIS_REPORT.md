@@ -127,3 +127,13 @@
 5. `verification_status != APPROVED` 데이터는 운영 상담 검색에 자동 반영하지 않음(§8).
 6. `evidence_basis=INFERRED_*`(119건)·`speech_verified=false` 항목은 전문가의 확정 발언으로 인용하지 말고 '설명란·챕터 라벨 기반 복원'임을 함께 표기.
 7. 원문 URL이 없는 항목은 `NEEDS_OFFICIAL_DOC`/`UNSUPPORTED`이므로 "공식 확인 완료"로 말하지 않음.
+
+---
+
+## 2026-12-01 자막 직접 확인(뮤즈 1·2차)
+
+- 원본 표: `data/youtube/review/muse_2026-12-01_batch{1,2}.csv` → `python3 scripts/youtube/yt_ingest_review.py` → `data/youtube/expert_tips.json`
+- 영상 20개(요청서 번호 1~5, 11, 12, 16~24, 40~43). 3차(나머지 58개)는 이후 반영.
+- 기존 항목 대조 30건: 맞음 18 · 일부 맞음 9 · 말하지 않음 1(YT-A107) · 확인 못함 2(자막 없음). `analyses.json`은 그대로 두고 대조 결과만 `checks`에 둔다.
+- 새 노하우 124건: 공식과 맞음 66 · 개인 의견 35 · 예측 23(섞인 표시는 둘 다 기록). 같은 강의 재업로드(EBS뉴스·EBSi) 중복 4건, 제도를 깎아내리는 개인 의견 1건은 승인 후보에서 뺀다 → 승인 후보 119건.
+- 모든 노하우는 `PENDING_OWNER_REVIEW`. 원장 승인 뒤에만 상담 자료(seed)에 넣는다.
