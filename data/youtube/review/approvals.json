@@ -1,8 +1,25 @@
 {
  "note": "원장 승인 기록. scope=ALL_CANDIDATES는 그 파일의 노하우 중 중복(duplicate_of)·보류(hold_reason)를 뺀 전부를 승인한다는 뜻.",
  "approvals": [
-  {"date": "2026-12-01", "by": "원장", "scope": "ALL_CANDIDATES",
-   "source_files": ["muse_2026-12-01_batch1.csv", "muse_2026-12-01_batch2.csv", "muse_2026-12-01_batch3.csv"],
-   "rule": "공식 근거와 분리된 '참고: 전문가 의견'으로만 쓰고 채널·영상 출처를 밝힌다. 예측·개인 의견은 그렇게 표시한다."}
+  {
+   "date": "2026-12-01",
+   "by": "원장",
+   "scope": "ALL_CANDIDATES",
+   "source_files": [
+    "muse_2026-12-01_batch1.csv",
+    "muse_2026-12-01_batch2.csv",
+    "muse_2026-12-01_batch3.csv"
+   ],
+   "rule": "공식 근거와 분리된 '참고: 전문가 의견'으로만 쓰고 채널·영상 출처를 밝힌다. 예측·개인 의견은 그렇게 표시한다."
+  },
+  {
+   "date": "2026-12-01",
+   "by": "원장",
+   "scope": "ALL_CANDIDATES",
+   "source_files": [
+    "muse_2026-12-01_batch4.csv"
+   ],
+   "rule": "공식 근거와 분리된 '참고: 전문가 의견'으로만 쓰고 채널·영상 출처를 밝힌다. 예측·개인 의견은 그렇게 표시한다."
+  }
  ]
 }
