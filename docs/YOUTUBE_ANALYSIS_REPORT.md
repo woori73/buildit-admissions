@@ -141,3 +141,4 @@
 - 2026-12-01 원장 승인: 1~3차 후보 186건 전부(`data/youtube/review/approvals.json`). `python3 scripts/build_youtube_expert_seed.py` → `data/seed/youtube_expert_2028/ipsi_seed_youtube_expert_2028.json`(youtube_knowledge 186건, 2028). 운영 반영: load/seed → activate-all(2028) → knowledge/reindex.
 - 2026-12-01 4차(영상 10개: 요청서 59~66, 73, 74) 반영·원장 전부 승인. 누계 영상 40개, 기존 항목 대조 69건(맞음 33 · 일부 맞음 32 · 말하지 않음 2 · 확인 못함 2), 노하우 254건 중 승인 249건 → 시드 youtube_knowledge 249건.
 - 2026-12-01 5차(영상 2개: 요청서 76·77) 반영. 원장이 학교를 S~D급으로 나눈 기준에 기댄 2건(YT-T-ZMqfXuUZrGY-04·07)을 빼고 나머지 12건 승인(`approvals.json`의 `exclude`). 시드 youtube_knowledge 261건.
+- 2026-12-01 운영 반영: 시드 261건 load/seed → activate-all(2028, 지식 261건) → reindex(MISSING). 원장 승인으로 설명란 기반 예전 유튜브 항목 107건(운영 knowledge id 635~741, 본문이 "분류:"로 시작)을 ARCHIVED로 내림 — 되돌리려면 같은 id를 다시 승인한다.
