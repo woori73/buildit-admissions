@@ -93,3 +93,14 @@ def test_given_unknown_video_when_built_then_error():
     # given / when / then
     with pytest.raises(ValueError):
         ing.build([row(1, "Z", "노하우", "N1", "1:00", "가")], VIDEOS)
+
+
+def test_given_guarantee_wording_in_reason_when_built_then_caution_but_still_candidate():
+    # given
+    rows = [row(12, "A", "노하우", "최저", "1:01", "목표별 수능 최저 그룹을 기준으로 삼기", reason="4합8이면 중앙대 이상은 보장된다고 설명")]
+
+    # when
+    tip = ing.build(rows, VIDEOS)["tips"][0]
+
+    # then
+    assert tip["caution"] and tip["hold_reason"] is None

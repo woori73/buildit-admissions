@@ -33,6 +33,7 @@ VERDICTS = {"맞음": "CONFIRMED", "일부 맞음": "PARTLY", "말하지 않음"
 TRUST = {"공식과 맞음": "CONSISTENT_WITH_OFFICIAL", "공식과 다름": "CONFLICTS_OFFICIAL",
          "예측": "PREDICTION", "개인 의견": "PERSONAL_OPINION"}
 HOLD_WORDS = ("거짓말", "노름", "미사여구")
+GUARANTEE = re.compile(r"보장된다|보장한다|무조건 합격|반드시 합격")
 
 
 def verdict_code(text: str) -> str:
@@ -63,6 +64,12 @@ def hold_reason(tip: dict) -> str | None:
     body = tip["tip"] + " " + tip["reason"]
     if "PERSONAL_OPINION" in tip["trust"] and any(w in body for w in HOLD_WORDS):
         return "제도·전형을 단정적으로 깎아내리는 개인 의견 — 상담 근거로 쓰지 않음"
+    return None
+
+
+def caution(tip: dict) -> str | None:
+    if GUARANTEE.search(tip["tip"] + " " + tip["reason"]):
+        return "합격 보장 표현이 있음 — 답에서는 그 표현을 옮기지 않는다"
     return None
 
 
@@ -107,6 +114,7 @@ def build(rows: list[dict], videos: dict) -> dict:
                 break
         by_slot[(tip["request_no"], start)] = tip
         tip["hold_reason"] = hold_reason(tip)
+        tip["caution"] = caution(tip)
         tips.append(tip)
     candidates = [t for t in tips if not t["duplicate_of"] and not t["hold_reason"]]
     return {"schema_version": 1, "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),

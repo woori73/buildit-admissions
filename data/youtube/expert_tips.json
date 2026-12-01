@@ -1,15 +1,15 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-01T12:36:51Z",
+ "generated_at": "2026-12-01T12:43:26Z",
  "source": "사람이 영상 자막을 직접 보고 정리(뮤즈, 2026-12-01). 자막 원문은 저장하지 않음.",
  "usage_rule": "review_status가 APPROVED인 노하우만 상담 자료에 넣는다. 답할 때는 채널·영상 출처와 함께 '전문가 의견'으로 쓰고, 예측은 예측이라고 밝힌다.",
  "counts": {
-  "videos": 20,
-  "checks": 30,
-  "tips": 124,
+  "videos": 30,
+  "checks": 56,
+  "tips": 191,
   "duplicates": 4,
   "held": 1,
-  "approval_candidates": 119
+  "approval_candidates": 186
  },
  "checks": [
   {
@@ -311,6 +311,266 @@
    "note": "자막에서 서강대 화학과는 초기 9.2:1, 충원율 640%, 최종 1:1이며 내신이 얼마였든 다 합격했다고 말한다. 다만 이는 작년 사례를 2028 전략의 예로 든 것이고, 최저 기준은 자막 앞부분에서 세 과목 각 3등급 이내로 설명되므로 등급합 3등급이라는 표현은 정확하지 않다.",
    "reviewer": "muse",
    "source_file": "muse_2026-12-01_batch2.csv"
+  },
+  {
+   "analysis_id": "YT-A001",
+   "video_id": "RDsxacK7uY4",
+   "verdict": "PARTLY",
+   "at": "6:18",
+   "said": "2028학년도 전체 모집인원은 348,789명이며 수시 약 80.8%, 정시 약 19.2%이다.",
+   "note": "총원 348,789명은 챕터 제목과 일치하고 자막 6:18·6:29도 80대 20, 수시 80% 정시 20%라 방향·비중이 맞으나, 자막에서 281,895명·66,894명이라는 정확한 인원은 직접 언급되지 않고 반올림된 비율로만 말한다.",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv"
+  },
+  {
+   "analysis_id": "YT-A002",
+   "video_id": "RDsxacK7uY4",
+   "verdict": "PARTLY",
+   "at": "7:43",
+   "said": "비수도권 대학의 정시 비중은 10.2% 수준(약 10%)으로, 수시(약 90%)에 비해 정시로 뽑는 인원이 훨씬 적다.",
+   "note": "자막 8:13 「수시가 90% 정시가 10%」, 8:27 「정시가 10명 중에 한 명」으로 정시 약 10%는 맞으나, 항목 문장대로라면 수시를 적게 받는다는 뜻이 되어 사실과 반대이다.",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv"
+  },
+  {
+   "analysis_id": "YT-A003",
+   "video_id": "RDsxacK7uY4",
+   "verdict": "PARTLY",
+   "at": "17:32",
+   "said": "수능최저는 변별 장치가 아니라 통과·탈락만 가르는 '자격선'으로 작동하며, 통과한 학생들끼리는 교과 등급과 정성평가·면접으로 당락이 갈린다.",
+   "note": "자막 19:45 「통과랑 탈락만 가르는 자격선」, 20:26 「변별이 핵심이 아니고 자격선」, 20:35 합격 결정은 교과 등급·정성평가·면접이라 자격선 부분은 맞으나, 최저 통과 여부가 실질 경쟁률을 좌우한다는 표현은 자막에 직접 나오지 않는다.",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv"
+  },
+  {
+   "analysis_id": "YT-A004",
+   "video_id": "RDsxacK7uY4",
+   "verdict": "CONFIRMED",
+   "at": "24:19",
+   "said": "'정시도 학종화'된다 — 정시에서 학생부(서류)를 반영하는 대학이 8개교 수준에서 5년간 확산됐다.",
+   "note": "자막 24:34~24:59에 2023년 서울대 첫 도입, 2024년 고려대, 2026년 연세대·한양대·성균관대 등, 2028년 경희대까지 서울대·고려대·연세대·한양대·성균관대·동국대·중앙대·경희대 8개교가 열거되고, 28:37에 2029·2031학년도까지 확산 가능성을 말한다.",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv"
+  },
+  {
+   "analysis_id": "YT-A018",
+   "video_id": "ea1NUYjcX-I",
+   "verdict": "CONFIRMED",
+   "at": "5:41~11:09",
+   "said": "주요 15개 대학의 2028 정시 수능 위주 전형을 4가지 타입으로 정리 가능 — ①서울대 단계평가형 ②수능 100%와 학생부 반영 병행(고려대·서강대·이화여대·중앙대·경희대·건국대·숙명여대) ③수능 100% 없이 학생부 반영(연세대·한양대·시립대·동국대·홍익대) ④수능 100% 유지(성균관대·한국외대).",
+   "note": "서울대 1단계 수능 100% 3배수, 2단계 60%+교과역량 40%(5:46). 병행형은 고려대 수능 80%·교과 20%, 서강대 수능 80%·서류 10%·출결 10%, 이화여대 수능 85%·서류 15%, 중앙대 수능 89%·출결 11% 및 수능 67%·서류 33%, 경희대 수능 90%·교과 10%, 건국대 학과별 분리(일반형 수능 100%, 자율·특수 수능 90%·교과 10%) 등이 확인된다. ③은 연세·한양·시립 수능 90%·서류 10%에 수능 100% 전형 없음(9:49), 동국 수능 80%·교과 20%, 홍익 수능 90%·교과 10%(10:18). ④는 성균관대·한국외대 수능 100%만 선발(11:01).",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv"
+  },
+  {
+   "analysis_id": "YT-A019",
+   "video_id": "ea1NUYjcX-I",
+   "verdict": "PARTLY",
+   "at": "17:51~19:08",
+   "said": "[17:00~28:50] 학종 변화: 서강대 학종 최저 신설, 한양대 학업형 확대·서류형 폐지, 경희대 서류형 신설, 시립대 최저 폐지, 한국외대 최저 신설, 홍익대 면접형 신설이 확인된다. 홍익대 최저 완화(3합 8→2합 5)와 성균관대 융합인재 최저 신설(3합 6)은 27:04·27:21에 '2027부터'로 언급되고, 고려대 계열적합형 면접 폐지→서류형 전환은 25:16·28:14에 나온다.",
+   "note": "17:00~21:40 구간에는 서강대 최저 신설(17:51), 한양대 학업형 확대·서류형 폐지(17:58), 경희대 서류형 신설(18:14), 시립대 최저 폐지(18:32), 한국외대 최저 신설·홍익대 면접형 신설(18:39)만 확인된다. 홍익대 최저 완화와 성균관대 융합인재 최저 신설, 고려대 계열적합형 전환은 해당 구간에 없고 영상 뒤쪽에 나온다. 홍익대·성균관대 건은 2027부터로 설명돼 2028 전용으로 보기 어렵다.",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv"
+  },
+  {
+   "analysis_id": "YT-A020",
+   "video_id": "ea1NUYjcX-I",
+   "verdict": "PARTLY",
+   "at": "13:12~13:28",
+   "said": "[13:00~14:00] 9등급제와 5등급제 분리 시도가 관찰된다. 건국대·동국대를 제외한 대학들이 교과전형에서 졸업생을 받지 않는다. 다만 '재수 불리 오해'라는 명시적 반론은 이 구간에 없다.",
+   "note": "분리 시도와 졸업생 제한은 13:20에 확인된다. 재수 불리 오해라는 반론은 13:00~14:00 구간에 명시되지 않았다. 다만 16:02에 대학이 9등급제를 5등급제로 환산해 볼 수 있다는 언급이 있어, 환산 가능성을 근거로 한 반론으로 읽을 여지는 있다.",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv"
+  },
+  {
+   "analysis_id": "YT-A041",
+   "video_id": "dbN_KdkSK9I",
+   "verdict": "PARTLY",
+   "at": "5:39~6:54",
+   "said": "교과 100% 전형이 사라진다고 단정하지 않고, 교과전형 내 서류평가 비중이 커지고(예: 한양대 교과 60·서류 40) 정시에도 학생부 반영이 늘어나는 흐름이라고 한다.",
+   "note": "자막은 「교과전형이 거의 학종화됐어요」라고 하며 한양대 수치를 들지만, 교과 100% 전형의 소멸을 단정하지 않음.",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv"
+  },
+  {
+   "analysis_id": "YT-A042",
+   "video_id": "dbN_KdkSK9I",
+   "verdict": "PARTLY",
+   "at": "7:08~9:00",
+   "said": "영상은 함께 챙기되 순서를 내신→학생부→수능으로 제시하고, 내신 1등급은 합격 보증서가 아니라 출발선이라고 한다.",
+   "note": "7:53~8:25에서 순서와 시기(2학년 1학기까지 내신 주력, 이후 수능 비중 확대)를 분명히 제시하므로 우선순위를 정하지 말라는 부분은 영상과 다름. 8:26~8:33의 출발선 표현은 항목과 일치함.",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv"
+  },
+  {
+   "analysis_id": "YT-A043",
+   "video_id": "dbN_KdkSK9I",
+   "verdict": "PARTLY",
+   "at": "14:48~19:40",
+   "said": "영상은 세특 질이 교사 역량에 어느 정도 좌우된다는 것을 인정하고, 학생은 수업 안에서 역량을 드러내고 짧아도 질이 드러나는지 점검하며, 보고서의 과정·동기를 남겨야 한다고 한다. 생기부 강점 점검은 11:15~13:11 구간에서 교수·시스템·솔루션 점검과 반도체 탐구 사례로 다룬다.",
+   "note": "15:03 「어느 정도 팩트」, 16:16~17:05 수업 내 역량 드러내기·질 체크, 18:07~18:22 과정·동기 기록, 19:23~19:31 학교 환경 분석 고려 언급. 교사 역량에 좌우되지 않도록이라는 전제와 스스로 기록 근거를 만들어 제시라는 표현은 영상보다 강함.",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv"
+  },
+  {
+   "analysis_id": "YT-A036",
+   "video_id": "aV5dSsiQCmw",
+   "verdict": "CONFIRMED",
+   "at": "6:23",
+   "said": "'내신·수능 변별력이 무너져 비교과(생기부) 선행을 해야 한다'는 주장은 불안 기반 상술이며, 평가원 수능 출제 원리와 대학 정성평가 도입 이유를 알면 성립하지 않는다는 반박.",
+   "note": "영상은 비교과 선행 주장을 「비교과 가스라이팅」으로 부르며, 생기부 선행반에 에너지를 쓰는 것을 비판합니다. 수능 변별력은 평가원이 정하고(10:06-11:35), 정시 정성평가 도입 이유는 통합수능 변별력 저하가 아니라 고교학점제 때문이라고 반박합니다(13:56).",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv"
+  },
+  {
+   "analysis_id": "YT-A037",
+   "video_id": "aV5dSsiQCmw",
+   "verdict": "PARTLY",
+   "at": "0:33",
+   "said": "2028 대입 불안 해소는 검증되지 않은 정보나 새로운 사교육에 기대지 말고, 발표된 2028 대입 전형계획 등 대입 정책·전형의 취지를 이해하고, 모르겠으면 공부에 집중하라는 처방이다. 다만 선택과목 폐지와 1차 자료 직접 확인을 명시적으로 처방하지는 않았다.",
+   "note": "영상은 발표된 2028학년도 대입 전형계획을 기준으로 보자고 하고(0:33), 대입 정책과 전형을 인재 선발 방향으로 이해해야 한다고 말합니다(18:01). 그러나 선택과목 폐지를 직접 언급하지 않고, 1차 자료를 직접 확인하라는 구체적 처방도 말하지 않으며, 마무리는 「모르겠으면 공부하세요」입니다(19:46).",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv"
+  },
+  {
+   "analysis_id": "YT-A007",
+   "video_id": "no5MxDnvrNw",
+   "verdict": "CONFIRMED",
+   "at": "12:00",
+   "said": "수능 최저 충족률로 다시 계산한 2026년 지방 의대 실질경쟁률은 교과 1.3~3.0:1, 단계별 학종 1.0~1.6:1, 일괄합산 학종 3.9~6.8:1이다.",
+   "note": "14:15~14:27 교과 1.30~2.98:1, 14:50~15:23 단계별 1.0·1.0·1.60:1, 15:57~16:23 일괄 6.78·4.33·3.90:1이 확인되고, 23:29~23:44 요약도 같은 범위를 말한다.",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv"
+  },
+  {
+   "analysis_id": "YT-A008",
+   "video_id": "no5MxDnvrNw",
+   "verdict": "PARTLY",
+   "at": "19:00",
+   "said": "[18:37~19:49] 대학별 사례: 경북대 일반학생(종합) 17.9→4.33:1, 충남대 교과일반 15.58→2.56:1, 순천향대 교과우수자 17.50→1.81:1, 동국대 WISE 지역인재(경북-교과) 19.40→1.30:1이다.",
+   "note": "숫자 자체는 맞다. 경북대 17.9→4.33:1은 19:34~19:42 구간 내에도 있고, 충남대 교과 15.58→2.56:1은 12:25~12:34, 순천향대 17.50→1.81:1과 동국대 WISE 19.40→1.30:1은 18:40~19:03에 확인된다. 다만 괄호 구간 19:00~21:00 안에는 경북대 사례만 있고 나머지 3건은 그 직전 구간에 있다.",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv"
+  },
+  {
+   "analysis_id": "YT-A009",
+   "video_id": "no5MxDnvrNw",
+   "verdict": "CONFIRMED",
+   "at": "05:00",
+   "said": "2028 지방 의대 수능 최저는 순천향대 교과 4합6→3합4, 단국대(천안) DKU 3합5→3합4로 완화되고, 탐구 반영은 사회·과학 평균 5곳으로 바뀌며 지역의사선발이 확대된다.",
+   "note": "순천향대 교과 4합6→3합4는 06:13~06:17에 확인되고, 탐구 사회·과학 평균 변경은 06:17~06:33과 07:31~07:56에, 지역의사선발 확대는 07:29 챕터와 07:31~07:38에 나온다. 단국대 DKU 완화는 07:05~07:13에 나오나 자동자막이 심하게 깨져 3합5→3합4 수치가 자막 문장으로는 또렷하지 않고, 설명란 주요 수치에는 같은 완화 내용이 적혀 있다.",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv"
+  },
+  {
+   "analysis_id": "YT-A010",
+   "video_id": "no5MxDnvrNw",
+   "verdict": "CONFIRMED",
+   "at": "10:00",
+   "said": "기준이 다른 전형 간 충족률·경쟁률은 직접 비교 금지 — 일괄합산은 지원자 기준, 단계별은 1단계 통과자 기준으로 나눠 봐야 한다.",
+   "note": "10:57 챕터 제목이 「기준이 다르면 직접 비교 금지」이고, 10:57~11:11에 단계별은 1단계 통과자 중 72% 등, 11:37~11:49에 일괄합산은 전체 지원자 기준 59.8% 등으로 기준을 구분해 설명한다.",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv"
+  },
+  {
+   "analysis_id": "YT-A034",
+   "video_id": "zmfHF85oi0w",
+   "verdict": "PARTLY",
+   "at": "3:13",
+   "said": "2028부터 정시 일부 전형에 학생부(교과·출결) 반영이 늘고 정시 100% 선발 인원이 줄었으나, 학생부를 안 보는 정시 100% 전형도 남아 있으므로, 수능과 학교생활 기본을 병행하면 지원 선택지를 넓힐 수 있다.",
+   "note": "영상은 정시 100% 인원이 줄고 출결 등 학생부 요소가 반영되는 흐름을 말하지만, 동시에 정시에서 학생부를 안 보는 정시도 분명히 있고 많아요(1:05)라고 말한다. 따라서 정시 전체에 학생부가 반영된다는 식의 단정은 과장이다.",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv"
+  },
+  {
+   "analysis_id": "YT-A035",
+   "video_id": "zmfHF85oi0w",
+   "verdict": "CONFIRMED",
+   "at": "4:28",
+   "said": "[6:00~11:58] 모의고사 올 1등급·내신 2등급대 학군지 학생은 극단적 정시 올인(N수생 경쟁)을 피하고 수능:내신 50대50, 국어·통합사회·통합과학 주 3일 고정 학습을 권한다. 내신 2.5등급·진로 미정 학생은 3등급을 없애고 1~2과목 특화 등급을 만들어 이수 과목 연계 비인기 학과로 학종 역전을 노리는 전략을 권한다.",
+   "note": "전반부는 4:28의 반반, 5:09의 50% 수능·국어·통합과학·통합사회, 5:16의 주 3일 고정과 일치하고, 3:35~3:50의 N수생 경쟁 설명과도 맞는다. 후반부는 8:01의 3등급 제거, 8:20의 한 과목 1~2등급, 9:38~9:56의 비인기 전공·관련 활동 학종 전략과 일치한다. 다만 1~2과목 특화는 영상 표현으로는 한 과목에 집중하는 쪽에 가깝고, 수능최저용 통사 집중(8:28~8:40)이라는 부가 조언도 함께 나온다.",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv"
+  },
+  {
+   "analysis_id": "YT-A032",
+   "video_id": "bDQePMO_FGU",
+   "verdict": "PARTLY",
+   "at": "0:49~1:01, 1:10~1:27",
+   "said": "[0:49~1:27] 2028 개편과 선택과목 이수 인원 감소가 겹치면서 2학년 2학기 내신 하락이 구조적으로 나타날 수 있다.",
+   "note": "0:49~1:01 자막이 인원수 감소를 원인으로 들고 2학년 2학기를 절정이라 하며, 1:10~1:27 사례도 2학년 1학기부터 선택과목 때문에 등급이 오르기 어렵다고 말한다. 다만 급격히 늘었다는 수치·증가 폭을 제시한 표현은 아니고 구조적 전망에 가깝다.",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv"
+  },
+  {
+   "analysis_id": "YT-A033",
+   "video_id": "bDQePMO_FGU",
+   "verdict": "PARTLY",
+   "at": "2:45~3:21, 4:18~4:35, 6:53~8:57, 10:07~10:16, 11:48~12:33",
+   "said": "[1:09~9:39] 1.5등급권 하락세 학생은 4등급 이하 과목을 막는 방어 중심(1등급 가능 과목 확정 + 연계 틈새 학과 발굴). [9:39~12:56] 올 1등급 학생은 비교과보다 내신 방어에 90% 이상 집중하고 통합사회·통합과학으로 수능 최저를 미리 대비한다.",
+   "note": "1.5등급권 방어·1등급 확정·틈새 학과는 2:45~8:57에, 올 1등급의 90% 이상 내신 집중과 통합사회·통합과학 미리 대비는 10:07~12:33에 각각 나온다.",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv"
+  },
+  {
+   "analysis_id": "YT-A058",
+   "video_id": "ZetDtkXqkQc",
+   "verdict": "CONFIRMED",
+   "at": "2:25",
+   "said": "내신 2.0~2.5등급 학생은 '무조건 올리기'보다 교과전형·종합전형 중 어느 쪽이 현실적인지 계산하고, 2.3등급 예시처럼 목표 대학(중앙대·경희대)을 상정한 뒤 필요한 등급 상승분을 따져 건국대·동국대·홍익대·숙명여대 등으로 조정하라는 처방.",
+   "note": "자막이 2.3등급·1학년 1학기 종료 가정, 중앙대·경희대 교과 1.1~1.3등급 및 종합 1.3~1.5등급 계산, 남은 4학기 모두 1.0등급이어도 1.26등급이라는 계산, 건동홍숙 교과 1.3~1.4·종합 1.5~1.7등급 조정을 그대로 말한다.",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv"
+  },
+  {
+   "analysis_id": "YT-A059",
+   "video_id": "ZetDtkXqkQc",
+   "verdict": "CONFIRMED",
+   "at": "5:50",
+   "said": "5등급제 학생부종합에서는 내신 우상향(학기별 개선 추세)과 계열별 주요 과목 관리, 수능 최저 준비가 함께 중요하다.",
+   "note": "자막 5:50 우상향이 정성평가 플러스 요인이라는 설명, 6:10 이후 이과 수·과학 중심·문과 국어·사회·영어·수학 조합, 6:50 이후 경희대 2합 5·이화여대 3합 5~7·홍익대 수능 최저 설명이 세 요소를 모두 말한다.",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv"
+  },
+  {
+   "analysis_id": "YT-A029",
+   "video_id": "0ynYLu8aHQw",
+   "verdict": "CONFIRMED",
+   "at": "0:00~3:18",
+   "said": "5등급제에서 '2점대 초반'은 9등급제 환산 약 3.4등급 수준의 성적이어서, 숫자만 믿으면 인서울 주요 대학 종합전형에서 불리하다는 '등급 착시' 주장.",
+   "note": "자막 0:00~0:08과 2:23~3:18에서 「2.09는 옛날에 3.4」라며, 2점대 초반으로는 건국대(자막은 '공국대'로 표기)·동국대·홍익대 종합전에 붙기가 어려운 수준이고 「각성하고 열심히 해야」 한다고 직접 말한다. 구간과 수치, 대학명이 항목과 일치한다.",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv"
+  },
+  {
+   "analysis_id": "YT-A030",
+   "video_id": "0ynYLu8aHQw",
+   "verdict": "PARTLY",
+   "at": "7:51~13:00",
+   "said": "[7:51~13:00] 대학은 표준편차 대신 과목별 평균·성취도 분포 비율로 고교의 성취 수준을 가늠하므로, 같은 내신 등급이라도 고교 유형에 따라 평가가 달라질 수 있다(예: 외대부고 3.5는 타교 1.5와 비슷).",
+   "note": "7:51~9:16 구간은 대학의 성취도 평가 방식을 말하고, 8:53~9:02의 외대부고 3.5 예시와 9:25~12:55의 학교별 평균·A+B·E 분포 비교가 고교 유형별 차이를 뒷받침한다. 다만 7:00~13:00 구간에서 진학 실적·수학 진도·과목 이수 환경을 대학 평가 기준으로 직접 언급하지는 않는다. 수학 진도는 13:14, 과탐 이수는 14:48 이후에 별도 주제로 나온다. 정시 위주 고교 특징(6:24~7:04)은 구간 시작 직전에 나온다.",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv"
+  },
+  {
+   "analysis_id": "YT-A051",
+   "video_id": "EDy8CrcS0Ew",
+   "verdict": "CONFIRMED",
+   "at": "1:00~3:00",
+   "said": "실제 5등급제 성적 분포를 확인하면 내신 1.0(전과목 만점 수준) 비율은 매우 좁아 '1.0이 아니면 상위권이 불가능'이라는 전제는 성립하지 않으며, 등급 숫자만 보면 함정이 생긴다.",
+   "note": "1:01~1:09에서 고2 1학기까지 전과목 1.0 유지자는 109명, 0.68%라고 하고, 2:04~2:11에서 고1 1학기 2.07%→고1 2학기 1.30%→누적 0.68%로 급감한다고 하며, 2:34에서 1.0 유지 확률은 52.3%라고 함. 0:56에서도 전혀 아닙니다라고 단정함.",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv"
+  },
+  {
+   "analysis_id": "YT-A052",
+   "video_id": "EDy8CrcS0Ew",
+   "verdict": "PARTLY",
+   "at": "5:00~6:00",
+   "said": "[5:00~6:00] 5등급제에서는 중간 성적대(3등급 주변) 학생이 두터워지는 분포 변화가 나타난다. 최빈값은 3.0이고 전체의 약 70%가 2.0~4.0 사이에 밀집한다. 학기별 누적 등급과 백분위로 위치를 보는 내용은 3:57~4:55과 7:38~7:47에서 다룬다.",
+   "note": "분포 부분은 맞음. 5:16~5:23에서 양끝은 얇아지고 가운데가 뚱뚱해지는 중앙집중 현상, 최빈값 3.0이라고 하고, 5:32~5:40에서 전체의 약 70%가 2.0~4.0 사이에 밀집한다고 함. 다만 학기별 누적 등급과 백분위로 위치를 봐야 한다는 내용은 5:00~6:00 구간이 아니라 3:57~4:55 구간과 7:38~7:47 체크리스트에서 말함.",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv"
   }
  ],
  "tips": [
@@ -337,7 +597,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-qxFjhfPiB_U-02",
@@ -362,7 +623,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-qxFjhfPiB_U-03",
@@ -387,7 +649,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-qxFjhfPiB_U-04",
@@ -412,7 +675,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-qxFjhfPiB_U-05",
@@ -437,7 +701,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-qxFjhfPiB_U-06",
@@ -462,7 +727,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-NsHFuOsdwrw-01",
@@ -487,7 +753,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": "YT-T-qxFjhfPiB_U-02",
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-NsHFuOsdwrw-02",
@@ -512,7 +779,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": "YT-T-qxFjhfPiB_U-01",
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-NsHFuOsdwrw-03",
@@ -537,7 +805,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-NsHFuOsdwrw-04",
@@ -562,7 +831,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": "YT-T-qxFjhfPiB_U-06",
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-NsHFuOsdwrw-05",
@@ -587,7 +857,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-NsHFuOsdwrw-06",
@@ -612,7 +883,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": "YT-T-qxFjhfPiB_U-05",
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-u0XbM_rPJEw-01",
@@ -637,7 +909,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-u0XbM_rPJEw-02",
@@ -662,7 +935,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-u0XbM_rPJEw-03",
@@ -687,7 +961,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-u0XbM_rPJEw-04",
@@ -712,7 +987,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-u0XbM_rPJEw-05",
@@ -737,7 +1013,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-u0XbM_rPJEw-06",
@@ -762,7 +1039,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-u0XbM_rPJEw-07",
@@ -787,7 +1065,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-8_sP4eMTweg-01",
@@ -812,7 +1091,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-8_sP4eMTweg-02",
@@ -837,7 +1117,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-8_sP4eMTweg-03",
@@ -862,7 +1143,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-8_sP4eMTweg-04",
@@ -887,7 +1169,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-8_sP4eMTweg-05",
@@ -912,7 +1195,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-8_sP4eMTweg-06",
@@ -937,7 +1221,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-8_sP4eMTweg-07",
@@ -962,7 +1247,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-8_sP4eMTweg-08",
@@ -987,7 +1273,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-IGXh_rWLEuc-01",
@@ -1012,7 +1299,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-IGXh_rWLEuc-02",
@@ -1037,7 +1325,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-IGXh_rWLEuc-03",
@@ -1062,7 +1351,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-IGXh_rWLEuc-04",
@@ -1087,7 +1377,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-IGXh_rWLEuc-05",
@@ -1112,7 +1403,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-IGXh_rWLEuc-06",
@@ -1137,7 +1429,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-IGXh_rWLEuc-07",
@@ -1162,7 +1455,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-m_s6G9wQ6cQ-01",
@@ -1187,7 +1481,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": "합격 보장 표현이 있음 — 답에서는 그 표현을 옮기지 않는다"
   },
   {
    "id": "YT-T-m_s6G9wQ6cQ-02",
@@ -1212,7 +1507,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-m_s6G9wQ6cQ-03",
@@ -1237,7 +1533,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-m_s6G9wQ6cQ-04",
@@ -1262,7 +1559,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-m_s6G9wQ6cQ-05",
@@ -1287,7 +1585,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-m_s6G9wQ6cQ-06",
@@ -1312,7 +1611,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-m_s6G9wQ6cQ-07",
@@ -1337,7 +1637,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-Xonr89xU-L8-01",
@@ -1362,7 +1663,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-Xonr89xU-L8-02",
@@ -1387,7 +1689,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-Xonr89xU-L8-03",
@@ -1412,7 +1715,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-Xonr89xU-L8-04",
@@ -1437,7 +1741,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-Xonr89xU-L8-05",
@@ -1462,7 +1767,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-Xonr89xU-L8-06",
@@ -1487,7 +1793,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-Xonr89xU-L8-07",
@@ -1512,7 +1819,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": "제도·전형을 단정적으로 깎아내리는 개인 의견 — 상담 근거로 쓰지 않음"
+   "hold_reason": "제도·전형을 단정적으로 깎아내리는 개인 의견 — 상담 근거로 쓰지 않음",
+   "caution": null
   },
   {
    "id": "YT-T-JYa1tBBiS3g-01",
@@ -1537,7 +1845,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-JYa1tBBiS3g-02",
@@ -1562,7 +1871,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-JYa1tBBiS3g-03",
@@ -1587,7 +1897,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-JYa1tBBiS3g-04",
@@ -1612,7 +1923,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-JYa1tBBiS3g-05",
@@ -1637,7 +1949,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-JYa1tBBiS3g-06",
@@ -1662,7 +1975,8 @@
    "source_file": "muse_2026-12-01_batch1.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-XICpj0wJ8kw-01",
@@ -1687,7 +2001,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-XICpj0wJ8kw-02",
@@ -1713,7 +2028,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-XICpj0wJ8kw-03",
@@ -1738,7 +2054,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-XICpj0wJ8kw-04",
@@ -1763,7 +2080,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-XICpj0wJ8kw-05",
@@ -1788,7 +2106,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-XICpj0wJ8kw-06",
@@ -1814,7 +2133,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-XICpj0wJ8kw-07",
@@ -1839,7 +2159,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-gETq7gXv4VE-01",
@@ -1864,7 +2185,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-gETq7gXv4VE-02",
@@ -1889,7 +2211,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-gETq7gXv4VE-03",
@@ -1915,7 +2238,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-gETq7gXv4VE-04",
@@ -1940,7 +2264,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-gETq7gXv4VE-05",
@@ -1965,7 +2290,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-gETq7gXv4VE-06",
@@ -1990,7 +2316,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-BELjVqV7zB4-01",
@@ -2015,7 +2342,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-BELjVqV7zB4-02",
@@ -2040,7 +2368,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-BELjVqV7zB4-03",
@@ -2065,7 +2394,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-BELjVqV7zB4-04",
@@ -2090,7 +2420,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-BELjVqV7zB4-05",
@@ -2115,7 +2446,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-BELjVqV7zB4-06",
@@ -2140,7 +2472,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-BELjVqV7zB4-07",
@@ -2165,7 +2498,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-BELjVqV7zB4-08",
@@ -2190,7 +2524,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-LyaiiweT7JM-01",
@@ -2215,7 +2550,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-LyaiiweT7JM-02",
@@ -2240,7 +2576,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-LyaiiweT7JM-03",
@@ -2265,7 +2602,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-LyaiiweT7JM-04",
@@ -2290,7 +2628,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-LyaiiweT7JM-05",
@@ -2315,7 +2654,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-LyaiiweT7JM-06",
@@ -2340,7 +2680,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-LyaiiweT7JM-07",
@@ -2365,7 +2706,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-G5vtJ0Z-hTg-01",
@@ -2390,7 +2732,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-G5vtJ0Z-hTg-02",
@@ -2415,7 +2758,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-G5vtJ0Z-hTg-03",
@@ -2440,7 +2784,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-G5vtJ0Z-hTg-04",
@@ -2465,7 +2810,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-G5vtJ0Z-hTg-05",
@@ -2490,7 +2836,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-G5vtJ0Z-hTg-06",
@@ -2515,7 +2862,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-G5vtJ0Z-hTg-07",
@@ -2540,7 +2888,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T--yw3lq5Cblk-01",
@@ -2565,7 +2914,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T--yw3lq5Cblk-02",
@@ -2590,7 +2940,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T--yw3lq5Cblk-03",
@@ -2615,7 +2966,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T--yw3lq5Cblk-04",
@@ -2640,7 +2992,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T--yw3lq5Cblk-05",
@@ -2665,7 +3018,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T--yw3lq5Cblk-06",
@@ -2690,7 +3044,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T--yw3lq5Cblk-07",
@@ -2715,7 +3070,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-Iv0NWvvkMYo-01",
@@ -2740,7 +3096,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-Iv0NWvvkMYo-02",
@@ -2765,7 +3122,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-Iv0NWvvkMYo-03",
@@ -2790,7 +3148,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-Iv0NWvvkMYo-04",
@@ -2815,7 +3174,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-Iv0NWvvkMYo-05",
@@ -2840,7 +3200,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-Iv0NWvvkMYo-06",
@@ -2865,7 +3226,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-Iv0NWvvkMYo-07",
@@ -2890,7 +3252,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-TTqcGf7Qw80-01",
@@ -2915,7 +3278,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-TTqcGf7Qw80-02",
@@ -2940,7 +3304,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-TTqcGf7Qw80-03",
@@ -2965,7 +3330,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-TTqcGf7Qw80-04",
@@ -2990,7 +3356,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-TTqcGf7Qw80-05",
@@ -3015,7 +3382,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-TTqcGf7Qw80-06",
@@ -3040,7 +3408,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-TTqcGf7Qw80-07",
@@ -3065,7 +3434,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-irJDnkEXIwM-01",
@@ -3090,7 +3460,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-irJDnkEXIwM-02",
@@ -3115,7 +3486,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-irJDnkEXIwM-03",
@@ -3140,7 +3512,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-irJDnkEXIwM-04",
@@ -3166,7 +3539,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-irJDnkEXIwM-05",
@@ -3191,7 +3565,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-irJDnkEXIwM-06",
@@ -3216,7 +3591,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-irJDnkEXIwM-07",
@@ -3241,7 +3617,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-irJDnkEXIwM-08",
@@ -3266,7 +3643,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-uDJMZxXVrNA-01",
@@ -3291,7 +3669,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-uDJMZxXVrNA-02",
@@ -3316,7 +3695,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-uDJMZxXVrNA-03",
@@ -3341,7 +3721,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-uDJMZxXVrNA-04",
@@ -3366,7 +3747,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-uDJMZxXVrNA-05",
@@ -3391,7 +3773,8 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
   },
   {
    "id": "YT-T-uDJMZxXVrNA-06",
@@ -3416,7 +3799,1751 @@
    "source_file": "muse_2026-12-01_batch2.csv",
    "review_status": "PENDING_OWNER_REVIEW",
    "duplicate_of": null,
-   "hold_reason": null
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-RDsxacK7uY4-01",
+   "video_id": "RDsxacK7uY4",
+   "url": "https://www.youtube.com/watch?v=RDsxacK7uY4",
+   "channel": "어센틱마인드 AuthenticMind",
+   "reliability_tier": "TIER_3",
+   "presenter": null,
+   "published_at": "2026-05-23",
+   "at": "6:18",
+   "title": "수시 본진 우선",
+   "tip": "2028학년도 전체 모집은 수시 80.8%, 정시 19.2%로 수시가 역대 최대라, 수능 올인보다 학생부 위주 수시를 본진으로 삼아야 한다.",
+   "reason": "자막 6:18 「80대 20」, 4:40 「80.8%로 역대 수시 최대 비중」, 챕터 제목 「348,789명 분해」",
+   "audience": "현 고2 이하(2028학년도 이후)",
+   "trust": [
+    "CONSISTENT_WITH_OFFICIAL"
+   ],
+   "also_in_request_no": "45",
+   "request_no": 44,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-RDsxacK7uY4-02",
+   "video_id": "RDsxacK7uY4",
+   "url": "https://www.youtube.com/watch?v=RDsxacK7uY4",
+   "channel": "어센틱마인드 AuthenticMind",
+   "reliability_tier": "TIER_3",
+   "presenter": null,
+   "published_at": "2026-05-23",
+   "at": "8:13",
+   "title": "비수도권은 수시가 압도적",
+   "tip": "비수도권 대학은 수시 약 90%, 정시 약 10%라 정시만 노리면 문이 10명 중 1명 수준이다.",
+   "reason": "자막 8:13 「수시가 90% 정시가 10%」, 8:27 「비수도권은 정시가 10명 중에 한 명」",
+   "audience": "비수도권 지망 현 고2 이하",
+   "trust": [
+    "CONSISTENT_WITH_OFFICIAL"
+   ],
+   "also_in_request_no": "42",
+   "request_no": 44,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-RDsxacK7uY4-03",
+   "video_id": "RDsxacK7uY4",
+   "url": "https://www.youtube.com/watch?v=RDsxacK7uY4",
+   "channel": "어센틱마인드 AuthenticMind",
+   "reliability_tier": "TIER_3",
+   "presenter": null,
+   "published_at": "2026-05-23",
+   "at": "10:34",
+   "title": "상위권도 학종이 최대 문",
+   "tip": "어떤 대학군에서도 수능 선발 비중이 학종·학생부 위주를 넘지 않으며, 서울대는 학종이 정시의 두 배다.",
+   "reason": "자막 10:34 「단 하나의 군도 수능의 선발 비중이 학종보다 큰 경우는 없다」, 13:03 「서울대 학종이 정시에 두 배」",
+   "audience": "상위권 지망 현 고2 이하",
+   "trust": [
+    "CONSISTENT_WITH_OFFICIAL"
+   ],
+   "also_in_request_no": null,
+   "request_no": 44,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-RDsxacK7uY4-04",
+   "video_id": "RDsxacK7uY4",
+   "url": "https://www.youtube.com/watch?v=RDsxacK7uY4",
+   "channel": "어센틱마인드 AuthenticMind",
+   "reliability_tier": "TIER_3",
+   "presenter": null,
+   "published_at": "2026-05-23",
+   "at": "18:03",
+   "title": "SKY 수능최저 미적용 전형 노리기",
+   "tip": "SKY에서 수능최저를 적용하지 않는 전형 인원이 57.8%에 달하고, 고려대는 미적용 인원이 571명에서 1,258명으로 두 배 이상 늘었다.",
+   "reason": "자막 18:03 「57.8%」, 18:25 「571명에서 1,258명으로 두 배 이상」",
+   "audience": "SKY 지망 현 고2 이하",
+   "trust": [
+    "CONSISTENT_WITH_OFFICIAL"
+   ],
+   "also_in_request_no": null,
+   "request_no": 44,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-RDsxacK7uY4-05",
+   "video_id": "RDsxacK7uY4",
+   "url": "https://www.youtube.com/watch?v=RDsxacK7uY4",
+   "channel": "어센틱마인드 AuthenticMind",
+   "reliability_tier": "TIER_3",
+   "presenter": null,
+   "published_at": "2026-05-23",
+   "at": "19:45",
+   "title": "수능최저는 자격선, 3개 영역만 집중",
+   "tip": "수능최저는 통과·탈락만 가르는 자격선으로, 기준을 넘기면 추가 가점이 없으므로 목표 대학 최저에 해당하는 3개 영역만 골라 준비하는 것이 효율적이다.",
+   "reason": "자막 19:45 「통과랑 탈락만 가르는 자격선」, 20:07 「3합 7만 넘으면 그냥 통과」, 21:40 목표 대학 최저 3개 영역 집중 전략",
+   "audience": "수능최저 적용 전형 지망 현 고2 이하",
+   "trust": [
+    "PERSONAL_OPINION"
+   ],
+   "also_in_request_no": "53",
+   "request_no": 44,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-RDsxacK7uY4-06",
+   "video_id": "RDsxacK7uY4",
+   "url": "https://www.youtube.com/watch?v=RDsxacK7uY4",
+   "channel": "어센틱마인드 AuthenticMind",
+   "reliability_tier": "TIER_3",
+   "presenter": null,
+   "published_at": "2026-05-23",
+   "at": "25:35",
+   "title": "서울대 정시도 학생부 40%",
+   "tip": "서울대 정시 2단계 학생부 반영이 2027학년도 20%에서 2028학년도 40%로 늘고 정성평가만 반영하며 평가 등급도 3개에서 6개로 세분화됐다.",
+   "reason": "자막 25:35 「2027년 20% 반영, 2028년 40% 반영」, 26:48 「정성 평가만 본다」, 26:00 「여섯 개 등급」",
+   "audience": "서울대 정시 지망 현 고2 이하",
+   "trust": [
+    "CONSISTENT_WITH_OFFICIAL"
+   ],
+   "also_in_request_no": "45, 54",
+   "request_no": 44,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-RDsxacK7uY4-07",
+   "video_id": "RDsxacK7uY4",
+   "url": "https://www.youtube.com/watch?v=RDsxacK7uY4",
+   "channel": "어센틱마인드 AuthenticMind",
+   "reliability_tier": "TIER_3",
+   "presenter": null,
+   "published_at": "2026-05-23",
+   "at": "28:51",
+   "title": "수능 변별 약화, 세특이 당락 가름",
+   "tip": "수능 반영이 표준점수에서 등급·백분위로 바뀌어 미세 변별이 약해졌고, 내신 5등급제에서 1등급이 10%까지 넓어져 세특 정성평가의 미세한 차이가 당락을 가른다.",
+   "reason": "자막 29:08 「표준점수에서 등급 백분위로 미세한 변별 약화」, 39:39 「1등급은 10%까지」, 39:53 「정성 평가의 미세한 차이에서 갈린다」",
+   "audience": "현 고2 이하",
+   "trust": [
+    "PERSONAL_OPINION"
+   ],
+   "also_in_request_no": null,
+   "request_no": 44,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-ea1NUYjcX-I-01",
+   "video_id": "ea1NUYjcX-I",
+   "url": "https://www.youtube.com/watch?v=ea1NUYjcX-I",
+   "channel": "IDA입시연구소",
+   "reliability_tier": "TIER_3",
+   "presenter": "박경진",
+   "published_at": "2026-05-19",
+   "at": "1:03",
+   "title": "수시 80%·정시 19% 시대, 1학년부터 내신·학교생활을 착실히 관리해야 한다",
+   "tip": "2028학년도 수시 80%, 정시 19%로 정시 막판 뒤집기가 줄어드므로 1~3학년 내내 내신과 학교생활을 꾸준히 챙기는 것이 유리하다.",
+   "reason": "영상은 2002년 정시 71%·수시 28%에서 2028년 수시 80%·정시 19%로 역전됐다고 설명하고, 이를 근거로 1학년부터 착실한 학교생활을 강조한다(1:13).",
+   "audience": "현 고2 이하, 2028 이후 수험생",
+   "trust": [
+    "CONSISTENT_WITH_OFFICIAL"
+   ],
+   "also_in_request_no": "44",
+   "request_no": 45,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-ea1NUYjcX-I-02",
+   "video_id": "ea1NUYjcX-I",
+   "url": "https://www.youtube.com/watch?v=ea1NUYjcX-I",
+   "channel": "IDA입시연구소",
+   "reliability_tier": "TIER_3",
+   "presenter": "박경진",
+   "published_at": "2026-05-19",
+   "at": "5:46",
+   "title": "서울대 정시 준비생도 학생부를 챙겨야 한다",
+   "tip": "서울대 정시는 1단계 수능 100%로 3배수를 뽑고 2단계에서 1단계 성적 60%와 교과역량평가 40%를 반영하므로, 정시로 준비해도 학생부 관리가 필수이다.",
+   "reason": "영상은 교과역량평가 40% 반영을 두고 학생부를 챙기지 않으면 큰 불이익이 될 수 있다고 설명한다(6:03).",
+   "audience": "서울대 정시 목표 현 고2 이하",
+   "trust": [
+    "CONSISTENT_WITH_OFFICIAL"
+   ],
+   "also_in_request_no": "44",
+   "request_no": 45,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-ea1NUYjcX-I-03",
+   "video_id": "ea1NUYjcX-I",
+   "url": "https://www.youtube.com/watch?v=ea1NUYjcX-I",
+   "channel": "IDA입시연구소",
+   "reliability_tier": "TIER_3",
+   "presenter": "박경진",
+   "published_at": "2026-05-19",
+   "at": "9:49",
+   "title": "연세대·한양대·시립대 정시는 수능 100% 전형이 없어 학생부가 필수이다",
+   "tip": "연세대·한양대·시립대는 수능 90%에 서류 10%를 반영하고 수능 100% 전형이 없으므로, 이 대학들을 정시로 노리면 수능과 함께 학생부를 반드시 챙겨야 한다. 시립대는 교과 18%·출결 2% 반영이다.",
+   "reason": "영상은 수능 100은 있느냐 했을 때 그런 전형이 없다고 명시한다(9:57). 동국대 수능 80%·교과 20%, 홍익대 수능 90%·교과 10%도 같은 흐름이다(10:18).",
+   "audience": "연세대·한양대·시립대 정시 목표 현 고2 이하",
+   "trust": [
+    "CONSISTENT_WITH_OFFICIAL"
+   ],
+   "also_in_request_no": "22, 23, 54",
+   "request_no": 45,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-ea1NUYjcX-I-04",
+   "video_id": "ea1NUYjcX-I",
+   "url": "https://www.youtube.com/watch?v=ea1NUYjcX-I",
+   "channel": "IDA입시연구소",
+   "reliability_tier": "TIER_3",
+   "presenter": "박경진",
+   "published_at": "2026-05-19",
+   "at": "11:38",
+   "title": "교과전형도 정성평가와 출결 반영이 확대되니 서류·출결까지 관리해야 한다",
+   "tip": "연세대 교과전형은 1단계 5배수 정량평가 후 2단계에서 정량·정성을 섞고, 한국외대는 정량 70%·정성 30%, 이화여대는 정량 80%·정성 15%·출결 5%를 반영하므로 점수만으로 승부하기 어려워졌다.",
+   "reason": "영상은 교과전형이 정성평가 확대와 출결 반영으로 바뀌었다고 정리한다(11:38).",
+   "audience": "교과전형 목표 현 고2 이하",
+   "trust": [
+    "CONSISTENT_WITH_OFFICIAL"
+   ],
+   "also_in_request_no": "22, 23",
+   "request_no": 45,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-ea1NUYjcX-I-05",
+   "video_id": "ea1NUYjcX-I",
+   "url": "https://www.youtube.com/watch?v=ea1NUYjcX-I",
+   "channel": "IDA입시연구소",
+   "reliability_tier": "TIER_3",
+   "presenter": "박경진",
+   "published_at": "2026-05-19",
+   "at": "13:20",
+   "title": "교과전형은 졸업생 지원이 제한되니 재학생 시기에 전략을 짜야 한다",
+   "tip": "건국대·동국대를 제외한 주요 대학들이 교과전형에서 졸업생을 받지 않으므로, 재학생은 고3 때 교과전형을 쓸 수 있는 기회를 놓치지 말고 준비해야 한다.",
+   "reason": "영상은 건국대 동국대 제외한 모든 학교들이 졸업생을 허락하지 않습니다라고 설명한다(13:20). 건국대·동국대는 졸업생을 따로 뽑는다고 한다(15:40).",
+   "audience": "교과전형 목표 재학생(현 고2 이하)",
+   "trust": [
+    "CONSISTENT_WITH_OFFICIAL"
+   ],
+   "also_in_request_no": "42, 43",
+   "request_no": 45,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-ea1NUYjcX-I-06",
+   "video_id": "ea1NUYjcX-I",
+   "url": "https://www.youtube.com/watch?v=ea1NUYjcX-I",
+   "channel": "IDA입시연구소",
+   "reliability_tier": "TIER_3",
+   "presenter": "박경진",
+   "published_at": "2026-05-19",
+   "at": "19:11",
+   "title": "학종에서는 수능 최저가 핵심 키포인트이므로 최저 충족을 전제로 지원 전략을 짜야 한다",
+   "tip": "서강대 학종 최저 신설, 한양대 학업형 확대·서류형 폐지 등 대학들이 수능 최저를 만들고 없애며 조정하고 있어, 학종 지원 시 최저 유무와 수준을 먼저 확인해야 한다.",
+   "reason": "영상은 수능 최저가 정시·교과·학종 세 전형의 키포인트가 될 가능성이 매우 높다고 강조한다(19:11).",
+   "audience": "학종 목표 현 고2 이하",
+   "trust": [
+    "CONSISTENT_WITH_OFFICIAL"
+   ],
+   "also_in_request_no": null,
+   "request_no": 45,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-ea1NUYjcX-I-07",
+   "video_id": "ea1NUYjcX-I",
+   "url": "https://www.youtube.com/watch?v=ea1NUYjcX-I",
+   "channel": "IDA입시연구소",
+   "reliability_tier": "TIER_3",
+   "presenter": "박경진",
+   "published_at": "2026-05-19",
+   "at": "23:21",
+   "title": "일반고 학생은 서울대 지역균형전형 증원을 노리고, 서류 100% 전형은 조심해야 한다",
+   "tip": "서울대 지역균형전형이 214명 증원되고 학교당 3명까지 추천받으므로 일반고 학생은 지균을 노리는 것이 유리하다. 반면 면접·최저 없는 서류 100% 전형은 고대·성대·서강대 3개교만 남았고 일반고에 불리하다고 본다.",
+   "reason": "영상은 지균 증원을 약 50% 증원으로 설명하고(23:38), 서류 100% 전형 축소를 28:43에 정리한다. 일반고가 서류 100% 전형에 쓰면 안 된다는 부분은 소장의 판단이다.",
+   "audience": "일반고 현 고2 이하",
+   "trust": [
+    "CONSISTENT_WITH_OFFICIAL",
+    "PERSONAL_OPINION"
+   ],
+   "also_in_request_no": null,
+   "request_no": 45,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-dbN_KdkSK9I-01",
+   "video_id": "dbN_KdkSK9I",
+   "url": "https://www.youtube.com/watch?v=dbN_KdkSK9I",
+   "channel": "바이브온(VIBEON)",
+   "reliability_tier": "TIER_3",
+   "presenter": null,
+   "published_at": "2026-05-09",
+   "at": "2:57~3:12",
+   "title": "5등급제 1등급 희소성 오해 바로잡기",
+   "tip": "1등급 비율이 10%로 넓어졌다고 1등급이 쉬워진 것은 아니며, 전 과목 1등급은 전체의 약 2% 수준으로 여전히 드물다고 본다.",
+   "reason": "자막에서 1등급 비율이 그렇게 높지 않다고 하고, 전 과목 1등급이 2% 정도밖에 안 된다고 함. 4%에서 10%로의 확대는 상대평가 틀 안의 변화임.",
+   "audience": "고1·고2, 5등급제 불안감을 가진 경우",
+   "trust": [
+    "PREDICTION"
+   ],
+   "also_in_request_no": "41, 58",
+   "request_no": 46,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-dbN_KdkSK9I-02",
+   "video_id": "dbN_KdkSK9I",
+   "url": "https://www.youtube.com/watch?v=dbN_KdkSK9I",
+   "channel": "바이브온(VIBEON)",
+   "reliability_tier": "TIER_3",
+   "presenter": null,
+   "published_at": "2026-05-09",
+   "at": "5:39~6:54",
+   "title": "교과전형의 서류·이수과목 대비",
+   "tip": "교과전형에서도 내신 숫자만 관리하지 말고, 지원 학과 관련 과목을 이수하고 서류평가에 대비해야 한다. 한양대 교과전형은 교과 90·서류 10에서 2028부터 교과 60·서류 40으로 바뀐다고 한다.",
+   "reason": "자막 「교과전형이 거의 학종화됐어요」, 한양대 수치 인용, 「이수 과목을 되게 중요하게 봐야지」라는 취지. 정시도 수능 100%에서 수능+학생부로 바뀌는 흐름이 언급됨.",
+   "audience": "고1·고2, 교과전형 목표",
+   "trust": [
+    "CONSISTENT_WITH_OFFICIAL"
+   ],
+   "also_in_request_no": "40, 43",
+   "request_no": 46,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-dbN_KdkSK9I-03",
+   "video_id": "dbN_KdkSK9I",
+   "url": "https://www.youtube.com/watch?v=dbN_KdkSK9I",
+   "channel": "바이브온(VIBEON)",
+   "reliability_tier": "TIER_3",
+   "presenter": null,
+   "published_at": "2026-05-09",
+   "at": "7:08~8:25",
+   "title": "내신·생기부·수능 순서 설계",
+   "tip": "고1·고2는 빠르면 2학년 1학기까지 내신을 최대한 챙기고, 이후 수능 비중을 키우되 내신의 끈을 끝까지 놓지 말아야 한다. 영상은 순서를 내신, 학생부, 수능으로 제시한다.",
+   "reason": "자막 「2학년 1학기까지 내신에 주력」, 「내신의 끈은 절대 끝까지 놓지 말아야」, 「내신 학생부 수능」 순서 제시, 정시에서도 내신 비중 확대 언급.",
+   "audience": "고1·고2, 수시·정시 병행",
+   "trust": [
+    "PERSONAL_OPINION"
+   ],
+   "also_in_request_no": null,
+   "request_no": 46,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-dbN_KdkSK9I-04",
+   "video_id": "dbN_KdkSK9I",
+   "url": "https://www.youtube.com/watch?v=dbN_KdkSK9I",
+   "channel": "바이브온(VIBEON)",
+   "reliability_tier": "TIER_3",
+   "presenter": null,
+   "published_at": "2026-05-09",
+   "at": "8:26~9:22",
+   "title": "1등급은 출발선, 변별은 이수과목·생기부·면접·수능최저",
+   "tip": "내신 1등급은 합격 보증서가 아니라 출발선이며, 이후 경쟁은 이수과목, 생기부 내용, 수능 최저기준, 면접 고도화로 갈린다고 본다.",
+   "reason": "자막 「보증서가 아니라 합격의 출발선」, 「10%로 늘어나니까」라는 인플레이션 인식과 함께 세 가지 변별 요소 열거.",
+   "audience": "고1·고2, 1등급권",
+   "trust": [
+    "PREDICTION"
+   ],
+   "also_in_request_no": null,
+   "request_no": 46,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-dbN_KdkSK9I-05",
+   "video_id": "dbN_KdkSK9I",
+   "url": "https://www.youtube.com/watch?v=dbN_KdkSK9I",
+   "channel": "바이브온(VIBEON)",
+   "reliability_tier": "TIER_3",
+   "presenter": null,
+   "published_at": "2026-05-09",
+   "at": "9:44~10:39",
+   "title": "진로 도배가 아닌 교과 역량 중심 생기부",
+   "tip": "생기부 모든 항목을 진로 활동으로 도배하지 말고, 수업 시간 수행·발표·토론 안에서 교과 역량을 드러내는 것이 우선이다.",
+   "reason": "자막에서 진로로 도배된 생기부는 역량을 보기 어렵고 「교과 역량을 보여주는게 제일 중요하다」고 함.",
+   "audience": "고1·고2, 생기부 작성",
+   "trust": [
+    "PERSONAL_OPINION"
+   ],
+   "also_in_request_no": null,
+   "request_no": 46,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-dbN_KdkSK9I-06",
+   "video_id": "dbN_KdkSK9I",
+   "url": "https://www.youtube.com/watch?v=dbN_KdkSK9I",
+   "channel": "바이브온(VIBEON)",
+   "reliability_tier": "TIER_3",
+   "presenter": null,
+   "published_at": "2026-05-09",
+   "at": "14:48~18:22",
+   "title": "세특은 길이보다 질, 과정·동기를 남길 것",
+   "tip": "세특이 교사 역량에 영향을 받는다는 점을 인정하되, 학생은 선생님께 잘 보이기보다 수업 안에서 역량을 드러내고, 짧아도 역량이 드러나는지 질을 점검해야 한다. 탐구보고서는 내용만 나열하지 말고 과정이나 동기를 써야 한다.",
+   "reason": "자막 「어느 정도 팩트」, 「수업 시간 외적으로 가서 선생님한테 잘 보이고」는 의미가 적다고 함, 「보고서 내용만 쓰면 그건 꽝」, 과정·동기 언급.",
+   "audience": "고1·고2, 세특이 약하다고 느끼는 경우",
+   "trust": [
+    "PERSONAL_OPINION"
+   ],
+   "also_in_request_no": "23, 58",
+   "request_no": 46,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-dbN_KdkSK9I-07",
+   "video_id": "dbN_KdkSK9I",
+   "url": "https://www.youtube.com/watch?v=dbN_KdkSK9I",
+   "channel": "바이브온(VIBEON)",
+   "reliability_tier": "TIER_3",
+   "presenter": null,
+   "published_at": "2026-05-09",
+   "at": "20:09~21:22",
+   "title": "멀티플레이어 전략, 어느 하나에 올인하지 말 것",
+   "tip": "하나만 잘해도 되는 시대는 지났으니 내신·수능·면접을 함께 가져가다 3학년이 될 때쯤 우선순위를 정하고, 정시 파이터식 올인은 피해야 한다.",
+   "reason": "자막 「멀티플레이어가 돼서 내신, 수능, 면접 모든 걸 다 잘해야」, 「어느 쪽 하나에 올인하기보다는 일단 다 가져가고」, 수능이 쉬워지면 수능 강점이 드러나지 않을 수 있다는 전망 포함.",
+   "audience": "고1·고2, 특히 2028 첫 적용 학년",
+   "trust": [
+    "PREDICTION"
+   ],
+   "also_in_request_no": null,
+   "request_no": 46,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-dbN_KdkSK9I-08",
+   "video_id": "dbN_KdkSK9I",
+   "url": "https://www.youtube.com/watch?v=dbN_KdkSK9I",
+   "channel": "바이브온(VIBEON)",
+   "reliability_tier": "TIER_3",
+   "presenter": null,
+   "published_at": "2026-05-09",
+   "at": "21:40~22:19",
+   "title": "개인화된 생기부로 차별화",
+   "tip": "복사·붙여넣기식 공통 내용은 흐리게 처리돼 평가되지 않으므로, 개인의 차별화된 기록으로 생기부를 개인화해야 한다.",
+   "reason": "자막 「글자(생기부)가 숫자를 도울 수 있다」, 공통 내용이 있으면 「흐리게 처리한다」, 「평가 안 하겠다는 얘기예요」.",
+   "audience": "고1·고2, 내신 동점 경쟁",
+   "trust": [
+    "PERSONAL_OPINION"
+   ],
+   "also_in_request_no": null,
+   "request_no": 46,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-aV5dSsiQCmw-01",
+   "video_id": "aV5dSsiQCmw",
+   "url": "https://www.youtube.com/watch?v=aV5dSsiQCmw",
+   "channel": "입시천재 펜타킬",
+   "reliability_tier": "TIER_3",
+   "presenter": "펜타킬",
+   "published_at": "2026-05-07",
+   "at": "3:47",
+   "title": "5등급제 '올 1등급 속출' 설에 흔들리지 말 것",
+   "tip": "내신 5등급제만으로 1등급이 대량으로 나온다고 단정하지 말고, 실제 성적을 보고 판단하세요. 과목 수 증가와 평가 방식의 불확실성 때문에 오히려 올 1등급은 어렵다는 것이 영상의 주장입니다.",
+   "reason": "영상은 「올 1등급 어렵다」는 자신의 과거 예측을 상기시키고, 서울·부산교육청의 1학년 성적 공개 결과 생각보다 1등급이 많지 않았다고 말합니다(5:29). 중앙대가 변별이 잘 된다고 보고 교과전형으로 가겠다는 판단도 인용합니다(5:52).",
+   "audience": "현 고2 이하(2028 대입 대상), 내신 5등급제 불안이 있는 경우",
+   "trust": [
+    "PERSONAL_OPINION"
+   ],
+   "also_in_request_no": null,
+   "request_no": 47,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-aV5dSsiQCmw-02",
+   "video_id": "aV5dSsiQCmw",
+   "url": "https://www.youtube.com/watch?v=aV5dSsiQCmw",
+   "channel": "입시천재 펜타킬",
+   "reliability_tier": "TIER_3",
+   "presenter": "펜타킬",
+   "published_at": "2026-05-07",
+   "at": "6:23",
+   "title": "비교과·생기부 선행에 에너지를 쓰지 말 것",
+   "tip": "내신·수능 변별력이 무너졌으니 비교과를 선행해야 한다는 말에 따라 생기부 선행반 등에 힘을 쓰지 말고, 내신 공부에 집중하세요. 쓸데없는 곳에 에너지를 쓰면 원래 받아야 할 내신보다 성적이 나빠질 수 있습니다.",
+   "reason": "영상은 「비교과 가스라이팅」을 당했다고 표현하고, 비교과 선행반 이야기를 듣고 학부모가 당할 정도는 아니라고 생각했으나 실제로 잘 통했다고 말합니다(6:31-7:10). 그런 에너지가 내신 성적 하락으로 이어진 학생이 많을 것이라고 합니다(7:33).",
+   "audience": "현 고2 이하, 생기부·비교과 선행 권유를 받은 경우",
+   "trust": [
+    "PERSONAL_OPINION"
+   ],
+   "also_in_request_no": null,
+   "request_no": 47,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-aV5dSsiQCmw-03",
+   "video_id": "aV5dSsiQCmw",
+   "url": "https://www.youtube.com/watch?v=aV5dSsiQCmw",
+   "channel": "입시천재 펜타킬",
+   "reliability_tier": "TIER_3",
+   "presenter": "펜타킬",
+   "published_at": "2026-05-07",
+   "at": "10:06",
+   "title": "통합수능이어도 수능 변별력이 사라진다고 보지 말 것",
+   "tip": "통합형 수능, 통합사회·통합과학, 미적분Ⅱ 제외 등을 이유로 수능 변별력이 없어진다고 단정하지 마세요. 수능의 변별력은 출제 범위나 과목 내용이 아니라 평가원의 출제 설계가 정합니다.",
+   "reason": "영상은 「내용과 변별은 다른 개념」이라 하고, 초등학교 교과서를 범위로 해도 변별이 된다고 말합니다(10:12-10:20). 정해진 시간에 출제자 의도를 파악해 틀리라고 낸 문제를 피하는 훈련이 수능이라고 설명합니다(11:04).",
+   "audience": "현 고2 이하, 통합수능 변별력 논란에 불안한 경우",
+   "trust": [
+    "PERSONAL_OPINION"
+   ],
+   "also_in_request_no": null,
+   "request_no": 47,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-aV5dSsiQCmw-04",
+   "video_id": "aV5dSsiQCmw",
+   "url": "https://www.youtube.com/watch?v=aV5dSsiQCmw",
+   "channel": "입시천재 펜타킬",
+   "reliability_tier": "TIER_3",
+   "presenter": "펜타킬",
+   "published_at": "2026-05-07",
+   "at": "13:56",
+   "title": "정시 정성평가 도입을 '수능 변별력 저하 때문'으로 오해하지 말 것",
+   "tip": "서울대 등의 정시 정성평가 도입을 통합수능 변별력 부족의 대응으로만 해석하지 마세요. 영상은 그 이유가 고교학점제 때문이며, 대학이 다양한 학생을 선발하기 위해 여러 방식을 함께 써보는 것이라고 주장합니다.",
+   "reason": "영상은 정성평가 도입 이유가 고교학점제 때문이라고 단정적으로 말하고(13:56), 「다양하게 만나서 다양하게 원하는 학생을 선발」하기 위함이라고 설명합니다(16:27). 2017년 영어 절대평가 도입 때도 같은 변별력 위기 주장이 나왔으나 국수탐만으로 변별됐다는 2016년 기사 사례를 듭니다(12:48-13:30).",
+   "audience": "현 고2 이하, 정시 정성평가의 의미를 묻는 경우",
+   "trust": [
+    "PREDICTION"
+   ],
+   "also_in_request_no": null,
+   "request_no": 47,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-aV5dSsiQCmw-05",
+   "video_id": "aV5dSsiQCmw",
+   "url": "https://www.youtube.com/watch?v=aV5dSsiQCmw",
+   "channel": "입시천재 펜타킬",
+   "reliability_tier": "TIER_3",
+   "presenter": "펜타킬",
+   "published_at": "2026-05-07",
+   "at": "2:15",
+   "title": "권장과목·선택과목의 대입 영향은 누적 결과로 확인하기",
+   "tip": "권장과목을 했는지 안 했는지가 실제 대입에 어떤 영향을 주는지는 아직 단정하지 말고, 입시 결과가 누적된 뒤에 판단하세요. 예컨대 자연계 학생이 미적분을 안 듣고도 좋은 대학 공대에 갈 수 있는지는 누적돼봐야 알 수 있는 문제입니다.",
+   "reason": "영상은 입시는 몇 년간 결과가 누적돼야 실체를 확인할 수 있다고 말하고(1:44), 권장 과목 관련 영향도 「누적이 돼봐야 알 수 있는 거예요」라고 합니다(2:24).",
+   "audience": "현 고2 이하, 권장·선택과목 선택을 앞둔 경우",
+   "trust": [
+    "PREDICTION"
+   ],
+   "also_in_request_no": null,
+   "request_no": 47,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-aV5dSsiQCmw-06",
+   "video_id": "aV5dSsiQCmw",
+   "url": "https://www.youtube.com/watch?v=aV5dSsiQCmw",
+   "channel": "입시천재 펜타킬",
+   "reliability_tier": "TIER_3",
+   "presenter": "펜타킬",
+   "published_at": "2026-05-07",
+   "at": "19:46",
+   "title": "모르겠으면 확실한 것, 공부에 집중할 것",
+   "tip": "2028 대입의 불확실한 정보에 흔들리며 의사결정을 미루지 말고, 모르겠으면 공부를 하세요. 공부로 대학을 가는 본질은 바뀌지 않는다는 것이 영상의 마무리 처방입니다.",
+   "reason": "영상은 마지막에 「일단 공부하세요. 그냥 모르겠으면 공부하세요」라고 말하고, 확실한 것을 계속 시켜야 한다고 합니다(19:46-19:54). 앞부분에서도 검증되지 않은 정보를 기준으로 한 학부모의 의사결정이 학생에게 피해를 준다고 지적합니다(7:48-8:30).",
+   "audience": "현 고2 이하, 정보 과잉으로 불안한 경우",
+   "trust": [
+    "PERSONAL_OPINION"
+   ],
+   "also_in_request_no": "22",
+   "request_no": 47,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-no5MxDnvrNw-01",
+   "video_id": "no5MxDnvrNw",
+   "url": "https://www.youtube.com/watch?v=no5MxDnvrNw",
+   "channel": "휴브레인입시컨설팅",
+   "reliability_tier": "TIER_3",
+   "presenter": "신동엽",
+   "published_at": "2026-10-07",
+   "at": "21:35",
+   "title": "2028 지방 의대 수능최저 목표는 3합4",
+   "tip": "지방 의대는 울산대를 제외하고 대부분 3합4 이하이므로, 3합4를 맞추는 것을 우선 목표로 삼는다.",
+   "reason": "21:35~21:50에 「3합4를 맞추면 모든 데를 맞추니까」 취지로 말하고, 울산대는 예외로 언급한다.",
+   "audience": "현 고2·2028 지방 의대 지원자",
+   "trust": [
+    "CONSISTENT_WITH_OFFICIAL"
+   ],
+   "also_in_request_no": null,
+   "request_no": 53,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-no5MxDnvrNw-02",
+   "video_id": "no5MxDnvrNw",
+   "url": "https://www.youtube.com/watch?v=no5MxDnvrNw",
+   "channel": "휴브레인입시컨설팅",
+   "reliability_tier": "TIER_3",
+   "presenter": "신동엽",
+   "published_at": "2026-10-07",
+   "at": "21:59",
+   "title": "수학 1등급과 통합사회·통합과학 관리",
+   "tip": "수학 포함 최저가 많으므로 수학 1등급을 노리고, 통합사회·통합과학 평균을 반영하는 전형도 있어 통합 탐구도 관리한다.",
+   "reason": "21:59~22:12에 수학 1등급 노력과 통합사회·통합과학 관리를 언급한다.",
+   "audience": "현 고2·2028 지방 의대 지원자",
+   "trust": [
+    "PERSONAL_OPINION"
+   ],
+   "also_in_request_no": null,
+   "request_no": 53,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-no5MxDnvrNw-03",
+   "video_id": "no5MxDnvrNw",
+   "url": "https://www.youtube.com/watch?v=no5MxDnvrNw",
+   "channel": "휴브레인입시컨설팅",
+   "reliability_tier": "TIER_3",
+   "presenter": "신동엽",
+   "published_at": "2026-10-07",
+   "at": "22:12",
+   "title": "교과·일괄합산 학종은 수능최저가 우선",
+   "tip": "교과와 일괄합산 학종에서는 수능최저를 맞춰야 기회가 오므로, 수능최저 충족을 최우선으로 둔다.",
+   "reason": "22:12~22:21에 「수능최저가 우선」 취지로 말한다.",
+   "audience": "현 고2·교과/일괄합산 지원자",
+   "trust": [
+    "PERSONAL_OPINION"
+   ],
+   "also_in_request_no": "44",
+   "request_no": 53,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-no5MxDnvrNw-04",
+   "video_id": "no5MxDnvrNw",
+   "url": "https://www.youtube.com/watch?v=no5MxDnvrNw",
+   "channel": "휴브레인입시컨설팅",
+   "reliability_tier": "TIER_3",
+   "presenter": "신동엽",
+   "published_at": "2026-10-07",
+   "at": "22:21",
+   "title": "단계별 학종은 1단계 통과가 우선",
+   "tip": "단계별 학종에서는 1단계에 합격해야 수능최저가 의미가 있으므로, 내신과 학생부 관리로 1단계 통과를 먼저 노린다.",
+   "reason": "22:21~22:39에 1단계 통과 후 최저가 이어진다고 말한다.",
+   "audience": "현 고2·단계별 학종 지원자",
+   "trust": [
+    "PERSONAL_OPINION"
+   ],
+   "also_in_request_no": null,
+   "request_no": 53,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-no5MxDnvrNw-05",
+   "video_id": "no5MxDnvrNw",
+   "url": "https://www.youtube.com/watch?v=no5MxDnvrNw",
+   "channel": "휴브레인입시컨설팅",
+   "reliability_tier": "TIER_3",
+   "presenter": "신동엽",
+   "published_at": "2026-10-07",
+   "at": "05:48",
+   "title": "2028 탐구는 사회·과학 평균, 통합사회·통합과학 대비",
+   "tip": "2028 탐구 반영이 사회·과학 평균, 통합사회·통합과학 등으로 바뀌므로, 과탐 2과목 평균 방식에 머무르지 말고 바뀐 반영 방식을 확인한다.",
+   "reason": "05:48~06:33 순천향·가톨릭관동대 등의 탐구 반영 변경, 07:29~07:56 지역의사선발 탐구 반영 설명이 있다.",
+   "audience": "현 고2·2028 지방 의대 지원자",
+   "trust": [
+    "CONSISTENT_WITH_OFFICIAL"
+   ],
+   "also_in_request_no": "22",
+   "request_no": 53,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-no5MxDnvrNw-06",
+   "video_id": "no5MxDnvrNw",
+   "url": "https://www.youtube.com/watch?v=no5MxDnvrNw",
+   "channel": "휴브레인입시컨설팅",
+   "reliability_tier": "TIER_3",
+   "presenter": "신동엽",
+   "published_at": "2026-10-07",
+   "at": "04:02",
+   "title": "충족률 미발표 대학은 유사 지역·유사 최저로 추정",
+   "tip": "충족률을 발표하지 않은 대학은 유사 지역·유사 최저(3합4·3합5·3합6) 대학의 충족률을 참고하면 ±5% 정도 차이로 추정할 수 있다.",
+   "reason": "03:54~04:28에 유사 지역 의대 충족률을 적용하면 「±5% 정도」 차이로 본다고 말한다.",
+   "audience": "현 고2·미발표 대학 지원자",
+   "trust": [
+    "PREDICTION"
+   ],
+   "also_in_request_no": null,
+   "request_no": 53,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-no5MxDnvrNw-07",
+   "video_id": "no5MxDnvrNw",
+   "url": "https://www.youtube.com/watch?v=no5MxDnvrNw",
+   "channel": "휴브레인입시컨설팅",
+   "reliability_tier": "TIER_3",
+   "presenter": "신동엽",
+   "published_at": "2026-10-07",
+   "at": "24:15",
+   "title": "11월 모의고사 결과를 겨울방학 전략으로 연결",
+   "tip": "11월 모의고사 결과로 약한 부분을 파악해, 목표 대학의 수능최저를 맞추는 겨울방학 전략을 세운다.",
+   "reason": "24:15~24:22에 모의고사 결과를 토대로 약점을 보완해 겨울방학 전략을 세우라고 말한다.",
+   "audience": "현 고2",
+   "trust": [
+    "PERSONAL_OPINION"
+   ],
+   "also_in_request_no": null,
+   "request_no": 53,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-no5MxDnvrNw-08",
+   "video_id": "no5MxDnvrNw",
+   "url": "https://www.youtube.com/watch?v=no5MxDnvrNw",
+   "channel": "휴브레인입시컨설팅",
+   "reliability_tier": "TIER_3",
+   "presenter": "신동엽",
+   "published_at": "2026-10-07",
+   "at": "02:38",
+   "title": "동국대 WISE 전형 개편 확인",
+   "tip": "동국대 WISE는 지역인재(종합) 8명이 폐지되고 경북-종합이 4명에서 10명으로 늘어나므로, 2028 모집인원을 다시 확인한다.",
+   "reason": "02:38~02:46에 폐지와 10명 확대를 말한다.",
+   "audience": "현 고2·동국대 WISE 지원자",
+   "trust": [
+    "CONSISTENT_WITH_OFFICIAL"
+   ],
+   "also_in_request_no": null,
+   "request_no": 53,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-zmfHF85oi0w-01",
+   "video_id": "zmfHF85oi0w",
+   "url": "https://www.youtube.com/watch?v=zmfHF85oi0w",
+   "channel": "입시왕",
+   "reliability_tier": "TIER_3",
+   "presenter": null,
+   "published_at": "2026-10-05",
+   "at": "3:13",
+   "title": "2028 정시 100% 전형 축소와 교과 반영 정시의 현역 경쟁",
+   "tip": "2028부터 주요 대학의 정시 100% 선발 인원이 줄었으므로, 교과가 반영되는 정시까지 염두에 두고 학교생활을 챙기면 지원할 수 있는 길과 선택지가 넓어진다.",
+   "reason": "영상은 정시 100% 인원이 「확 줄어들었다」고 하고, 교과가 들어가면 「현역끼리의 경쟁」이 될 가능성이 높다고 말한다. 다만 구체적인 대학·인원 수치는 제시하지 않았다.",
+   "audience": "현 고2, 정시 준비 학생",
+   "trust": [
+    "PREDICTION"
+   ],
+   "also_in_request_no": "44, 45",
+   "request_no": 54,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-zmfHF85oi0w-02",
+   "video_id": "zmfHF85oi0w",
+   "url": "https://www.youtube.com/watch?v=zmfHF85oi0w",
+   "channel": "입시왕",
+   "reliability_tier": "TIER_3",
+   "presenter": null,
+   "published_at": "2026-10-05",
+   "at": "2:20",
+   "title": "학교생활 기본 충실과 출결 관리",
+   "tip": "내신 기간에는 최소 2주 정도는 내신 공부를 하고, 미인정 지각·결석을 조심하며 학교생활의 기본만 충실히 하는 것이 수능 공부와 병행 가능하다.",
+   "reason": "영상은 「내신할 때는 내신 공부」를 하고 출결 반영이 변형돼 들어가는 점을 들어 기본만 해도 충분하다고 말한다.",
+   "audience": "현 고2, 정시 지향 학생",
+   "trust": [
+    "PERSONAL_OPINION"
+   ],
+   "also_in_request_no": null,
+   "request_no": 54,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-zmfHF85oi0w-03",
+   "video_id": "zmfHF85oi0w",
+   "url": "https://www.youtube.com/watch?v=zmfHF85oi0w",
+   "channel": "입시왕",
+   "reliability_tier": "TIER_3",
+   "presenter": null,
+   "published_at": "2026-10-05",
+   "at": "5:09",
+   "title": "고2 2학기부터 수능 50%·주 3일 고정 학습",
+   "tip": "고2 2학기부터 공부 시간의 50%는 수능에 쓰고, 국어·통합사회·통합과학 인강을 일주일에 최소 3일 고정으로 진도를 뽑아 놓는다.",
+   "reason": "영상은 「2학년 2학기부터 50%」와 「일주일에 3일만」을 반복해 강조하고, 수학은 수능과 겹쳐 추가할 것이 없다고 말한다.",
+   "audience": "현 고2, 모의고사 상위권·내신 2등급대 학군지 학생",
+   "trust": [
+    "PERSONAL_OPINION"
+   ],
+   "also_in_request_no": "55",
+   "request_no": 54,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-zmfHF85oi0w-04",
+   "video_id": "zmfHF85oi0w",
+   "url": "https://www.youtube.com/watch?v=zmfHF85oi0w",
+   "channel": "입시왕",
+   "reliability_tier": "TIER_3",
+   "presenter": null,
+   "published_at": "2026-10-05",
+   "at": "3:35",
+   "title": "극단적 정시 올인 경계와 N수생 경쟁",
+   "tip": "정시 100% 전형은 N수생과 직접 경쟁하는 구간이므로, 정시만으로 극단적으로 올인하는 전략은 피하고 학교생활을 병행하는 편이 낫다.",
+   "reason": "영상은 정시 100%를 노리는 재수생들이 탐구만 보충해 들어올 수 있다고 말하며, 이를 「무조건 재수생하고 경쟁」하는 구간이라고 설명한다.",
+   "audience": "현 고2, 정시 올인 고려 학생",
+   "trust": [
+    "PREDICTION"
+   ],
+   "also_in_request_no": null,
+   "request_no": 54,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-zmfHF85oi0w-05",
+   "video_id": "zmfHF85oi0w",
+   "url": "https://www.youtube.com/watch?v=zmfHF85oi0w",
+   "channel": "입시왕",
+   "reliability_tier": "TIER_3",
+   "presenter": null,
+   "published_at": "2026-10-05",
+   "at": "8:01",
+   "title": "내신 2.5등급 학생의 3등급 제거와 한 과목 특화",
+   "tip": "내신 2.5등급(5등급제에서 3등급 다수) 학생은 3등급을 없애는 것을 목표로 삼고, 수능 과목 중 한 과목을 골라 1~2등급을 받을 수 있게 집중하며 수능최저도 노린다.",
+   "reason": "영상은 「3등급을 없애는 전략이 첫 번째」라며 한 과목을 골라 1·2등급을 만들라고 하고, 통사를 예로 들어 수능최저를 맞추는 방법도 제시한다.",
+   "audience": "현 고2, 내신 2.5등급·진로 미정 학생",
+   "trust": [
+    "PERSONAL_OPINION"
+   ],
+   "also_in_request_no": null,
+   "request_no": 54,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-zmfHF85oi0w-06",
+   "video_id": "zmfHF85oi0w",
+   "url": "https://www.youtube.com/watch?v=zmfHF85oi0w",
+   "channel": "입시왕",
+   "reliability_tier": "TIER_3",
+   "presenter": null,
+   "published_at": "2026-10-05",
+   "at": "9:38",
+   "title": "잘하는 과목 연계 비인기 전공으로 학종 준비",
+   "tip": "본인이 선택한 과목 중 가장 비인기 전공을 찾아(예: 물리 선택 시 건축·토목 계열) 그 전공과 관련된 활동을 지금부터 쌓아 학종으로 도전한다.",
+   "reason": "영상은 「제일 비인기 전공을 찾습니다」라고 하고, 관련 활동을 쌓으면 학종으로 해 볼 수 있는 길이 있다고 말한다.",
+   "audience": "현 고2, 내신 2.5등급·진로 미정 학생",
+   "trust": [
+    "PERSONAL_OPINION"
+   ],
+   "also_in_request_no": "55",
+   "request_no": 54,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-bDQePMO_FGU-01",
+   "video_id": "bDQePMO_FGU",
+   "url": "https://www.youtube.com/watch?v=bDQePMO_FGU",
+   "channel": "입시왕",
+   "reliability_tier": "TIER_3",
+   "presenter": null,
+   "published_at": "2026-10-01",
+   "at": "0:49~1:01",
+   "title": "선택과목 인원 감소로 인한 2학년 2학기 내신 하락은 구조적 현상",
+   "tip": "선택과목 이수 인원이 줄면 같은 실력으로도 등급이 떨어질 수밖에 없고, 2학년 2학기가 그 절정이므로 노력 부족으로만 보지 말고 전략을 바꿔야 한다.",
+   "reason": "자막에서 인원수 감소와 확률·구조를 하락 원인으로 들고 2학년 2학기를 절정이라 말한다.",
+   "audience": "현 고2, 2학년 2학기 내신 하락을 겪는 학생",
+   "trust": [
+    "PREDICTION"
+   ],
+   "also_in_request_no": null,
+   "request_no": 55,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-bDQePMO_FGU-02",
+   "video_id": "bDQePMO_FGU",
+   "url": "https://www.youtube.com/watch?v=bDQePMO_FGU",
+   "channel": "입시왕",
+   "reliability_tier": "TIER_3",
+   "presenter": null,
+   "published_at": "2026-10-01",
+   "at": "2:45~3:21",
+   "title": "4등급을 막는 방어 우선",
+   "tip": "1.5등급권은 올리기보다 3등급, 나아가 4등급이 생기지 않게 막는 것이 먼저이며, 교과 전형 배점에서 4등급부터 낙폭이 커 지원이 막히는 학교가 많아진다.",
+   "reason": "자막의 「3등급을 막자」, 「4등급부터는요」와 배점 낙폭 설명에 근거한다.",
+   "audience": "현 고2, 내신 1.5~2점대 학생",
+   "trust": [
+    "PREDICTION"
+   ],
+   "also_in_request_no": null,
+   "request_no": 55,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-bDQePMO_FGU-03",
+   "video_id": "bDQePMO_FGU",
+   "url": "https://www.youtube.com/watch?v=bDQePMO_FGU",
+   "channel": "입시왕",
+   "reliability_tier": "TIER_3",
+   "presenter": null,
+   "published_at": "2026-10-01",
+   "at": "4:18~4:35, 5:25~5:34",
+   "title": "1등급 가능 과목을 확정해 지키기",
+   "tip": "2등급을 1등급으로 올리는 것보다 이미 1등급을 받았던 과목이 떨어지지 않게 확정하는 것이 중요하고, 한문·일본어 등 1등급을 받을 수 있는 과목으로 1등급 개수를 늘린다.",
+   "reason": "자막에서 입시가 망하는 것은 「1이 2가 떨어지는 순간」이라 하고, 1등급 과목을 최대한 확보하라고 말한다.",
+   "audience": "현 고2, 1등급 과목이 있는 학생",
+   "trust": [
+    "PERSONAL_OPINION"
+   ],
+   "also_in_request_no": null,
+   "request_no": 55,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-bDQePMO_FGU-04",
+   "video_id": "bDQePMO_FGU",
+   "url": "https://www.youtube.com/watch?v=bDQePMO_FGU",
+   "channel": "입시왕",
+   "reliability_tier": "TIER_3",
+   "presenter": null,
+   "published_at": "2026-10-01",
+   "at": "5:54~6:46",
+   "title": "올리기 힘든 과목에 힘을 빼고 강점 과목에 재배분",
+   "tip": "덜 해도 2등급 밖으로 벗어나지 않을 과목을 골라 힘을 빼고, 수학·과학처럼 올려도 1등급이 안 나오는 과목에 과투자하지 말고 다른 과목을 한 번 더 본다.",
+   "reason": "자막에서 인문계는 수학·과학, 자연계는 사회 과목을 덜 열심히 할 과목으로 꼽고, 힘을 빼서 탐구·국어 과목을 보라고 말한다.",
+   "audience": "현 고2, 전 과목을 다 잘하려다 1등급이 흔들리는 학생",
+   "trust": [
+    "PERSONAL_OPINION"
+   ],
+   "also_in_request_no": null,
+   "request_no": 55,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-bDQePMO_FGU-05",
+   "video_id": "bDQePMO_FGU",
+   "url": "https://www.youtube.com/watch?v=bDQePMO_FGU",
+   "channel": "입시왕",
+   "reliability_tier": "TIER_3",
+   "presenter": null,
+   "published_at": "2026-10-01",
+   "at": "6:53~8:57",
+   "title": "1등급 과목 중심 진로 설계와 틈새 학과 발굴",
+   "tip": "1등급인 과목이 전공 적합성과 맞는지를 보고 목표 전공을 구체화하고, 경쟁률이 낮은 틈새 학과를 찾는다(예: 공대 지망이면 자동차 융합, 경영 지망이면 부동산, 생명 강점이면 산림·동물자원 계열).",
+   "reason": "자막에서 1등급 과목 중심으로 진로를 정하고, 국민대 자동차융합·부동산·생명 관련 대안 학과를 예로 든다.",
+   "audience": "현 고2, 1.5등급권으로 학종을 준비하는 학생",
+   "trust": [
+    "PERSONAL_OPINION"
+   ],
+   "also_in_request_no": "54",
+   "request_no": 55,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-bDQePMO_FGU-06",
+   "video_id": "bDQePMO_FGU",
+   "url": "https://www.youtube.com/watch?v=bDQePMO_FGU",
+   "channel": "입시왕",
+   "reliability_tier": "TIER_3",
+   "presenter": null,
+   "published_at": "2026-10-01",
+   "at": "10:07~10:16, 11:48~12:33",
+   "title": "올 1등급은 내신에 90% 이상 집중하고 통합사회·통합과학으로 수능 최저를 미리 대비",
+   "tip": "올 1등급 최상위권은 에너지 90% 이상을 내신에 쏟고 비교과 활동은 적당히 최소한으로 하며, 수능 최저의 결판이 될 통합사회·통합과학은 기출이 없어 미리 공부해 둔다.",
+   "reason": "자막의 「90% 이상의 에너지」와 「미리미리 통사 통과」 공부 권고, 생기부 활동은 적당히 하라는 조언에 근거한다.",
+   "audience": "현 고2, 올 1등급 최상위권 학생",
+   "trust": [
+    "PERSONAL_OPINION"
+   ],
+   "also_in_request_no": "54",
+   "request_no": 55,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-ZetDtkXqkQc-01",
+   "video_id": "ZetDtkXqkQc",
+   "url": "https://www.youtube.com/watch?v=ZetDtkXqkQc",
+   "channel": "프리클래스 입시센터",
+   "reliability_tier": "TIER_3",
+   "presenter": "유주미",
+   "published_at": "2026-09-27",
+   "at": "1:04",
+   "title": "현실 직시: 현재 등급으로 갈 수 있는 대학 라인부터 파악한다",
+   "tip": "2.0등급 기준으로 교과전형은 경기대, 하방으로 수원대·성결대·강남대 라인, 종합전형은 광운대와 그 아래 라인임을 알고 목표를 정한다.",
+   "reason": "영상은 「현실을 직시」해야 최대 도달 가능 대학을 선정할 수 있다고 하며, 2.0등급 예시로 교과 경기대·종합 광운대를 제시한다.",
+   "audience": "현 고1~고2, 내신 2.0~2.5등급",
+   "trust": [
+    "PREDICTION"
+   ],
+   "also_in_request_no": null,
+   "request_no": 56,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-ZetDtkXqkQc-02",
+   "video_id": "ZetDtkXqkQc",
+   "url": "https://www.youtube.com/watch?v=ZetDtkXqkQc",
+   "channel": "프리클래스 입시센터",
+   "reliability_tier": "TIER_3",
+   "presenter": "유주미",
+   "published_at": "2026-09-27",
+   "at": "1:54",
+   "title": "희망 대학을 손으로 적고, 남은 학기 수와 교과·종합별 필요 등급을 수치로 계산한다",
+   "tip": "중앙대·경희대 등 희망 대학을 직접 쓰고, 2.3등급·1학년 1학기 종료 가정 시 남은 4학기 동안 교과 1.1~1.3등급, 종합 1.3~1.5등급이 필요한지 따진다.",
+   "reason": "희망 대학을 머릿속이 아니라 손으로 적어야 하며, 남은 학기(1학년 1학기 종료 시 4학기, 2학년 2학기 진입 시 2학기)를 세어 전형별로 나눠 계산하라고 한다.",
+   "audience": "현 고1~고2, 2.3등급 전후",
+   "trust": [
+    "PERSONAL_OPINION"
+   ],
+   "also_in_request_no": null,
+   "request_no": 56,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-ZetDtkXqkQc-03",
+   "video_id": "ZetDtkXqkQc",
+   "url": "https://www.youtube.com/watch?v=ZetDtkXqkQc",
+   "channel": "프리클래스 입시센터",
+   "reliability_tier": "TIER_3",
+   "presenter": "유주미",
+   "published_at": "2026-09-27",
+   "at": "3:07",
+   "title": "중앙대·경희대 교과전형은 남은 학기 전부 1.0등급이어도 부족할 수 있음을 인정한다",
+   "tip": "2.3등급에서 남은 4학기를 모두 1.0등급 받아도 최종 1.26등급이 되므로, 교과전형 목표 1.25등급 달성은 현실적으로 어렵다고 판단한다.",
+   "reason": "영상은 보수적 목표 1.25등급을 두고 「남은 네 개 학기 모두 1.0등급을 맞아도 1.26등급」이라고 계산하고, 매 학기 1.0등급 유지 가능 여부를 다시 따지라고 한다.",
+   "audience": "현 고1, 2.3등급, 중앙대·경희대 교과 희망",
+   "trust": [
+    "PREDICTION"
+   ],
+   "also_in_request_no": null,
+   "request_no": 56,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-ZetDtkXqkQc-04",
+   "video_id": "ZetDtkXqkQc",
+   "url": "https://www.youtube.com/watch?v=ZetDtkXqkQc",
+   "channel": "프리클래스 입시센터",
+   "reliability_tier": "TIER_3",
+   "presenter": "유주미",
+   "published_at": "2026-09-27",
+   "at": "4:39",
+   "title": "희망 대학이 어려우면 건동홍숙 라인으로 조정하고, 종합전형 기준을 다시 계산한다",
+   "tip": "건국대·동국대·홍익대·숙명여대 라인은 교과 1.3~1.4등급, 종합 1.5~1.7등급이 필요하며, 2.3등급·남은 4학기 기준 매 학기 1.55등급 유지가 목표가 된다.",
+   "reason": "영상은 이를 「포기가 아니라 현실 전략」이라고 하며, 종합 1.5~1.7 라인에서 남은 4학기 동안 1.55등급 유지 시 도달 가능하다고 설명한다.",
+   "audience": "현 고1~고2, 2.3등급 전후",
+   "trust": [
+    "PREDICTION"
+   ],
+   "also_in_request_no": null,
+   "request_no": 56,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-ZetDtkXqkQc-05",
+   "video_id": "ZetDtkXqkQc",
+   "url": "https://www.youtube.com/watch?v=ZetDtkXqkQc",
+   "channel": "프리클래스 입시센터",
+   "reliability_tier": "TIER_3",
+   "presenter": "유주미",
+   "published_at": "2026-09-27",
+   "at": "5:50",
+   "title": "학종에서는 우상향 추세와 계열별 주요 과목 관리를 함께 챙긴다",
+   "tip": "학종은 등급 숫자만 보지 않고 계속 올라가는 우상향 추세를 정성평가에서 플러스로 보며, 이과는 수학·과학, 문과는 국어·사회·영어·수학 조합 등 계열별 핵심 과목을 중심으로 관리한다.",
+   "reason": "영상은 우상향 자체가 중요하다고 하고, 이과 수·과학 중심, 문과 국어·사회·영어·수학 조합을 제시하며, 국·영으로 1.6등급을 받는 것과 수·과학으로 1.8등급을 받는 것 중 어느 쪽이 유리한지 따져야 한다고 한다.",
+   "audience": "현 고1~고2, 학종 준비생",
+   "trust": [
+    "PERSONAL_OPINION"
+   ],
+   "also_in_request_no": "58",
+   "request_no": 56,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-ZetDtkXqkQc-06",
+   "video_id": "ZetDtkXqkQc",
+   "url": "https://www.youtube.com/watch?v=ZetDtkXqkQc",
+   "channel": "프리클래스 입시센터",
+   "reliability_tier": "TIER_3",
+   "presenter": "유주미",
+   "published_at": "2026-09-27",
+   "at": "6:50",
+   "title": "수능 최저를 활용해 내신 부족을 보완하고, 장기·중기·단기 단계 목표를 세운다",
+   "tip": "모의고사가 괜찮으면 수능 최저를 준비한다. 경희대 서류형 2합 5, 이화여대 서류형 3합 5~7, 홍익대 수능 최저 충족 시 내신 부족을 일부 커버할 수 있으며, 1.8→1.7→1.5등급처럼 단계별 목표를 세운다.",
+   "reason": "영상은 수능 최저 도입 대학은 입결이 하방으로 떨어진다고 하고, 홍익대 사례를 들어 최저 충족이 내신 부족 보완이 된다고 하며, 9:37에는 1.8·1.7·1.5등급 단계 계획을 제시한다.",
+   "audience": "현 고1~고2, 모의고사 성적이 괜찮은 학생",
+   "trust": [
+    "PREDICTION"
+   ],
+   "also_in_request_no": null,
+   "request_no": 56,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-0ynYLu8aHQw-01",
+   "video_id": "0ynYLu8aHQw",
+   "url": "https://www.youtube.com/watch?v=0ynYLu8aHQw",
+   "channel": "고입&대입KNS",
+   "reliability_tier": "TIER_3",
+   "presenter": "이종환",
+   "published_at": "2026-09-18",
+   "at": "2:23~3:18",
+   "title": "5등급제 2등급의 착시 — 2점대 초반을 9등급제 환산으로 다시 봐야 한다",
+   "tip": "5등급제 내신 2점대 초반(예: 2.09)은 옛 9등급제 약 3.4등급 수준이므로, 숫자만 보고 안심하지 말고 1.6 수준으로 끌어올리는 것을 목표로 삼아야 한다.",
+   "reason": "자막이 「2.09는 옛날에 3.4」라며, 이 성적으로는 건국대(자막은 '공국대'로 표기)·동국대·홍익대 종합전에 붙기가 어려운 수준이라고 말한다.",
+   "audience": "현 고2(2028 대입) 일반고, 내신 2점대 초반",
+   "trust": [
+    "PERSONAL_OPINION"
+   ],
+   "also_in_request_no": "58",
+   "request_no": 57,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-0ynYLu8aHQw-02",
+   "video_id": "0ynYLu8aHQw",
+   "url": "https://www.youtube.com/watch?v=0ynYLu8aHQw",
+   "channel": "고입&대입KNS",
+   "reliability_tier": "TIER_3",
+   "presenter": "이종환",
+   "published_at": "2026-09-18",
+   "at": "1:38~2:15",
+   "title": "학종 경쟁력 있는 내신 — 학군지·광사고·자사고는 1.6~1.7 이내가 중요하다",
+   "tip": "SKY 학종을 노리려면 5등급제 1.4 안팎이, 학군지·광사고 기준으로는 1.6~1.7 이내가 중요하다는 것이 영상의 주장이다. 비학군지 일반고 기준 1.6은 국민대·숭실대, 2.5는 건대 부근 라인으로 제시된다.",
+   "reason": "자막은 5등급제 「1.4 정도가 되니까」 SKY 학종이 가능하다고 하고, 「1.6이나 1.7 이내를 맞는게 되게 중요」하다고 말한다.",
+   "audience": "현 고2(2028 대입), SKY 학종 희망",
+   "trust": [
+    "PREDICTION"
+   ],
+   "also_in_request_no": null,
+   "request_no": 57,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-0ynYLu8aHQw-03",
+   "video_id": "0ynYLu8aHQw",
+   "url": "https://www.youtube.com/watch?v=0ynYLu8aHQw",
+   "channel": "고입&대입KNS",
+   "reliability_tier": "TIER_3",
+   "presenter": "이종환",
+   "published_at": "2026-09-18",
+   "at": "3:53~4:16",
+   "title": "의대·서성한 학종 내신 — 학교 유형별로 기준이 다르다",
+   "tip": "의대 일반고 수시는 1.0 수준, 자사고·학군지 의대는 1등급 극초반, 서성한·중경회시는 1등급 초중반이 제시되며, 학군지·광사고·자사고는 1.7까지 가능하다고 말한다.",
+   "reason": "자막이 「일반고 수시 1.0」, 「1.5 이내는 서용고 가능」, 「1.7까지는 될 수 있다」고 학교별로 나눠 말한다.",
+   "audience": "현 고2(2028 대입), 의대·서성한 학종 희망",
+   "trust": [
+    "PREDICTION"
+   ],
+   "also_in_request_no": null,
+   "request_no": 57,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-0ynYLu8aHQw-04",
+   "video_id": "0ynYLu8aHQw",
+   "url": "https://www.youtube.com/watch?v=0ynYLu8aHQw",
+   "channel": "고입&대입KNS",
+   "reliability_tier": "TIER_3",
+   "presenter": "이종환",
+   "published_at": "2026-09-18",
+   "at": "7:51~9:16",
+   "title": "표준편차 폐지 이후 — 과목별 평균·성취도 분포 비율로 학교를 가늠한다",
+   "tip": "현 고2부터 성적표에 표준편차가 없어지므로, 대학은 과목별 평균과 성취도 분포 비율(A·B·E 비중)로 학교의 성취 수준을 가늠한다는 것이 영상의 설명이다.",
+   "reason": "자막은 「현고등학교 2학년」부터 「평표에 표준 편차가 없어요」라며 「과목별 평균이나 성취도 분포 비율이 중요해져서」 감을 잡을 수 있다고 말한다. 외대부고 3.5가 다른 학교 1.5와 비슷하다는 예시(8:53~9:02)도 있다.",
+   "audience": "현 고2(2028 대입) 전원",
+   "trust": [
+    "CONSISTENT_WITH_OFFICIAL"
+   ],
+   "also_in_request_no": "19",
+   "request_no": 57,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-0ynYLu8aHQw-05",
+   "video_id": "0ynYLu8aHQw",
+   "url": "https://www.youtube.com/watch?v=0ynYLu8aHQw",
+   "channel": "고입&대입KNS",
+   "reliability_tier": "TIER_3",
+   "presenter": "이종환",
+   "published_at": "2026-09-18",
+   "at": "13:14~14:41",
+   "title": "수학 진도 — 전사고·광사고는 수능 전범위를 2학년 때 끝낸다",
+   "tip": "전사고·광사고는 대수·미적분·확통 등 수능 전범위를 2학년 때 끝내고, 세화여고는 2학년 1학기에 끝내므로, 진학 전 수학 선행도를 반드시 체크해야 한다. 어설프게 가면 수학 내신이 크게 떨어질 수 있다.",
+   "reason": "자막은 「수능 전범위가 2학년 때 끝납니다」, 세화여고는 「2학년 1학기 때 다 끝내는 거예요」라고 말하고, 「수학은 선행 학습의 정도」를 체크하라고 말한다.",
+   "audience": "예비고1·현 고2, 전사고·광사고·세화여고 희망",
+   "trust": [
+    "PERSONAL_OPINION"
+   ],
+   "also_in_request_no": null,
+   "request_no": 57,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-0ynYLu8aHQw-06",
+   "video_id": "0ynYLu8aHQw",
+   "url": "https://www.youtube.com/watch?v=0ynYLu8aHQw",
+   "channel": "고입&대입KNS",
+   "reliability_tier": "TIER_3",
+   "presenter": "이종환",
+   "published_at": "2026-09-18",
+   "at": "14:48~17:16, 19:06~19:21",
+   "title": "과학탐구 이수 — 과탐2는 2학년, 통합과학부터 물원·화원 순으로",
+   "tip": "일반고는 2학년 2학기에 과학탐구2가 들어오고 전사고는 2학년 1학기에 과탐2를 한 번에 끝내므로, 과탐 준비를 앞당기고 통합과학을 먼저 한 뒤 물리1·화학1 순으로 공부하는 것이 좋다고 말한다. 공대 희망자는 역학과 에너지와 전자기와 양자를 둘 다 들어야 한다.",
+   "reason": "자막은 「2학년 2학기 때 과학 탐구 2가 들어오고」, 전사고는 「2학년 1학기 때 왕창 다 한 번에 끝내요」라고 말하며, 「통합과학 먼저 하고 물원 화원」 순서를 권한다.",
+   "audience": "현 고2 이과(2028 대입), 과탐2 이수 예정자",
+   "trust": [
+    "PERSONAL_OPINION"
+   ],
+   "also_in_request_no": null,
+   "request_no": 57,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-EDy8CrcS0Ew-01",
+   "video_id": "EDy8CrcS0Ew",
+   "url": "https://www.youtube.com/watch?v=EDy8CrcS0Ew",
+   "channel": "과제탐구연구소",
+   "reliability_tier": "TIER_3",
+   "presenter": null,
+   "published_at": "2026-09-09",
+   "at": "1:01~1:23",
+   "title": "1.0은 기준이 아니라 극소수 목표",
+   "tip": "전과목 1.0을 당연한 훈장으로 보지 말고, 극소수만 도달하는 점수로 보고 1.0 미달에 과도하게 자책하지 말 것.",
+   "reason": "부산교육청 현 고2 약 1만 6천 명 중 고2 1학기까지 전과목 1.0 유지자는 109명, 0.68%에 불과하다고 함.",
+   "audience": "현 고2(2028학년도) 및 학부모",
+   "trust": [
+    "CONSISTENT_WITH_OFFICIAL"
+   ],
+   "also_in_request_no": "46, 41",
+   "request_no": 58,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-EDy8CrcS0Ew-02",
+   "video_id": "EDy8CrcS0Ew",
+   "url": "https://www.youtube.com/watch?v=EDy8CrcS0Ew",
+   "channel": "과제탐구연구소",
+   "reliability_tier": "TIER_3",
+   "presenter": null,
+   "published_at": "2026-09-09",
+   "at": "4:04~4:23",
+   "title": "등급 숫자를 백분위로 번역해 위치 파악",
+   "tip": "5등급제 2.0을 9등급제 2등급으로 오해하지 말고 상위 백분위로 자신의 진짜 위치를 읽을 것.",
+   "reason": "영상은 5등급제 2.0이 상위 16.58%이며 9등급제로는 약 3.3등급 위치라고 설명함.",
+   "audience": "현 고2(2028학년도), 5등급제 성적표 해석 시",
+   "trust": [
+    "CONSISTENT_WITH_OFFICIAL"
+   ],
+   "also_in_request_no": "57",
+   "request_no": 58,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-EDy8CrcS0Ew-03",
+   "video_id": "EDy8CrcS0Ew",
+   "url": "https://www.youtube.com/watch?v=EDy8CrcS0Ew",
+   "channel": "과제탐구연구소",
+   "reliability_tier": "TIER_3",
+   "presenter": null,
+   "published_at": "2026-09-09",
+   "at": "4:40~4:55",
+   "title": "2등급 한두 개에 흔들리지 말 것",
+   "tip": "2등급 과목이 섞여도 누적 평균은 여전히 최상위권일 수 있으니, 한 학기 실수에 좌절하지 말고 다음 학기 설계에 집중할 것.",
+   "reason": "고3 1학기까지 2등급 과목 2개가 섞여도 최종 누적 평균 1.08, 상위 1.40%이고, 5학기 내내 매학기 2등급 1개씩이어도 1.16, 상위 2%대라고 함.",
+   "audience": "현 고2(2028학년도), 내신 2등급 경험자",
+   "trust": [
+    "CONSISTENT_WITH_OFFICIAL"
+   ],
+   "also_in_request_no": "56",
+   "request_no": 58,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-EDy8CrcS0Ew-04",
+   "video_id": "EDy8CrcS0Ew",
+   "url": "https://www.youtube.com/watch?v=EDy8CrcS0Ew",
+   "channel": "과제탐구연구소",
+   "reliability_tier": "TIER_3",
+   "presenter": null,
+   "published_at": "2026-09-09",
+   "at": "5:32~5:59",
+   "title": "중간층에서는 과목 선택과 학생부로 차별화",
+   "tip": "2.0~4.0 구간에 학생이 몰리므로, 교과 성적 숫자만으로는 변별이 어려워 과목 이수와 학생부 활동으로 차이를 만들 것.",
+   "reason": "전체 학생의 약 70%가 2.0~4.0 사이에 밀집하고 최빈값은 3.0이라고 하며, 대학은 「무슨 과목을 어떻게 공부했는가」와 학생부 활동을 본다고 함.",
+   "audience": "현 고2(2028학년도), 2~4등급대 중간층",
+   "trust": [
+    "PERSONAL_OPINION"
+   ],
+   "also_in_request_no": null,
+   "request_no": 58,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-EDy8CrcS0Ew-05",
+   "video_id": "EDy8CrcS0Ew",
+   "url": "https://www.youtube.com/watch?v=EDy8CrcS0Ew",
+   "channel": "과제탐구연구소",
+   "reliability_tier": "TIER_3",
+   "presenter": null,
+   "published_at": "2026-09-09",
+   "at": "6:06~6:36",
+   "title": "의대도 1.0이 아니라고 지원 자체가 막히지 않음",
+   "tip": "의대 수시에서 한두 과목 2등급이 나왔다고 지원 자체를 포기하지 말 것. 다만 수능 최저와 서류 평가 등 다른 변수를 함께 확인할 것.",
+   "reason": "영상은 「의대 가려면 무조건 1.0」은 틀린 신화이며, 한두 과목 2등급을 받아도 의대 수시 지원이 충분히 가능하다고 함.",
+   "audience": "현 고2(2028학년도), 의대 수시 희망자",
+   "trust": [
+    "PERSONAL_OPINION"
+   ],
+   "also_in_request_no": null,
+   "request_no": 58,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-EDy8CrcS0Ew-06",
+   "video_id": "EDy8CrcS0Ew",
+   "url": "https://www.youtube.com/watch?v=EDy8CrcS0Ew",
+   "channel": "과제탐구연구소",
+   "reliability_tier": "TIER_3",
+   "presenter": null,
+   "published_at": "2026-09-09",
+   "at": "7:10~7:30",
+   "title": "질문을 진로탐구·세특 서사로 연결",
+   "tip": "수업 중 생긴 호기심과 질문을 깊이 있는 탐구로 이어가 세특에 기록하고, 동아리·진로 활동과 연결되는 서사를 만들 것.",
+   "reason": "생명과학 유전자 발현 예시로, 질문→탐구→세특 기록→진로 활동 연결이 대학이 좋아하는 학생부 표본이라고 함.",
+   "audience": "현 고2(2028학년도), 학종 준비생",
+   "trust": [
+    "PERSONAL_OPINION"
+   ],
+   "also_in_request_no": "46, 23",
+   "request_no": 58,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
+  },
+  {
+   "id": "YT-T-EDy8CrcS0Ew-07",
+   "video_id": "EDy8CrcS0Ew",
+   "url": "https://www.youtube.com/watch?v=EDy8CrcS0Ew",
+   "channel": "과제탐구연구소",
+   "reliability_tier": "TIER_3",
+   "presenter": null,
+   "published_at": "2026-09-09",
+   "at": "7:38~8:12",
+   "title": "체크리스트: 백분위 확인·전공 과목 수강·다음 학기 설계",
+   "tip": "겉보기 등급 숫자에 매이지 말고 백분위를 파악하고, 희망 전공에 필요한 과목은 어려워도 피하지 말고 수강하며, 한 과목 삐끗에 좌절하기보다 다음 학기 과목과 학생부 채우기를 고민할 것.",
+   "reason": "영상이 제시한 5가지 체크리스트의 핵심을 요약한 것으로, 등급 숫자 경쟁에서 학업 설계 경쟁으로 시선을 넓히라는 결론(8:12~8:26)과 이어짐.",
+   "audience": "현 고2(2028학년도)",
+   "trust": [
+    "PERSONAL_OPINION"
+   ],
+   "also_in_request_no": null,
+   "request_no": 58,
+   "academic_year": "2028+",
+   "reviewer": "muse",
+   "source_file": "muse_2026-12-01_batch3.csv",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null
   }
  ]
 }
