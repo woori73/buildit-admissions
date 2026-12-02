@@ -1,0 +1,9 @@
+{
+ "note": "2026-12-02 원장 제공 정리본(영상 21개, 자막 전편 확인 기준). 원본 파일은 그대로 두고 빠진 정보만 여기서 보탠다.",
+ "overrides": {
+  "18-lee-byunghoon-5grade-medical-sky.md": {"url": "https://www.youtube.com/live/3tKQrhh-n3g", "video_id": "3tKQrhh-n3g", "published": "2026-10-23", "note": "원장이 대화에서 영상 주소를 줌(라이브 다시보기 1:09:25)"}
+ },
+ "hold_sections": {
+  "06-morning-edu-suneung-gotban.md": {"4.": "특정 고교(한민고 등)를 깎아내리는 평가가 들어 있음"}
+ }
+}

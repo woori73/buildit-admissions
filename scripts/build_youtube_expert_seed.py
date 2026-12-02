@@ -25,7 +25,8 @@ TIPS = os.path.normpath(os.path.join(HERE, "..", "data", "youtube", "expert_tips
 OUT = os.path.normpath(os.path.join(HERE, "..", "data", "seed", "youtube_expert_2028", "ipsi_seed_youtube_expert_2028.json"))
 
 YEAR = 2028
-LABELS = {"PREDICTION": "예측", "PERSONAL_OPINION": "개인 의견", "CONFLICTS_OFFICIAL": "공식 발표와 다른 주장"}
+LABELS = {"PREDICTION": "예측", "PERSONAL_OPINION": "개인 의견", "CONFLICTS_OFFICIAL": "공식 발표와 다른 주장",
+          "UNVERIFIED_CLAIM": "영상 주장·확인 필요"}
 PLACEHOLDER_TITLE = re.compile(r"^(N|새)\d+$")
 
 
@@ -40,8 +41,9 @@ def title_for(tip: dict) -> str:
 def content_for(tip: dict) -> str:
     labels = [LABELS[t] for t in tip["trust"] if t in LABELS]
     head = "[%s] " % "·".join(labels) if labels else ""
-    who = tip["channel"] + (" " + tip["presenter"] if tip.get("presenter") else "")
-    body = "%s%s 영상(%s, %s): %s" % (head, who, tip.get("published_at") or "날짜 미상", tip["at"], tip["tip"])
+    who = tip["channel"] + (" " + tip["presenter"] if tip.get("presenter") and tip["presenter"] != tip["channel"] else "")
+    when = ", ".join(x for x in (tip.get("published_at") or "날짜 미상", tip.get("at")) if x)
+    body = "%s%s 영상(%s): %s" % (head, who, when, tip["tip"])
     if not tip.get("caution") and tip.get("reason"):
         body += " 근거: " + tip["reason"]
     if tip.get("audience"):

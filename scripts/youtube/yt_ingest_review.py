@@ -29,6 +29,7 @@ REVIEW_GLOB = os.path.join(ROOT, "data", "youtube", "review", "*.csv")
 VIDEOS = os.path.join(ROOT, "data", "youtube", "videos.json")
 OUT = os.path.join(ROOT, "data", "youtube", "expert_tips.json")
 APPROVALS = os.path.join(ROOT, "data", "youtube", "review", "approvals.json")
+MD_DIRS = os.path.join(ROOT, "data", "youtube", "review", "md_*")
 
 VERDICTS = {"맞음": "CONFIRMED", "일부 맞음": "PARTLY", "말하지 않음": "NOT_SAID", "확인 못함": "UNCHECKED"}
 TRUST = {"공식과 맞음": "CONSISTENT_WITH_OFFICIAL", "공식과 다름": "CONFLICTS_OFFICIAL",
@@ -146,6 +147,92 @@ def build(rows: list[dict], videos: dict, approvals: list[dict] | None = None) -
             "checks": checks, "tips": tips}
 
 
+# ── 정리본(마크다운) 반영: 2026-12-02부터 영상 하나당 한 파일로 받은 자막 전편 정리본 ──
+MD_SKIP = re.compile(r"한 줄 요약|챕터|전사|확인이 필요|확인 필요|영상 주장|공식 대조|설명란|영상 후반|복습퀴즈|구체(적인)? 수치")
+MD_PREDICT = re.compile(r"예상|전망|추정|가능성|것으로 보|마감선|합격선|라인|컷|갈 수 있")
+MD_CLAIM = re.compile(r"영상 주장")
+MD_CHUNK = 380
+
+
+def md_plain(line: str) -> str:
+    return re.sub(r"\*\*|`", "", line).strip()
+
+
+def md_header(text: str, label: str) -> str | None:
+    m = re.search(r"\*\*%s\*\*:\s*(.+)" % label, text)
+    return m.group(1).strip() if m else None
+
+
+def md_sections(text: str) -> list[tuple[str, list[str]]]:
+    """'## 제목' 단위로 나누고, 글머리·문단 줄을 모은다. '### 소제목'은 다음 줄들 앞에 붙인다."""
+    out, title, lines, sub = [], None, [], ""
+    for raw in text.splitlines():
+        if raw.startswith("## "):
+            if title is not None:
+                out.append((title, lines))
+            title, lines, sub = raw[3:].strip(), [], ""
+        elif title is None or not raw.strip() or raw.startswith("---") or raw.startswith(">"):
+            continue
+        elif raw.startswith("### "):
+            sub = md_plain(raw[4:]) + ": "
+        else:
+            body = md_plain(raw.lstrip("-* ").strip())
+            if body.startswith("정리:"):
+                continue
+            lines.append(sub + body)
+    if title is not None:
+        out.append((title, lines))
+    return out
+
+
+def md_chunks(lines: list[str], limit: int = MD_CHUNK) -> list[str]:
+    """글머리를 순서대로 이어 붙이되 한 덩어리가 limit자를 넘지 않게 나눈다(서버가 근거 앞 400자를 쓴다)."""
+    chunks, cur = [], ""
+    for line in lines:
+        if cur and len(cur) + 1 + len(line) > limit:
+            chunks.append(cur)
+            cur = ""
+        cur = (cur + " " + line).strip()
+    if cur:
+        chunks.append(cur)
+    return chunks
+
+
+def md_tips(path: str, meta: dict) -> list[dict]:
+    """정리본 한 파일 → 노하우 여러 건. 요약·전사 오류·확인 필요 같은 메모 절은 넣지 않는다."""
+    name = os.path.basename(path)
+    with open(path, encoding="utf-8") as handle:
+        text = handle.read()
+    over = meta.get("overrides", {}).get(name, {})
+    url = over.get("url") or md_header(text, "원본 영상")
+    m = re.search(r"(?:watch\?v=|/live/|youtu\.be/)([A-Za-z0-9_-]{11})", url or "")
+    if not m:
+        raise ValueError("no video url: %s" % name)
+    vid = over.get("video_id") or m.group(1)
+    holds = meta.get("hold_sections", {}).get(name, {})
+    tips, n = [], 0
+    for title, lines in md_sections(text):
+        if MD_SKIP.search(title) or not lines:
+            continue
+        hold = next((why for prefix, why in holds.items() if title.startswith(prefix)), None)
+        clean = re.sub(r"\s*\([0-9:~, 약\-]+\)\s*$", "", md_plain(title))
+        for i, chunk in enumerate(md_chunks(lines)):
+            n += 1
+            trust = ["PREDICTION"] if MD_PREDICT.search(clean + " " + chunk) else ["PERSONAL_OPINION"]
+            if MD_CLAIM.search(chunk):
+                trust.append("UNVERIFIED_CLAIM")
+            tips.append({"id": "YT-T-%s-%02d" % (vid, n), "video_id": vid, "url": url,
+                         "channel": md_header(text, "채널") or "", "reliability_tier": "UNRATED",
+                         "presenter": md_header(text, "발표자"), "published_at": over.get("published") or md_header(text, "게시일"),
+                         "at": "", "title": clean if i == 0 else "%s (%d)" % (clean, i + 1), "tip": chunk, "reason": "",
+                         "audience": "", "trust": trust, "also_in_request_no": None, "request_no": None,
+                         "academic_year": "2028+", "reviewer": "정리본", "source_file": name,
+                         "review_status": "PENDING_OWNER_REVIEW", "duplicate_of": None,
+                         "hold_reason": ("원장 제외: " + hold) if hold else None, "caution": None})
+            tips[-1]["caution"] = caution(tips[-1])
+    return tips
+
+
 def main():
     with open(VIDEOS, encoding="utf-8") as handle:
         videos = {v["video_id"]: v for v in json.load(handle)["videos"]}
@@ -153,7 +240,17 @@ def main():
     if os.path.exists(APPROVALS):
         with open(APPROVALS, encoding="utf-8") as handle:
             approvals = json.load(handle)["approvals"]
-    data = build(read_rows(glob.glob(REVIEW_GLOB)), videos, approvals)
+    data = build(read_rows(glob.glob(REVIEW_GLOB)), videos, [])
+    for d in sorted(glob.glob(MD_DIRS)):
+        meta_path = os.path.join(d, "_meta.json")
+        meta = json.load(open(meta_path, encoding="utf-8")) if os.path.exists(meta_path) else {}
+        for path in sorted(glob.glob(os.path.join(d, "*.md"))):
+            data["tips"].extend(md_tips(path, meta))
+    apply_approvals(data["tips"], approvals)
+    data["counts"]["tips"] = len(data["tips"])
+    data["counts"]["held"] = sum(1 for t in data["tips"] if t["hold_reason"])
+    data["counts"]["approval_candidates"] = sum(1 for t in data["tips"] if not t["duplicate_of"] and not t["hold_reason"])
+    data["counts"]["approved"] = sum(1 for t in data["tips"] if t["review_status"] == "APPROVED")
     with open(OUT, "w", encoding="utf-8") as handle:
         json.dump(data, handle, ensure_ascii=False, indent=1)
         handle.write("\n")

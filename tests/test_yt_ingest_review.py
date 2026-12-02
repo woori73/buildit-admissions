@@ -128,3 +128,43 @@ def test_given_unknown_exclusion_id_when_approved_then_error():
     # when / then
     with pytest.raises(ValueError):
         ing.build([row(1, "A", "노하우", "N1", "1:00", "가")], VIDEOS, appr)
+
+
+def test_given_md_report_when_parsed_then_memo_sections_skipped_and_chunks_labeled(tmp_path):
+    # given: 요약·확인 필요 절과 본문 절이 섞인 정리본, 그리고 원장 제외 절
+    md = tmp_path / "99-x.md"
+    md.write_text("# 제목\n\n- **원본 영상**: https://www.youtube.com/watch?v=AAAAAAAAAAA\n- **채널**: 채널가\n- **게시일**: 2026-11-01\n\n"
+                  "## 한 줄 요약\n\n요약 문장\n\n## 1. 교과전형 변화 (0:41~2:13)\n\n- 교과전형에도 서류가 들어간다.\n- 지원 가능 라인은 1.3등급으로 추정한다.\n\n"
+                  "## 2. 특정 학교 사례\n\n- 어느 학교는 별로다.\n\n## 확인이 필요한 부분 (영상 주장)\n\n- 수치는 영상 주장이다.\n", encoding="utf-8")
+    meta = {"hold_sections": {"99-x.md": {"2.": "특정 고교 평가"}}}
+
+    # when
+    tips = ing.md_tips(str(md), meta)
+
+    # then: 메모 절은 빠지고, 시각 표기는 제목에서 지우며, 추정 표현은 예측으로, 제외 절은 보류된다
+    assert [t["title"] for t in tips] == ["1. 교과전형 변화", "2. 특정 학교 사례"]
+    assert tips[0]["trust"] == ["PREDICTION"] and tips[0]["video_id"] == "AAAAAAAAAAA"
+    assert tips[1]["hold_reason"].startswith("원장 제외")
+
+
+def test_given_md_without_url_when_override_given_then_override_used(tmp_path):
+    # given: 주소가 없는 정리본과 _meta.json의 주소 보탬
+    md = tmp_path / "18-y.md"
+    md.write_text("# 제목\n\n- **채널**: 이병훈소장TV\n\n## 1. 마감선\n\n- 메디컬 마감선은 약 1.05등급선으로 본다.\n", encoding="utf-8")
+    meta = {"overrides": {"18-y.md": {"url": "https://www.youtube.com/live/3tKQrhh-n3g", "published": "2026-10-23"}}}
+
+    # when
+    tip = ing.md_tips(str(md), meta)[0]
+
+    # then
+    assert tip["video_id"] == "3tKQrhh-n3g" and tip["published_at"] == "2026-10-23"
+
+
+def test_given_md_without_any_url_when_parsed_then_error(tmp_path):
+    # given
+    md = tmp_path / "z.md"
+    md.write_text("# 제목\n\n## 1. 가\n\n- 나\n", encoding="utf-8")
+
+    # when / then
+    with pytest.raises(ValueError):
+        ing.md_tips(str(md), {})
