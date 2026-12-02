@@ -148,7 +148,7 @@ def build(rows: list[dict], videos: dict, approvals: list[dict] | None = None) -
 
 
 # ── 정리본(마크다운) 반영: 2026-12-02부터 영상 하나당 한 파일로 받은 자막 전편 정리본 ──
-MD_SKIP = re.compile(r"한 줄 요약|챕터|전사|확인이 필요|확인 필요|영상 주장|공식 대조|설명란|영상 후반|복습퀴즈|구체(적인)? 수치")
+MD_SKIP = re.compile(r"^참고[·\s]|하이라이트|다음 ?이야기|한 줄 요약|챕터|전사|확인이 필요|확인 필요|영상 주장|공식 대조|설명란|영상 후반|복습퀴즈|구체(적인)? 수치")
 MD_PREDICT = re.compile(r"예상|전망|추정|가능성|것으로 보|마감선|합격선|라인|컷|갈 수 있")
 MD_CLAIM = re.compile(r"영상 주장")
 MD_CHUNK = 380
@@ -210,12 +210,15 @@ def md_tips(path: str, meta: dict) -> list[dict]:
         raise ValueError("no video url: %s" % name)
     vid = over.get("video_id") or m.group(1)
     holds = meta.get("hold_sections", {}).get(name, {})
+    drops = meta.get("drop_lines", {}).get(name, {})
     tips, n = [], 0
     for title, lines in md_sections(text):
+        lines = [ln for ln in lines if not any(key in ln for key in drops)]
         if MD_SKIP.search(title) or not lines:
             continue
         hold = next((why for prefix, why in holds.items() if title.startswith(prefix)), None)
         clean = re.sub(r"\s*\([0-9:~, 약\-]+\)\s*$", "", md_plain(title))
+        clean = re.sub(r"^\d+:\d{2}(?::\d{2})?\s+", "", clean)
         for i, chunk in enumerate(md_chunks(lines)):
             n += 1
             trust = ["PREDICTION"] if MD_PREDICT.search(clean + " " + chunk) else ["PERSONAL_OPINION"]

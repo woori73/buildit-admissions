@@ -1,9 +1,50 @@
 {
- "note": "2026-12-02 원장 제공 정리본(영상 21개, 자막 전편 확인 기준). 원본 파일은 그대로 두고 빠진 정보만 여기서 보탠다.",
+ "note": "2026-12-02 원장 제공 정리본(1차 영상 21개, 2차 영상 15개 — 22~36번, 자막 전편 확인 기준). 원본 파일은 그대로 두고 빠진 정보·제외할 절·줄만 여기서 정한다.",
  "overrides": {
-  "18-lee-byunghoon-5grade-medical-sky.md": {"url": "https://www.youtube.com/live/3tKQrhh-n3g", "video_id": "3tKQrhh-n3g", "published": "2026-10-23", "note": "원장이 대화에서 영상 주소를 줌(라이브 다시보기 1:09:25)"}
+  "18-lee-byunghoon-5grade-medical-sky.md": {
+   "url": "https://www.youtube.com/live/3tKQrhh-n3g",
+   "video_id": "3tKQrhh-n3g",
+   "published": "2026-10-23",
+   "note": "원장이 대화에서 영상 주소를 줌(라이브 다시보기 1:09:25)"
+  },
+  "36-hyunwoojin-pre-highschool-naeshin.md": {
+   "published": "2026-08-30 재업로드, 약 10년 전 강연",
+   "note": "정리본 전제: 과거 메가스터디 강연 편집본이라 현행 제도 설명이 아님"
+  }
  },
  "hold_sections": {
-  "06-morning-edu-suneung-gotban.md": {"4.": "특정 고교(한민고 등)를 깎아내리는 평가가 들어 있음"}
+  "06-morning-edu-suneung-gotban.md": {
+   "4.": "특정 고교(한민고 등)를 깎아내리는 평가가 들어 있음"
+  },
+  "22-studio-s-seohae-1.0.md": {
+   "1.": "출연자 개인 합격 이력·출신 학교 이야기(상담 노하우 아님)"
+  },
+  "24-jumeoni-choi-jooyoung-part1.md": {
+   "0:38": "출연자 소개",
+   "2:09": "출연자 개인 이력"
+  },
+  "25-jumeoni-choi-jooyoung-full.md": {
+   "1.": "24번(1부)과 같은 내용의 풀버전 — 중복",
+   "2.": "23번(2부)과 같은 내용의 풀버전 — 중복"
+  },
+  "31-ebsi-yoon-yoongu-10.md": {
+   "1.": "영상 제목 오류 안내(노하우 아님)"
+  },
+  "32-newton-edu-winter-vacation-live.md": {
+   "1.": "학원 운영 안내(홍보)"
+  },
+  "36-hyunwoojin-pre-highschool-naeshin.md": {
+   "6.": "유료 강좌 소개(홍보)"
+  }
+ },
+ "drop_lines": {
+  "_note": "절 전체가 아니라 그 줄만 뺀다. 상담 근거로 쓰기 어려운 외모·학폭 소송 발언, 교사 세특을 깎아내리는 과장 표현.",
+  "24-jumeoni-choi-jooyoung-part1.md": {
+   "남녀공학 관련 발언": "외모·연애 발언",
+   "학폭 관련 발언": "학폭 소송 주장(근거 없음)"
+  },
+  "28-daegija-lee-haewoong-top-univ.md": {
+   "노벨 문학상": "교사 세특을 '다 거짓말'로 깎아내리는 과장 표현"
+  }
  }
 }

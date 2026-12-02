@@ -62,6 +62,29 @@
     "21-kns-all-1grade-500.md"
    ],
    "rule": "원장이 '오늘 2028 입시상담 유튜브 정리한 내용이니 업데이트'라고 지시(2026-12-02). 06번 4절(특정 고교 평가)은 _meta.json hold_sections로 제외. 공식 근거와 분리된 '참고: 전문가 의견'으로만 쓰고 채널·영상 출처를 밝힌다. 예측·개인 의견은 그렇게 표시한다."
+  },
+  {
+   "date": "2026-12-02",
+   "by": "원장",
+   "scope": "ALL_CANDIDATES",
+   "source_files": [
+    "22-studio-s-seohae-1.0.md",
+    "23-jumeoni-choi-jooyoung-part2.md",
+    "24-jumeoni-choi-jooyoung-part1.md",
+    "25-jumeoni-choi-jooyoung-full.md",
+    "26-daegija-lee-haewoong-highschool-choice.md",
+    "27-daegija-oh-daegyo-middle-school.md",
+    "28-daegija-lee-haewoong-top-univ.md",
+    "29-daegija-bang-jongim-2028-plan.md",
+    "30-ebsi-yoon-yoongu-01.md",
+    "31-ebsi-yoon-yoongu-10.md",
+    "32-newton-edu-winter-vacation-live.md",
+    "33-daegija-choi-seunghae-myths.md",
+    "34-seo-bohyeon-medical-highschool-choice.md",
+    "35-univclass-park-jeongjun-winter-grade1.md",
+    "36-hyunwoojin-pre-highschool-naeshin.md"
+   ],
+   "rule": "공식 근거와 분리된 '참고: 전문가 의견'으로만 쓰고 채널·영상 출처를 밝힌다. 예측·개인 의견은 그렇게 표시한다. 제외 절·줄은 _meta.json에 적었다."
   }
  ]
 }
