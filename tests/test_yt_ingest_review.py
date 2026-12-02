@@ -168,3 +168,20 @@ def test_given_md_without_any_url_when_parsed_then_error(tmp_path):
     # when / then
     with pytest.raises(ValueError):
         ing.md_tips(str(md), {})
+
+
+def test_given_drop_lines_and_memo_sections_when_parsed_then_lines_dropped_and_timestamp_title_cleaned(tmp_path):
+    # given: 시각으로 시작하는 절 제목, 빼야 할 줄, '참고·한계'·'하이라이트' 메모 절, '참고서'로 시작하는 본문 절
+    md = tmp_path / "98-x.md"
+    md.write_text("# 제목\n\n- **원본 영상**: https://youtu.be/BBBBBBBBBBB\n- **채널**: 채널나\n\n"
+                  "## 0:00 하이라이트(도입 예고)\n\n- 예고 문장\n\n"
+                  "## 8:59 고교 선택 기준은?\n\n- 내신 기출을 직접 풀어 본다.\n- **외모 관련 발언**: 빼야 할 줄\n\n"
+                  "## 11. 참고서는 하나만\n\n- 학교 기출을 푼다.\n\n## 참고·한계\n\n- 메모\n", encoding="utf-8")
+    meta = {"drop_lines": {"98-x.md": {"외모 관련 발언": "상담 근거 아님"}}}
+
+    # when
+    tips = ing.md_tips(str(md), meta)
+
+    # then
+    assert [t["title"] for t in tips] == ["고교 선택 기준은?", "11. 참고서는 하나만"]
+    assert "외모" not in tips[0]["tip"]
