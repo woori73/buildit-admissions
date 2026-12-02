@@ -1,0 +1,542 @@
+{
+ "group": "e",
+ "collected_at": "2026-12-02T02:30:00Z",
+ "note": "2026-12-02 클로드 수집. 대학 원문 PDF를 웹 읽기 도구로 주제별 추출. 표가 깨져 불명확하다고 표시된 값은 넣지 않았다.",
+ "universities": [
+  {
+   "name": "서울여자대학교",
+   "items": [
+    {
+     "topic": "susi_types",
+     "text": "정원내 1,613명·정원외 190명(전체 1,803명). 수시 985명(54.6%), 정시 729명(40.4%), 전형기간 자율 89명. 학생부종합 바롬인재서류 182명(서류 100%), 바롬인재면접 202명·AI융합인재 34명(1단계 서류 100% → 2단계 1단계 50% + 면접 50%), 학생부교과 교과우수자 183명(교과 90% + 출결 10%), 논술우수자 120명(논술 80% + 교과 20%). 정시는 가군 248명·나군 151명·다군 257명 수능 100%(실기 모집단위는 수능 60% + 실기 40%).",
+     "quote": "수시모집 54.6%(985명) 선발, 정시모집 40.4%(729명) 선발",
+     "published": "2026-04-30",
+     "source_url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/서울여자대학교/서울여자대학교_2028학년도_대학입학전형계획.pdf",
+     "source_title": "서울여자대학교 2028학년도 대학입학전형계획 (대학 원문 PDF, cdn013.negagea.net 게시본)",
+     "source_kind": "official"
+    },
+    {
+     "topic": "susi_minimum",
+     "text": "수능최저는 학생부교과 교과우수자전형에만 적용: 국어·수학·영어·탐구 4개 영역 중 2개 영역 합 7등급 이내(전 계열 공통, 탐구 상위 1과목, 직업탐구·제2외국어/한문 미반영). 그 밖의 수시 전형은 수능최저가 없다.",
+     "quote": "국어, 수학, 영어, 탐구 4개 영역 중 2개 영역 합 7등급 이내",
+     "published": "2026-04-30",
+     "source_url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/서울여자대학교/서울여자대학교_2028학년도_대학입학전형계획.pdf",
+     "source_title": "서울여자대학교 2028학년도 대학입학전형계획 (대학 원문 PDF, cdn013.negagea.net 게시본)",
+     "source_kind": "official"
+    },
+    {
+     "topic": "grade_conversion",
+     "text": "반영 교과는 국어·수학·영어·사회·과학·한국사 전 과목 중 석차등급이 표기된 과목(졸업예정자 1학년 1학기~3학년 1학기). 5등급 환산점수: 1등급 100, 2등급 96, 3등급 88, 4등급 50, 5등급 0. (등급점수×이수학점 합)÷총 이수학점에 전형별 비율(교과우수자 0.9, 논술 0.2)을 곱한다. 교과우수자는 반영과목 60학점 이상 이수해야 한다. 성취도·진로선택 반영 방법은 시행계획에서 확인되지 않는다.",
+     "quote": "교과성적 등급 변환표",
+     "published": "2026-04-30",
+     "source_url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/서울여자대학교/서울여자대학교_2028학년도_대학입학전형계획.pdf",
+     "source_title": "서울여자대학교 2028학년도 대학입학전형계획 (대학 원문 PDF, cdn013.negagea.net 게시본)",
+     "source_kind": "official"
+    },
+    {
+     "topic": "jeongsi_ratio",
+     "text": "정시 일반 모집단위: 국어·수학·영어·탐구(상위 1과목) 중 우수 영역 순 35%·30%·20%·15%. 수학과는 수학 35% 필수 + 나머지 우수 영역 순 30%·20%·15%. 정시 전형요소는 수능(실기 모집단위는 실기 포함)이며 학생부 교과 반영 항목은 없다. 영어 등급 환산: 1등급 100, 2등급 97, 3등급 93, 4등급 85, 5등급 70 … 9등급 0. 한국사는 가산점(일반계 1~3등급 5.00점).",
+     "quote": "우수한 영역 순으로 35%, 30%, 20%, 15%",
+     "published": "2026-04-30",
+     "source_url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/서울여자대학교/서울여자대학교_2028학년도_대학입학전형계획.pdf",
+     "source_title": "서울여자대학교 2028학년도 대학입학전형계획 (대학 원문 PDF, cdn013.negagea.net 게시본)",
+     "source_kind": "official"
+    },
+    {
+     "topic": "changes",
+     "text": "2027 대비 정시 717명(40.2%) → 729명(40.4%). 수시는 바롬인재서류 179→182명, AI융합인재 29→34명, 교과우수자 181→183명, 실기우수자(미술) 65→61명 등 인원 조정. 그 밖의 변경사항은 시행계획에서 확인되지 않는다.",
+     "quote": "717명(40.2%) → 729명(40.4%)",
+     "published": "2026-04-30",
+     "source_url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/서울여자대학교/서울여자대학교_2028학년도_대학입학전형계획.pdf",
+     "source_title": "서울여자대학교 2028학년도 대학입학전형계획 (대학 원문 PDF, cdn013.negagea.net 게시본)",
+     "source_kind": "official"
+    }
+   ],
+   "not_found": [
+    "recommended_courses"
+   ]
+  },
+  {
+   "name": "인하대학교",
+   "items": [
+    {
+     "topic": "susi_types",
+     "text": "수시 2,501명, 정시 1,262명, 전형기간 자율 197명(총 3,960명). 학생부종합 인하미래인재(면접형) 740명(1단계 서류 100% 3.5배수 → 2단계 1단계 70% + 면접 30%), 인하미래인재(서류형) 447명(서류 100%), 지역의사선발 7명. 학생부교과 지역균형 485명(교과 90% + 출결 5% + 봉사 5%, 고교장 추천). 논술우수자 449명(논술 90% + 교과 10%). 정시 수능(일반)은 수능 100%.",
+     "quote": "수시 합계 2,501",
+     "published": "2026-04-30",
+     "source_url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/인하대학교/인하대학교_2028학년도_대학입학전형계획.pdf",
+     "source_title": "인하대학교 2028학년도 대학입학전형계획 (대학 원문 PDF, cdn013.negagea.net 게시본)",
+     "source_kind": "official"
+    },
+    {
+     "topic": "susi_minimum",
+     "text": "학생부교과 지역균형: 국어·수학·영어·탐구 중 2개 영역 합 6등급 이내(탐구 통합사회·통합과학 중 상위 1개). 논술우수자: 의예과 외 2개 영역 합 6등급 이내, 의예과 3개 영역 합 3등급 이내. 인하미래인재(면접형)·농어촌 의예과는 3개 영역 합 4등급(농어촌 5등급) 이내, 지역의사선발 3개 영역 합 5등급 이내. 인하미래인재(서류형)과 의예과 외 학생부종합은 수능최저가 없다.",
+     "quote": "국어, 수학, 영어, 탐구 중 2개 영역 합 6등급 이내",
+     "published": "2026-04-30",
+     "source_url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/인하대학교/인하대학교_2028학년도_대학입학전형계획.pdf",
+     "source_title": "인하대학교 2028학년도 대학입학전형계획 (대학 원문 PDF, cdn013.negagea.net 게시본)",
+     "source_kind": "official"
+    },
+    {
+     "topic": "grade_conversion",
+     "text": "반영 교과(인문·자연)는 국어·수학·영어·사회·과학, 졸업예정자 5개 학기(학기별 가중치 없음). 공통·일반선택은 석차등급이 있는 과목만 쓰고, 진로·융합선택은 성취도를 등급으로 바꿔 상위 3과목을 반영한다. 지역균형은 반영 과목이 10과목 이하면 교과 0점. 5등급 환산점수표는 모집요강에서 공지한다(시행계획에는 없음).",
+     "quote": "석차등급이 P, ·, A 등으로 표기된 경우에는 교과점수 산출에 미활용",
+     "published": "2026-04-30",
+     "source_url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/인하대학교/인하대학교_2028학년도_대학입학전형계획.pdf",
+     "source_title": "인하대학교 2028학년도 대학입학전형계획 (대학 원문 PDF, cdn013.negagea.net 게시본)",
+     "source_kind": "official"
+    },
+    {
+     "topic": "jeongsi_ratio",
+     "text": "정시 수능(일반)은 수능 100%(학생부 반영 항목 없음). 인문 국어 35·수학 25·탐구 25, 경영·사회과학 계열 A유형 국어 35·수학 30·탐구 25, 자연 국어 25·수학 35·탐구 30, 의예과 국어 25·수학 30·탐구 25. 국어·수학·탐구는 표준점수, 영어는 등급별 환산점수(자연 1등급 100점, 인문 1등급 150점 기준). 한국사는 4등급까지 감점 없음, 5등급부터 감점.",
+     "quote": "국어‧수학, 탐구 영역은 표준점수 활용, 영어 영역은 등급별 환산점수 활용",
+     "published": "2026-04-30",
+     "source_url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/인하대학교/인하대학교_2028학년도_대학입학전형계획.pdf",
+     "source_title": "인하대학교 2028학년도 대학입학전형계획 (대학 원문 PDF, cdn013.negagea.net 게시본)",
+     "source_kind": "official"
+    },
+    {
+     "topic": "changes",
+     "text": "2028 주요 변경: 의예과 수능최저 도입(인하미래인재 면접형·농어촌), 지역균형 교과 90 + 출결·봉사 10으로 변경·자연 수능최저 2개 영역 합 6등급으로 완화, 논술 논술 90 + 교과 10으로 변경, 학교폭력 조치 감점 강화, 계열모집 모집단위 확대(이차전지공학·반도체시스템공학·인공지능공학 등).",
+     "quote": "학교폭력 조치사항별 감점 기준 강화",
+     "published": "2026-04-30",
+     "source_url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/인하대학교/인하대학교_2028학년도_대학입학전형계획.pdf",
+     "source_title": "인하대학교 2028학년도 대학입학전형계획 (대학 원문 PDF, cdn013.negagea.net 게시본)",
+     "source_kind": "official"
+    }
+   ],
+   "not_found": [
+    "recommended_courses"
+   ]
+  },
+  {
+   "name": "가천대학교",
+   "items": [
+    {
+     "topic": "susi_types",
+     "text": "수시 논술 1,054명(논술 100%), 학생부우수자 426명(교과 100%), 지역균형 360명(1단계 교과 100% 5배수 → 2단계 1단계 50% + 면접 50%), 지역의사선발 9명, 학생부종합 가천바람개비 447명·가천의약학 26명(1단계 서류 100% 4배수 → 2단계 1단계 50% + 면접 50%). 정시 일반전형1(가 321·나 358·다 363명)·일반전형2(가 84·나 84·다 73명) 수능 100%.",
+     "quote": "논술 1,054 ·논술 100% 수능최저학력기준 적용",
+     "published": "2026-04-30",
+     "source_url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/가천대학교/가천대학교_2028학년도_대학입학전형계획.pdf",
+     "source_title": "가천대학교 2028학년도 대학입학전형계획 (대학 원문 PDF, cdn013.negagea.net 게시본)",
+     "source_kind": "official"
+    },
+    {
+     "topic": "susi_minimum",
+     "text": "논술·학생부우수자: 국어·수학·영어·사탐·과탐 중 2개 영역 등급 합 6 이내(인문·자연), 바이오로직스학과 합 5 이내, 의예과 3개 영역 각 1등급, 한의예과 2개 영역 각 1등급, 약학과 3개 영역 합 5 이내. 논술은 국어 또는 수학 반영 시 1개 등급 상향. 지역균형·가천바람개비 등 학생부종합은 수능최저가 없다(가천의약학 의예·약학 제외).",
+     "quote": "의예과 국어, 수학, 영어, 과학탐구 3개 영역 각 1등급",
+     "published": "2026-04-30",
+     "source_url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/가천대학교/가천대학교_2028학년도_대학입학전형계획.pdf",
+     "source_title": "가천대학교 2028학년도 대학입학전형계획 (대학 원문 PDF, cdn013.negagea.net 게시본)",
+     "source_kind": "official"
+    },
+    {
+     "topic": "grade_conversion",
+     "text": "5등급 석차등급 배점: 1등급 100, 2등급 99, 3등급 98, 4등급 80, 5등급 30. 학생부우수자(인문·자연)는 국어·수학·영어 중 5개 과목과 사회·과학 중 5개 과목을 빼고 남은 과목 평균(이수단위 적용), 의·한의·약학은 반영교과 전체 평균. 지역균형은 사회·과학 중 우수한 10개 과목 반영.",
+     "quote": "석차등급 1등급 2등급 3등급 4등급 5등급 배점 100 99 98 80 30",
+     "published": "2026-04-30",
+     "source_url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/가천대학교/가천대학교_2028학년도_대학입학전형계획.pdf",
+     "source_title": "가천대학교 2028학년도 대학입학전형계획 (대학 원문 PDF, cdn013.negagea.net 게시본)",
+     "source_kind": "official"
+    },
+    {
+     "topic": "jeongsi_ratio",
+     "text": "정시 일반전형1(인문·자연): 국어·수학·영어·사탐·과탐 중 우수 4개 영역 5:4:3:2, 백분위(영어는 등급). 일반전형2: 우수 3개 영역 5:4:3, 표준점수. 의·한의·약학은 국·수·영 중 5:4:3, 탐구 2:1. 한국사 필수. 정시 학생부 반영은 시행계획에서 확인되지 않는다. 영어 등급 점수 1등급 98, 2등급 95, 3등급 92 … 9등급 30.",
+     "quote": "우수한 영역 순 (4개 영역) 5 : 4 : 3 : 2",
+     "published": "2026-04-30",
+     "source_url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/가천대학교/가천대학교_2028학년도_대학입학전형계획.pdf",
+     "source_title": "가천대학교 2028학년도 대학입학전형계획 (대학 원문 PDF, cdn013.negagea.net 게시본)",
+     "source_kind": "official"
+    },
+    {
+     "topic": "changes",
+     "text": "2027 대비: 논술 수능최저가 1개 영역 3등급 이내 → 2개 영역 합 6 이내로 바뀌었다. 학생부우수자 반영방법이 국·수·영 5과목, 사·과 5과목을 빼는 방식으로 바뀌었다. 정시 일반전형1은 4개 영역 5:4:3:2·백분위, 일반전형2는 3개 영역 5:4:3·표준점수로 바뀌었다.",
+     "quote": "1개 영역 3등급 이내",
+     "published": "2026-04-30",
+     "source_url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/가천대학교/가천대학교_2028학년도_대학입학전형계획.pdf",
+     "source_title": "가천대학교 2028학년도 대학입학전형계획 (대학 원문 PDF, cdn013.negagea.net 게시본)",
+     "source_kind": "official"
+    }
+   ],
+   "not_found": [
+    "recommended_courses"
+   ]
+  },
+  {
+   "name": "성신여자대학교",
+   "items": [
+    {
+     "topic": "susi_types",
+     "text": "정원내 수시 1,343명(65.1%), 정시 721명(34.9%). 학생부종합 자기주도인재(1단계 서류 100% 3배수 → 2단계 서류 60 + 면접 40), 학생부교과 지역균형 I(졸업예정자)·II(졸업자)(교과 90% + 출결 10%), 논술우수자(논술 100%), 정시 수능 100%. 전형별 세부 인원은 시행계획 표로 확인 필요.",
+     "quote": "1,343명(65.1%)",
+     "published": "2026-04-30",
+     "source_url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/성신여자대학교/성신여자대학교_2028학년도_대학입학전형계획.pdf",
+     "source_title": "성신여자대학교 2028학년도 대학입학전형계획 (대학 원문 PDF, cdn013.negagea.net 게시본)",
+     "source_kind": "official"
+    },
+    {
+     "topic": "susi_minimum",
+     "text": "학생부교과 지역균형 I·II와 논술우수자: 국어·영어·수학·탐구(사회/과학/직업 상위 1과목) 중 2개 영역 합 7등급 이내. 학생부종합(자기주도인재·기회균형Ⅰ)과 실기는 수능최저가 없다.",
+     "quote": "2개 영역 합이 7등급 이내",
+     "published": "2026-04-30",
+     "source_url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/성신여자대학교/성신여자대학교_2028학년도_대학입학전형계획.pdf",
+     "source_title": "성신여자대학교 2028학년도 대학입학전형계획 (대학 원문 PDF, cdn013.negagea.net 게시본)",
+     "source_kind": "official"
+    },
+    {
+     "topic": "grade_conversion",
+     "text": "지역균형 I은 공통과목 전과목과 선택과목 상위 10과목을 반영하고, 등급과 성취도를 함께 쓴다. 성취도 A 기준 1~5등급 환산점수 100.0 / 97.5 / 95.0 / 83.0 / 70.0(성취도가 낮을수록 조금씩 감점, E는 98.0 / 95.5 / 85.0 / 75.0 / 50.0). 교과성적 = 환산점수 평균 × 0.2 + 70.",
+     "quote": "과목별 등급-성취도 환산점수에 이수단위를 반영한 평균",
+     "published": "2026-04-30",
+     "source_url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/성신여자대학교/성신여자대학교_2028학년도_대학입학전형계획.pdf",
+     "source_title": "성신여자대학교 2028학년도 대학입학전형계획 (대학 원문 PDF, cdn013.negagea.net 게시본)",
+     "source_kind": "official"
+    },
+    {
+     "topic": "changes",
+     "text": "2027 대비: 지역균형을 I(졸업예정자)·II(졸업자)로 나눠 선발, 지역균형 I 학생부 반영 방법 변경, 정시 수능 반영 방법 변경. 정원내 수시 1,342→1,343명.",
+     "quote": "지역균형I(졸업예정자), 지역균형II(졸업자) 분리 선발",
+     "published": "2026-04-30",
+     "source_url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/성신여자대학교/성신여자대학교_2028학년도_대학입학전형계획.pdf",
+     "source_title": "성신여자대학교 2028학년도 대학입학전형계획 (대학 원문 PDF, cdn013.negagea.net 게시본)",
+     "source_kind": "official"
+    }
+   ],
+   "not_found": [
+    "jeongsi_ratio",
+    "recommended_courses"
+   ]
+  },
+  {
+   "name": "덕성여자대학교",
+   "items": [
+    {
+     "topic": "susi_types",
+     "text": "수시 학생부교과 고교추천(교과 90% + 출결 10%), 학생부종합 덕성인재Ⅰ(서류형, 서류 100%)·덕성인재Ⅱ(서류·면접형, 1단계 서류 100% 4배수 → 2단계 1단계 60% + 면접 40%), 논술(논술 100%). 정시 수능우수Ⅰ(가·나군 수능 100%), 수능우수Ⅱ(다군 자유전공학부, 수능 90% + 학생부 10%). 모집단위별 인원은 시행계획 표로 확인 필요.",
+     "quote": "고교추천전형 일괄합산 90% 10%",
+     "published": "2026-04-30",
+     "source_url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/덕성여자대학교/덕성여자대학교_2028학년도_대학입학전형계획.pdf",
+     "source_title": "덕성여자대학교 2028학년도 대학입학전형계획 (대학 원문 PDF, cdn013.negagea.net 게시본)",
+     "source_kind": "official"
+    },
+    {
+     "topic": "susi_minimum",
+     "text": "논술: 글로벌융합대학·과학기술대학 상위 2개 영역 등급 합 7 이내, 약학대학 수학 포함 3개 영역 합 5 이내. 덕성인재Ⅱ는 약학과만 수학 포함 3개 영역 합 6 이내. 고교추천에도 수능최저가 있다(2027보다 완화). 덕성인재Ⅰ·실기는 수능최저 없음.",
+     "quote": "고교추천전형 및 논술전형 대비 수능최저학력기준을 완화하여 적용",
+     "published": "2026-04-30",
+     "source_url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/덕성여자대학교/덕성여자대학교_2028학년도_대학입학전형계획.pdf",
+     "source_title": "덕성여자대학교 2028학년도 대학입학전형계획 (대학 원문 PDF, cdn013.negagea.net 게시본)",
+     "source_kind": "official"
+    },
+    {
+     "topic": "jeongsi_ratio",
+     "text": "정시 수능우수Ⅰ 글로벌융합대학: 국어·수학·영어·탐구 중 백분위 우수 영역 순 30%·25%·25%·20%. 약학대학: 국어 25·수학 35·영어 20·탐구 20(2과목 평균). 수능우수Ⅱ(자유전공학부)는 수능 90% + 학생부 10%(6개 학기). 영어 1등급 100, 2등급 98, 3등급 96, 4등급 80 … 9등급 0.",
+     "quote": "백분위 성적이 우수한 영역순으로",
+     "published": "2026-04-30",
+     "source_url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/덕성여자대학교/덕성여자대학교_2028학년도_대학입학전형계획.pdf",
+     "source_title": "덕성여자대학교 2028학년도 대학입학전형계획 (대학 원문 PDF, cdn013.negagea.net 게시본)",
+     "source_kind": "official"
+    },
+    {
+     "topic": "changes",
+     "text": "2027 대비: 학생부교과 기회균형 폐지(정원 내외 모두 학생부종합으로 선발), 교과성적에 석차등급·성취도 활용과 모집단위 연계 진로선택 이수학점 가산(3%), 수시·정시 학생부 환산표 분리, 고교추천·논술 수능최저 완화, 약학과 덕성인재Ⅱ 수능최저 적용, 학교폭력 감점 강화(1~3호 100점, 4~6호 300점, 7~9호 결격)·학폭 기재 시 고교추천 제외.",
+     "quote": "정량으로 감점되는 점수를 강화하여 모든 입학전형에 동일하게 적용",
+     "published": "2026-04-30",
+     "source_url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/덕성여자대학교/덕성여자대학교_2028학년도_대학입학전형계획.pdf",
+     "source_title": "덕성여자대학교 2028학년도 대학입학전형계획 (대학 원문 PDF, cdn013.negagea.net 게시본)",
+     "source_kind": "official"
+    }
+   ],
+   "not_found": [
+    "grade_conversion",
+    "recommended_courses"
+   ]
+  },
+  {
+   "name": "상명대학교",
+   "items": [
+    {
+     "topic": "susi_types",
+     "text": "수시 823명: 학생부교과 고교추천 349명(교과 95% + 출결 5%, 국가안보학과는 교과 75·출결 5·체력 20), 학생부종합 상명인재 155명(서류 100%), 기회균형 70명, 논술 98명(논술 90% + 교과 10%), 실기 138명. 정시 나군 수능 491명(수능 100%). 정시 합계 563명.",
+     "quote": "일괄합산 100 95 5 100 1,000",
+     "published": "2026-04-30",
+     "source_url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/상명대학교/상명대학교_2028학년도_대학입학전형계획.pdf",
+     "source_title": "상명대학교 2028학년도 대학입학전형계획 (대학 원문 PDF, cdn013.negagea.net 게시본)",
+     "source_kind": "official"
+    },
+    {
+     "topic": "susi_minimum",
+     "text": "수시 전 전형에 수능최저학력기준을 적용하지 않는다.",
+     "quote": "수능 최저학력기준 전체 전형 미적용",
+     "published": "2026-04-30",
+     "source_url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/상명대학교/상명대학교_2028학년도_대학입학전형계획.pdf",
+     "source_title": "상명대학교 2028학년도 대학입학전형계획 (대학 원문 PDF, cdn013.negagea.net 게시본)",
+     "source_kind": "official"
+    },
+    {
+     "topic": "grade_conversion",
+     "text": "석차등급이 있는 전 교과 과목과 이수학점을 반영(졸업예정자 3학년 1학기까지, 학년별 가중치 없음). 5등급 환산점수: 1등급 100, 2등급 95, 3등급 93, 4등급 70, 5등급 0. 성취도로만 평가된 과목(진로선택 A~C)은 반영하지 않는다.",
+     "quote": "석차등급으로 평가된 전 교과목 성적 반영",
+     "published": "2026-04-30",
+     "source_url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/상명대학교/상명대학교_2028학년도_대학입학전형계획.pdf",
+     "source_title": "상명대학교 2028학년도 대학입학전형계획 (대학 원문 PDF, cdn013.negagea.net 게시본)",
+     "source_kind": "official"
+    },
+    {
+     "topic": "jeongsi_ratio",
+     "text": "정시 수능전형(수능 100%, 학생부 미반영): 인문계열 국어 35·수학 30·영어 25·탐구 10(1과목), 자연계열 국어 30·수학 35·영어 25·탐구 10. 영어 등급 점수 1등급 100, 2등급 98, 3등급 96, 4등급 94, 5등급 90 … 9등급 0. 한국사 필수, 가산점 1등급 10점 … 9등급 5점.",
+     "quote": "영어 영역은 취득등급을 아래 표 점수로 변환 후 반영영역 비율을 적용한 환산점수 반영",
+     "published": "2026-04-30",
+     "source_url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/상명대학교/상명대학교_2028학년도_대학입학전형계획.pdf",
+     "source_title": "상명대학교 2028학년도 대학입학전형계획 (대학 원문 PDF, cdn013.negagea.net 게시본)",
+     "source_kind": "official"
+    },
+    {
+     "topic": "changes",
+     "text": "2027 대비: 9등급제 → 5등급제 환산, 진로선택(A~C) 반영 폐지, 이수단위 → 이수학점. 고교추천·서해5도에 출결 5% 신설(교과 100% → 교과 95 + 출결 5), 지원자격 졸업연도 2024년 2월 이후 → 2026년 2월 이후. 정시 인문 수학 25→30·영어 20→25·탐구 20→10%, 자연 국어 25→30·영어 20→25·탐구 20→10%.",
+     "quote": "정원 외 특성화고졸재직자전형 123 특성화고졸재직자전형 143",
+     "published": "2026-04-30",
+     "source_url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/상명대학교/상명대학교_2028학년도_대학입학전형계획.pdf",
+     "source_title": "상명대학교 2028학년도 대학입학전형계획 (대학 원문 PDF, cdn013.negagea.net 게시본)",
+     "source_kind": "official"
+    }
+   ],
+   "not_found": [
+    "recommended_courses"
+   ]
+  },
+  {
+   "name": "경기대학교",
+   "items": [
+    {
+     "topic": "susi_types",
+     "text": "수시 학생부교과 교과성적우수자 255명·학교장추천 317명(교과 90% + 출결 10%), 학생부종합 KGU학생부종합 680명(1단계 서류 100% 3배수 → 2단계 1단계 70% + 면접 30%), 논술우수자 239명(논술 90% + 교과 10%). 정시 수능(일반학생Ⅰ) 가 107·나 157·다 625명(수능 100%, 체육계열 수능 60 + 실기 40), 수능(일반학생Ⅱ) 나 31명(수능 95% + 교과 5%).",
+     "quote": "교과성적우수자전형 255 학생부(교과) 90% + 출결 10% 적용",
+     "published": "2026-04-30",
+     "source_url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/경기대학교/경기대학교_2028학년도_대학입학전형계획.pdf",
+     "source_title": "경기대학교 2028학년도 대학입학전형계획 (대학 원문 PDF, cdn013.negagea.net 게시본)",
+     "source_kind": "official"
+    },
+    {
+     "topic": "susi_minimum",
+     "text": "교과성적우수자만 수능최저 적용: 국어·수학·영어·탐구(상위 1과목) 중 상위 2개 영역 합 7등급 이내(영어 1·2등급은 1등급으로 반영), 한국사 6등급 이내. 학교장추천·학생부종합·논술·실기는 수능최저가 없다.",
+     "quote": "상위 2개 영역의 합이 7등급 이내",
+     "published": "2026-04-30",
+     "source_url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/경기대학교/경기대학교_2028학년도_대학입학전형계획.pdf",
+     "source_title": "경기대학교 2028학년도 대학입학전형계획 (대학 원문 PDF, cdn013.negagea.net 게시본)",
+     "source_kind": "official"
+    },
+    {
+     "topic": "grade_conversion",
+     "text": "5등급 환산점수(수시, 체육특기자 제외): 1등급 100, 2등급 98, 3등급 90, 4등급 60, 5등급 0. Σ(환산점수×이수학점)÷Σ이수학점. 교과성적우수자는 인문계 국어·수학·영어·사회, 공학·과학계 여기에 과학 추가. 학교장추천은 전 교과(체육·예술·교양 제외)이며 사회·과학 융합선택은 성취도로 반영.",
+     "quote": "과목별 석차등급을 본교가 정한 기준[표1], [표2]에 따라 환산",
+     "published": "2026-04-30",
+     "source_url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/경기대학교/경기대학교_2028학년도_대학입학전형계획.pdf",
+     "source_title": "경기대학교 2028학년도 대학입학전형계획 (대학 원문 PDF, cdn013.negagea.net 게시본)",
+     "source_kind": "official"
+    },
+    {
+     "topic": "jeongsi_ratio",
+     "text": "정시 백분위 활용. 인문·사회·예체·관광문화: 국어 40·수학 25·영어 20·탐구 15. 소프트웨어경영·융합과학·창의공과: 국어 30·수학 35·영어 20·탐구 15. 일반학생Ⅱ는 수능 95% + 학생부 교과 5%(전 교과 상위 12과목). 영어 1등급 100, 2등급 99, 3등급 96, 4등급 92, 5등급 80 … 9등급 0. 한국사 1~5등급 감점 없음, 6·7등급 0.5점, 8·9등급 1.0점 감점, 미응시 불합격.",
+     "quote": "한국사는 등급별 감점제를 시행함(미 응시자는 불합격 처리)",
+     "published": "2026-04-30",
+     "source_url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/경기대학교/경기대학교_2028학년도_대학입학전형계획.pdf",
+     "source_title": "경기대학교 2028학년도 대학입학전형계획 (대학 원문 PDF, cdn013.negagea.net 게시본)",
+     "source_kind": "official"
+    },
+    {
+     "topic": "changes",
+     "text": "2027 대비: 학교장추천은 2028년 국내 고교 졸업예정자만 지원(졸업생 지원 불가)·고교별 추천 인원 제한 없음, 교과성적우수자 지원 고교에서 특성화고 제외, 특성화고졸업자전형(교과) 신설, 경호보안학과 신설, 정시 인문계 국어 35→40·수학 30→25%.",
+     "quote": "2028년 국내고등학교 졸업예정자 (졸업생지원불가)",
+     "published": "2026-04-30",
+     "source_url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/경기대학교/경기대학교_2028학년도_대학입학전형계획.pdf",
+     "source_title": "경기대학교 2028학년도 대학입학전형계획 (대학 원문 PDF, cdn013.negagea.net 게시본)",
+     "source_kind": "official"
+    }
+   ],
+   "not_found": [
+    "recommended_courses"
+   ]
+  },
+  {
+   "name": "인천대학교",
+   "items": [
+    {
+     "topic": "susi_types",
+     "text": "수시 정원내 1,770명: 학생부교과 교과성적우수자 608명(교과 100%, 지역균형 통합), 사회통합 82명, 학생부종합 자기추천-면접형 732명(1단계 서류 100% → 2단계 1단계 60% + 면접 40%), 자기추천-서류형 75명(서류 100%, 자유전공학부 신설). 정시 수능 일반학생 736명(가 395·나 64·다 277명, 대부분 수능 100%).",
+     "quote": "모집인원 : 608명",
+     "published": "2026-04-30",
+     "source_url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/인천대학교/인천대학교_2028학년도_대학입학전형계획.pdf",
+     "source_title": "인천대학교 2028학년도 대학입학전형계획 (대학 원문 PDF, cdn013.negagea.net 게시본)",
+     "source_kind": "official"
+    },
+    {
+     "topic": "susi_minimum",
+     "text": "교과성적우수자만 수능최저 적용: 국어·수학·영어·탐구(상위 1과목) 중 2개 영역 등급합 7 이내(동북아국제통상전공 6 이내), 한국사 응시 필수. 사회통합·학생부종합·실기는 수능최저 없음.",
+     "quote": "2개 영역 등급합 7 이내",
+     "published": "2026-04-30",
+     "source_url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/인천대학교/인천대학교_2028학년도_대학입학전형계획.pdf",
+     "source_title": "인천대학교 2028학년도 대학입학전형계획 (대학 원문 PDF, cdn013.negagea.net 게시본)",
+     "source_kind": "official"
+    },
+    {
+     "topic": "jeongsi_ratio",
+     "text": "정시(학생부 반영 없음, 총 1,000점): 인문 국어 35·수학 25·탐구 20·영어 20, 자연 국어 25·수학 35·탐구 20·영어 20. 탐구는 사회·과학 중 상위 1과목. 영어 등급 점수 1등급 100, 2등급 98, 3등급 95, 4등급 85, 5등급 60 … 9등급 0. 한국사는 필수 응시, 점수 미반영.",
+     "quote": "한국사는 필수 응시영역으로 응시 여부만 확인하며 점수는 미 반영",
+     "published": "2026-04-30",
+     "source_url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/인천대학교/인천대학교_2028학년도_대학입학전형계획.pdf",
+     "source_title": "인천대학교 2028학년도 대학입학전형계획 (대학 원문 PDF, cdn013.negagea.net 게시본)",
+     "source_kind": "official"
+    },
+    {
+     "topic": "changes",
+     "text": "2027 대비: 지역균형(293명)을 교과성적우수자로 통합(학생부교과 -114명), 사회통합 55→82명, 자기추천-면접형 694→732명·면접 30→40%, 자기추천-서류형 신설, 정보기술대학 → 인공지능대학 명칭 변경, 영어 등급 점수표 변경.",
+     "quote": "전체 모집인원 : 변동 없음",
+     "published": "2026-04-30",
+     "source_url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/인천대학교/인천대학교_2028학년도_대학입학전형계획.pdf",
+     "source_title": "인천대학교 2028학년도 대학입학전형계획 (대학 원문 PDF, cdn013.negagea.net 게시본)",
+     "source_kind": "official"
+    }
+   ],
+   "not_found": [
+    "grade_conversion",
+    "recommended_courses"
+   ]
+  },
+  {
+   "name": "충남대학교",
+   "items": [
+    {
+     "topic": "susi_types",
+     "text": "수시 2,034명(48.8%), 정시 수능위주 752명. 학생부교과(일반·지역인재)는 교과 100%(의예·수의예·약학은 교과 80% + 학생부 정성평가 20%). 지역의사선발 33명(서류 100%). 정시 일반은 수능 80% + 학생부 교과 15% + 비교과(출결) 5%.",
+     "quote": "의예과, 수의예과, 약학과 학교생활기록부 정성평가 반영",
+     "published": "2026-04-30",
+     "source_url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/충남대학교/충남대학교_2028학년도_대학입학전형계획.pdf",
+     "source_title": "충남대학교 2028학년도 대학입학전형계획 (대학 원문 PDF, cdn013.negagea.net 게시본)",
+     "source_kind": "official"
+    },
+    {
+     "topic": "susi_minimum",
+     "text": "학생부교과 일반·지역인재: 국어·수학·영어·탐구(1과목) 중 상위 2개 영역 합 6등급 이내(인문·공과·간호 등 다수), 자연과학·농생명 등은 7등급 이내, 자연계열은 수학 필수 반영. 의과대학은 상위 2개 영역 + 수학 합 4등급, 약학 5등급, 수의 6등급. 2027의 3개 영역 합산에서 2개 영역 합산으로 바뀌었다.",
+     "quote": "국어, 수학, 영어, 탐구(1과목) 중 상위 2개 영역 합산 6등급 이내",
+     "published": "2026-04-30",
+     "source_url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/충남대학교/충남대학교_2028학년도_대학입학전형계획.pdf",
+     "source_title": "충남대학교 2028학년도 대학입학전형계획 (대학 원문 PDF, cdn013.negagea.net 게시본)",
+     "source_kind": "official"
+    },
+    {
+     "topic": "grade_conversion",
+     "text": "반영 교과: 국어·수학·영어·사회(역사·도덕 포함)·과학·기술가정/정보·제2외국어/한문. 석차등급 점수(1등급 50, 2등급 40, 3등급 30, 4등급 10, 5등급 0)와 성취도 점수(A 50, B 45, C 35, D 15, E 0)를 더해 이수단위로 평균낸다. 진로선택은 A=1등급, B·C는 누적비율에 따른 등급.",
+     "quote": "((석차 등급 점수+성취도 등급 점수)×이수단위)÷(반영 과목 이수단위 합)",
+     "published": "2026-04-30",
+     "source_url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/충남대학교/충남대학교_2028학년도_대학입학전형계획.pdf",
+     "source_title": "충남대학교 2028학년도 대학입학전형계획 (대학 원문 PDF, cdn013.negagea.net 게시본)",
+     "source_kind": "official"
+    },
+    {
+     "topic": "jeongsi_ratio",
+     "text": "정시 수능 80% + 학생부 교과 15% + 출결 5%. 인문계 국어 40·수학 30·사탐 15·과탐 15, 자연계 국어 30·수학 40·사탐 10·과탐 20, 자율전공융합 국어 35·수학 35·사탐 15·과탐 15. 영어는 등급별 감점(일반 2등급 -2, 3등급 -5 … 9등급 -26).",
+     "quote": "수능 80%",
+     "published": "2026-04-30",
+     "source_url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/충남대학교/충남대학교_2028학년도_대학입학전형계획.pdf",
+     "source_title": "충남대학교 2028학년도 대학입학전형계획 (대학 원문 PDF, cdn013.negagea.net 게시본)",
+     "source_kind": "official"
+    },
+    {
+     "topic": "changes",
+     "text": "2027 대비: 의예·수의예·약학 학생부교과에 정성평가 20% 신설, 수능최저 3개 영역 → 2개 영역 합산, 교과성적에 5등급 석차와 A~E 성취도를 함께 반영, 정시 수능 100% → 수능 80 + 교과 15 + 비교과 5, 지역의사선발 27→33명, 학교폭력 감점 강화.",
+     "quote": "3개영역→2개영역 합산",
+     "published": "2026-04-30",
+     "source_url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/충남대학교/충남대학교_2028학년도_대학입학전형계획.pdf",
+     "source_title": "충남대학교 2028학년도 대학입학전형계획 (대학 원문 PDF, cdn013.negagea.net 게시본)",
+     "source_kind": "official"
+    }
+   ],
+   "not_found": [
+    "recommended_courses"
+   ]
+  },
+  {
+   "name": "울산대학교",
+   "items": [
+    {
+     "topic": "susi_types",
+     "text": "정원내 수시 2,385명(95.1%), 정시 121명(4.9%). 학생부교과 일반교과 647명, 지역교과 532명, 학교장추천(자율전공학부, 신설). 학생부종합 잠재역량 381명·지역인재 451명(서류 100%). 의예과 수시 39명(잠재역량 10, 지역인재 22, 지역인재 기초/차상위 1, 지역의사제 6). 정시 의예과 6명은 1단계 수능 80% + 서류 20%, 2단계 인적성면접 P/F.",
+     "quote": "의예과 외 수능최저학력기준 미적용",
+     "published": "2026-04-30",
+     "source_url": "https://iphak.ulsan.ac.kr/upload/board/2026/04/30/6f0e0191-3030-4a2e-855f-4c11dc598e76.pdf",
+     "source_title": "울산대학교 2028학년도 대학입학전형시행계획(예정사항) — 울산대 입학처 게시 원문 PDF",
+     "source_kind": "official"
+    },
+    {
+     "topic": "susi_minimum",
+     "text": "의예과(잠재역량·지역인재): 국어·수학·영어·탐구(사회·과학 2과목 평균) 4개 영역 합 5등급 이내, 한국사 4등급 이내. 지역의사제(의예과): 3개 영역 합 5등급 이내. 일반교과 아산아너스칼리지·간호 2개 영역 합 7등급, 미래엔지니어링융합대학 2개 영역 합 10등급. 잠재역량·지역인재는 의예과 외 수능최저 없음.",
+     "quote": "국어, 수학, 영어, 탐구(사회, 과학) 중 4개 영역 합 5등급 이내",
+     "published": "2026-04-30",
+     "source_url": "https://iphak.ulsan.ac.kr/upload/board/2026/04/30/6f0e0191-3030-4a2e-855f-4c11dc598e76.pdf",
+     "source_title": "울산대학교 2028학년도 대학입학전형시행계획(예정사항) — 울산대 입학처 게시 원문 PDF",
+     "source_kind": "official"
+    },
+    {
+     "topic": "jeongsi_ratio",
+     "text": "정시 국/수/영/탐/한국사: 인문·경영·디자인 30/20/19/30/1, 자율전공·공학·간호 20/30/19/30/1, 의예과 20/30/19/30(탐구 2과목)/1. 탐구 가산점 폐지, 사회·과학 1과목 반영(직업탐구 미반영). 영어 변환점수 1등급 100, 2등급 98 … 9등급 60.",
+     "quote": "영어, 한국사는 등급을 활용한 대학 자체 변환점수를 반영",
+     "published": "2026-04-30",
+     "source_url": "https://iphak.ulsan.ac.kr/upload/board/2026/04/30/6f0e0191-3030-4a2e-855f-4c11dc598e76.pdf",
+     "source_title": "울산대학교 2028학년도 대학입학전형시행계획(예정사항) — 울산대 입학처 게시 원문 PDF",
+     "source_kind": "official"
+    },
+    {
+     "topic": "changes",
+     "text": "2027 대비: 입학정원 2,590 → 2,506명, 학교장추천(자율전공학부)·지역의사제(의예과) 신설, 정시 의예과 1단계 수능 80 + 학생부 20 → 2단계 인적성면접, 학생부교과 반영 과목 상위 10과목 → 12과목, 정시 탐구 가산점 폐지.",
+     "quote": "학교장추천(신설) 자율전공학부",
+     "published": "2026-04-30",
+     "source_url": "https://iphak.ulsan.ac.kr/upload/board/2026/04/30/6f0e0191-3030-4a2e-855f-4c11dc598e76.pdf",
+     "source_title": "울산대학교 2028학년도 대학입학전형시행계획(예정사항) — 울산대 입학처 게시 원문 PDF",
+     "source_kind": "official"
+    }
+   ],
+   "not_found": [
+    "grade_conversion",
+    "recommended_courses"
+   ]
+  },
+  {
+   "name": "포항공과대학교",
+   "items": [
+    {
+     "topic": "susi_types",
+     "text": "모든 전형이 수시 학생부종합(정원내 320명, 정원외 50명). 일반전형Ⅰ 220명(1단계 서류 100% 3.5배수 → 2단계 서류 40 + 면접 60), 일반전형Ⅱ 70명(1단계 3배수 → 2단계 서류 70 + 면접 30), 기회균형 지역인재 20명·통합 10명(서류 100%), 반도체공학인재 40명(계약학과, 2단계 서류 50 + 면접 50). 정시 모집 내용은 시행계획에 없다.",
+     "quote": "모든 전형은 수시모집 학생부종합전형에 해당",
+     "published": "2026-03",
+     "source_url": "https://adm-u.postech.ac.kr/wp-content/uploads/2026/03/2028학년도_POSTECH_대학입학전형_시행계획_통합.pdf",
+     "source_title": "2028학년도 POSTECH 대학입학전형 시행계획 — POSTECH 입학처 게시 원문 PDF",
+     "source_kind": "official"
+    },
+    {
+     "topic": "susi_minimum",
+     "text": "일반전형Ⅱ만 수능최저 적용: 수학 등급 + 국어·영어·탐구(과학) 중 1개 영역 등급의 합 4등급 이내. 일반전형Ⅰ·기회균형·반도체공학인재는 수능최저 없음.",
+     "quote": "[수학] 영역 등급(A)과 [국어/영어/탐구(과학)] 영역 중 1개 영역 등급(B)의 합(A+B)이 4등급 이내",
+     "published": "2026-03",
+     "source_url": "https://adm-u.postech.ac.kr/wp-content/uploads/2026/03/2028학년도_POSTECH_대학입학전형_시행계획_통합.pdf",
+     "source_title": "2028학년도 POSTECH 대학입학전형 시행계획 — POSTECH 입학처 게시 원문 PDF",
+     "source_kind": "official"
+    },
+    {
+     "topic": "changes",
+     "text": "변경: 일반전형Ⅰ 서류:면접 50:50 → 40:60, 면접 대상 3배수 → 3.5배수. 일반전형Ⅱ 서류:면접 67:33 → 70:30. 학생부는 국어·영어·수학·과학 교과 중심으로 학업능력을 종합 평가한다.",
+     "quote": "(기존) 서류:면접 비율, 50:50 / (변경) 서류:면접 비율, 40:60",
+     "published": "2026-03",
+     "source_url": "https://adm-u.postech.ac.kr/wp-content/uploads/2026/03/2028학년도_POSTECH_대학입학전형_시행계획_통합.pdf",
+     "source_title": "2028학년도 POSTECH 대학입학전형 시행계획 — POSTECH 입학처 게시 원문 PDF",
+     "source_kind": "official"
+    }
+   ],
+   "not_found": [
+    "grade_conversion",
+    "jeongsi_ratio",
+    "recommended_courses"
+   ]
+  }
+ ]
+}
