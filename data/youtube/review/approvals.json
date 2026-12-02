@@ -33,6 +33,35 @@
     "YT-T-ZMqfXuUZrGY-07": "학교를 등급(S~D급)으로 나눈 기준에 기댄 내용"
    },
    "rule": "공식 근거와 분리된 '참고: 전문가 의견'으로만 쓰고 채널·영상 출처를 밝힌다. 예측·개인 의견은 그렇게 표시한다."
+  },
+  {
+   "date": "2026-12-02",
+   "by": "원장",
+   "scope": "ALL_CANDIDATES",
+   "source_files": [
+    "01-kim-ingyeom-high-school-credit.md",
+    "02-younivclass-jung3-pre-go1.md",
+    "03-bundang-teacher-avoid-schools.md",
+    "04-megastudy-2028-susi-shift.md",
+    "05-lee-jiyoung-integrated-society.md",
+    "06-morning-edu-suneung-gotban.md",
+    "07-kcue-jo-mangi-2028-briefing.md",
+    "08-younivclass-2028-plan-21univ.md",
+    "09-yonsei-2028-jeonsabu.md",
+    "10-itall-hyeonyeok-vs-jaesu.md",
+    "11-blrangt-2028-retake-guide.md",
+    "12-ipsi-tamtam-2028-susi-start.md",
+    "13-mokdong-kim-sanggeun-general-high.md",
+    "14-orda-seongchwido-5grade.md",
+    "15-studio-kang-5grade-divide.md",
+    "16-iroul-school-alimi-compare.md",
+    "17-primelab-consulting-waste.md",
+    "18-lee-byunghoon-5grade-medical-sky.md",
+    "19-quo-vadis-foreign-2grade.md",
+    "20-studio-kang-seoseonghan.md",
+    "21-kns-all-1grade-500.md"
+   ],
+   "rule": "원장이 '오늘 2028 입시상담 유튜브 정리한 내용이니 업데이트'라고 지시(2026-12-02). 06번 4절(특정 고교 평가)은 _meta.json hold_sections로 제외. 공식 근거와 분리된 '참고: 전문가 의견'으로만 쓰고 채널·영상 출처를 밝힌다. 예측·개인 의견은 그렇게 표시한다."
   }
  ]
 }
