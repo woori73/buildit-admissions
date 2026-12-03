@@ -185,3 +185,16 @@ def test_given_drop_lines_and_memo_sections_when_parsed_then_lines_dropped_and_t
     # then
     assert [t["title"] for t in tips] == ["고교 선택 기준은?", "11. 참고서는 하나만"]
     assert "외모" not in tips[0]["tip"]
+
+
+def test_given_header_without_bold_when_parsed_then_channel_and_date_read(tmp_path):
+    # given: 굵게 표시 없이 '- 채널: …'로 쓴 머리말
+    md = tmp_path / "97-x.md"
+    md.write_text("# 제목\n\n- 원본 영상: https://youtu.be/CCCCCCCCCCC?si=abc\n- 채널: 채널다 (구독자 3만명)\n- 게시일: 2026-06-08\n\n"
+                  "## 1. 학생 수 확인\n\n- 학생 수를 먼저 본다.\n", encoding="utf-8")
+
+    # when
+    tip = ing.md_tips(str(md), {})[0]
+
+    # then
+    assert tip["video_id"] == "CCCCCCCCCCC" and tip["published_at"] == "2026-06-08" and tip["channel"].startswith("채널다")

@@ -159,7 +159,8 @@ def md_plain(line: str) -> str:
 
 
 def md_header(text: str, label: str) -> str | None:
-    m = re.search(r"\*\*%s\*\*:\s*(.+)" % label, text)
+    # '- **채널**: …'과 굵게 없이 쓴 '- 채널: …' 둘 다 받는다(2026-12-03 37번 정리본).
+    m = re.search(r"(?:\*\*%s\*\*|^[-*]\s*%s)\s*:\s*(.+)" % (label, label), text, re.M)
     return m.group(1).strip() if m else None
 
 

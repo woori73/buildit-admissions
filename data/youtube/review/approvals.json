@@ -85,6 +85,15 @@
     "36-hyunwoojin-pre-highschool-naeshin.md"
    ],
    "rule": "공식 근거와 분리된 '참고: 전문가 의견'으로만 쓰고 채널·영상 출처를 밝힌다. 예측·개인 의견은 그렇게 표시한다. 제외 절·줄은 _meta.json에 적었다."
+  },
+  {
+   "date": "2026-12-03",
+   "by": "원장",
+   "scope": "ALL_CANDIDATES",
+   "source_files": [
+    "37-primelab-school-alimi-highschool-choice.md"
+   ],
+   "rule": "공식 근거와 분리된 '참고: 전문가 의견'으로만 쓴다. 특정 고교 수치·평가 줄은 _meta.json drop_lines로 뺀다."
   }
  ]
 }

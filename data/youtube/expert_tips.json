@@ -1,16 +1,16 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-02T07:02:49Z",
+ "generated_at": "2026-12-03T01:12:07Z",
  "source": "사람이 영상 자막을 직접 보고 정리(뮤즈, 2026-12-01). 자막 원문은 저장하지 않음.",
  "usage_rule": "review_status가 APPROVED인 노하우만 상담 자료에 넣는다. 답할 때는 채널·영상 출처와 함께 '전문가 의견'으로 쓰고, 예측은 예측이라고 밝힌다.",
  "counts": {
   "videos": 42,
   "checks": 69,
-  "tips": 820,
+  "tips": 825,
   "duplicates": 4,
   "held": 36,
-  "approval_candidates": 780,
-  "approved": 780
+  "approval_candidates": 785,
+  "approved": 785
  },
  "checks": [
   {
@@ -25265,6 +25265,156 @@
    "caution": null,
    "approved": {
     "date": "2026-12-02",
+    "by": "원장"
+   }
+  },
+  {
+   "id": "YT-T-fJj-kCwHqhc-01",
+   "video_id": "fJj-kCwHqhc",
+   "url": "https://www.youtube.com/watch?v=fJj-kCwHqhc",
+   "channel": "프라임랩 입시전략연구소 (구독자 3.15만명)",
+   "reliability_tier": "UNRATED",
+   "presenter": "영상 제목·설명·스크립트 패널에 이름이 명시되어 있지 않음 (화면에는 '입시백과'와 '프라임랩 입시전략연구소' 로고만 표시)",
+   "published_at": "2026-06-08",
+   "at": "",
+   "title": "1. 왜 학교알리미를 봐야 하는가",
+   "tip": "'고등학교는 어차피 뺑뺑이로 가는데 학교알리미를 볼 이유가 뭐냐'는 댓글에 대한 답변이다. 평준화 지역은 1지망, 2지망으로 원하는 고등학교를 선택한 뒤 그 안에서 추첨을 돌린다. 서울 지역은 서울 전체 고등학교 중 2개, 본인 학군에서 2개를 선택할 수 있어 엄밀히 말하면 총 4개의 고등학교를 선택할 수 있다. 특목·자사고와 과학중점과정은 별도이다. 원하는 고등학교를 선택하지 않으면 강제 배정되므로, 학교알리미를 보고 카더라 정보가 아니라 직접 눈으로 확인하자는 취지이다.",
+   "reason": "",
+   "audience": "",
+   "trust": [
+    "PERSONAL_OPINION"
+   ],
+   "also_in_request_no": null,
+   "request_no": null,
+   "academic_year": "2028+",
+   "reviewer": "정리본",
+   "source_file": "37-primelab-school-alimi-highschool-choice.md",
+   "review_status": "APPROVED",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null,
+   "approved": {
+    "date": "2026-12-03",
+    "by": "원장"
+   }
+  },
+  {
+   "id": "YT-T-fJj-kCwHqhc-02",
+   "video_id": "fJj-kCwHqhc",
+   "url": "https://www.youtube.com/watch?v=fJj-kCwHqhc",
+   "channel": "프라임랩 입시전략연구소 (구독자 3.15만명)",
+   "reliability_tier": "UNRATED",
+   "presenter": "영상 제목·설명·스크립트 패널에 이름이 명시되어 있지 않음 (화면에는 '입시백과'와 '프라임랩 입시전략연구소' 로고만 표시)",
+   "published_at": "2026-06-08",
+   "at": "",
+   "title": "2. 학생 수 확인: 숙명여고 사례",
+   "tip": "고교학점제, 내신 5등급제에서는 학생 수가 적은 고등학교에 가면 석차등급을 받기 곤란하다는 말이 있어 학생 수를 먼저 확인해야 한다. 전략은 진로에 따라 갈린다. 정시로 상위권 대학, 의대·치대를 목표한다면 인원수가 적은 학교가 유리할 수 있다는 주장이다. 내신으로 대학에 가겠다면, 수시 교과전형이나 수능 최저가 있는 종합전형에서 내신 비중이 큰 전형으로 가겠다는 전략이라면 학생수가 많은 평범한 일반고가 오히려 더 유리할 수 있다는 주장이다.",
+   "reason": "",
+   "audience": "",
+   "trust": [
+    "PERSONAL_OPINION"
+   ],
+   "also_in_request_no": null,
+   "request_no": null,
+   "academic_year": "2028+",
+   "reviewer": "정리본",
+   "source_file": "37-primelab-school-alimi-highschool-choice.md",
+   "review_status": "APPROVED",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null,
+   "approved": {
+    "date": "2026-12-03",
+    "by": "원장"
+   }
+  },
+  {
+   "id": "YT-T-fJj-kCwHqhc-03",
+   "video_id": "fJj-kCwHqhc",
+   "url": "https://www.youtube.com/watch?v=fJj-kCwHqhc",
+   "channel": "프라임랩 입시전략연구소 (구독자 3.15만명)",
+   "reliability_tier": "UNRATED",
+   "presenter": "영상 제목·설명·스크립트 패널에 이름이 명시되어 있지 않음 (화면에는 '입시백과'와 '프라임랩 입시전략연구소' 로고만 표시)",
+   "published_at": "2026-06-08",
+   "at": "",
+   "title": "3. 학업성취도: 평균과 성취도별 분포",
+   "tip": "'교과별 학업성취 사항'을 클릭하면 2026년 4월 취합 데이터가 나온다. 기준은 작년, 2025학년도 고등학교 1학년의 1, 2학기 정보이며, 현재 2학년이 된 학생들의 1학년 때 성적이다. 평균점수가 높고 A, B 비율이 높으면 공부 분위기가 잡혀 있는 학교로 본다. 기준은 A 비율 약 30% 이상, A와 B 합계 50% 이상, 평균점수 80점 이상이면 나쁘지 않다고 본다는 주장이다. 평균이 약 50~60점대는 보통 일반고의 패턴이라는 주장이다.",
+   "reason": "",
+   "audience": "",
+   "trust": [
+    "PERSONAL_OPINION"
+   ],
+   "also_in_request_no": null,
+   "request_no": null,
+   "academic_year": "2028+",
+   "reviewer": "정리본",
+   "source_file": "37-primelab-school-alimi-highschool-choice.md",
+   "review_status": "APPROVED",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null,
+   "approved": {
+    "date": "2026-12-03",
+    "by": "원장"
+   }
+  },
+  {
+   "id": "YT-T-fJj-kCwHqhc-04",
+   "video_id": "fJj-kCwHqhc",
+   "url": "https://www.youtube.com/watch?v=fJj-kCwHqhc",
+   "channel": "프라임랩 입시전략연구소 (구독자 3.15만명)",
+   "reliability_tier": "UNRATED",
+   "presenter": "영상 제목·설명·스크립트 패널에 이름이 명시되어 있지 않음 (화면에는 '입시백과'와 '프라임랩 입시전략연구소' 로고만 표시)",
+   "published_at": "2026-06-08",
+   "at": "",
+   "title": "3. 학업성취도: 평균과 성취도별 분포 (2)",
+   "tip": "성취도가 중요한 이유는 학생부교과전형에서 석차등급을 반영하는 것은 맞지만 정성평가의 비중이 점점 올라가기 때문이다. 평균점수와 성취도별 비율로 해당 학교의 분위기를 확인하고, 평균이 높고 A 비율이 높은 학교에서 1등급을 받으면 정성평가에서 좋은 평가를 받을 수 있다는 주장이다.",
+   "reason": "",
+   "audience": "",
+   "trust": [
+    "PERSONAL_OPINION"
+   ],
+   "also_in_request_no": null,
+   "request_no": null,
+   "academic_year": "2028+",
+   "reviewer": "정리본",
+   "source_file": "37-primelab-school-alimi-highschool-choice.md",
+   "review_status": "APPROVED",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null,
+   "approved": {
+    "date": "2026-12-03",
+    "by": "원장"
+   }
+  },
+  {
+   "id": "YT-T-fJj-kCwHqhc-05",
+   "video_id": "fJj-kCwHqhc",
+   "url": "https://www.youtube.com/watch?v=fJj-kCwHqhc",
+   "channel": "프라임랩 입시전략연구소 (구독자 3.15만명)",
+   "reliability_tier": "UNRATED",
+   "presenter": "영상 제목·설명·스크립트 패널에 이름이 명시되어 있지 않음 (화면에는 '입시백과'와 '프라임랩 입시전략연구소' 로고만 표시)",
+   "published_at": "2026-06-08",
+   "at": "",
+   "title": "5. 교육과정 편제표와 마무리",
+   "tip": "어떤 교과목을 선택할 수 있는지는 '교육활동'의 '학교교육과정 편성·운영 및 평가에 관한 사항'에서 본다. 2025년 4월이 아니라 2026년 4월로 선택해야 현재 1학년이 공부하는 교육과정이다. PDF를 내려받으면 2026학년도 입학생이 3년 동안 어떤 교과목을 선택할 수 있고 배울 수 있는지에 대한 계획이 나온다. 융합선택과목이 별로 없다고 해서 불리한 것은 아니라는 주장이다. 대학이 고등학교의 교육과정을 파악할 수 있기 때문에, 학교 환경이 그렇다는 이유로 불리하게 보지 않는다는 것이다.",
+   "reason": "",
+   "audience": "",
+   "trust": [
+    "PERSONAL_OPINION"
+   ],
+   "also_in_request_no": null,
+   "request_no": null,
+   "academic_year": "2028+",
+   "reviewer": "정리본",
+   "source_file": "37-primelab-school-alimi-highschool-choice.md",
+   "review_status": "APPROVED",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null,
+   "approved": {
+    "date": "2026-12-03",
     "by": "원장"
    }
   }
