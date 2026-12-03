@@ -212,6 +212,7 @@ def md_tips(path: str, meta: dict) -> list[dict]:
     vid = over.get("video_id") or m.group(1)
     holds = meta.get("hold_sections", {}).get(name, {})
     drops = meta.get("drop_lines", {}).get(name, {})
+    titles = meta.get("title_overrides", {}).get(name, {})
     tips, n = [], 0
     for title, lines in md_sections(text):
         lines = [ln for ln in lines if not any(key in ln for key in drops)]
@@ -220,6 +221,8 @@ def md_tips(path: str, meta: dict) -> list[dict]:
         hold = next((why for prefix, why in holds.items() if title.startswith(prefix)), None)
         clean = re.sub(r"\s*\([0-9:~, 약\-]+\)\s*$", "", md_plain(title))
         clean = re.sub(r"^\d+:\d{2}(?::\d{2})?\s+", "", clean)
+        # 절 제목에 특정 학교 이름 등이 남으면 _meta.json title_overrides로 바꾼다(2026-12-03 37번 "숙명여고 사례").
+        clean = next((new for prefix, new in titles.items() if title.startswith(prefix)), clean)
         for i, chunk in enumerate(md_chunks(lines)):
             n += 1
             trust = ["PREDICTION"] if MD_PREDICT.search(clean + " " + chunk) else ["PERSONAL_OPINION"]

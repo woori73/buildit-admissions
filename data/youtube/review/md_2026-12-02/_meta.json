@@ -61,5 +61,10 @@
    "이 학교에 간다면": "특정 고교(숙명여고) 수치·평가",
    "진선여고": "특정 고교 이름 비교"
   }
+ },
+ "title_overrides": {
+  "37-primelab-school-alimi-highschool-choice.md": {
+   "2.": "2. 학생 수 확인과 진로별 전략"
+  }
  }
 }
