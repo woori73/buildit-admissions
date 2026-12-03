@@ -52,3 +52,16 @@ def test_given_built_seed_when_checked_then_ids_unique_and_all_collected_items_i
     assert ids and len(ids) == len(set(ids))
     assert all(k["academic_year"] == 2028 for k in seed["official_knowledge"])
     assert seed["ipsi_universities"] and seed["held"] == []
+
+
+def test_given_group_h_i_collected_when_built_then_49_universities_and_no_mirror_held():
+    # given: 2026-12-03 묶음 H(수도권 7곳)·I(지역 거점 국립대 7곳)까지 수집
+    # when
+    seed = plans.build()
+    univs = {k["title"].split(" 2028학년도")[0] for k in seed["official_knowledge"]}
+
+    # then: 35곳 + 14곳 = 49곳, 원문 게시본(mirror)도 대학 원문으로 실려 보류가 없다
+    assert len(univs) == 49
+    assert {"한양대학교(ERICA)", "부산대학교", "강원대학교"} <= univs
+    assert any(k["id"] == "U2028-HYERICA-SUSI-TYPES" for k in seed["official_knowledge"])
+    assert seed["held"] == []
