@@ -198,3 +198,17 @@ def test_given_header_without_bold_when_parsed_then_channel_and_date_read(tmp_pa
 
     # then
     assert tip["video_id"] == "CCCCCCCCCCC" and tip["published_at"] == "2026-06-08" and tip["channel"].startswith("채널다")
+
+
+def test_given_title_override_when_parsed_then_section_title_replaced(tmp_path):
+    # given: 절 제목에 학교 이름이 든 정리본과 제목 바꾸기 설정
+    md = tmp_path / "96-x.md"
+    md.write_text("# 제목\n\n- 원본 영상: https://youtu.be/DDDDDDDDDDD\n- 채널: 채널라\n\n"
+                  "## 2. 학생 수 확인: 가나고 사례 (1:09~2:36)\n\n- 학생 수를 먼저 본다.\n", encoding="utf-8")
+    meta = {"title_overrides": {"96-x.md": {"2.": "2. 학생 수 확인과 진로별 전략"}}}
+
+    # when
+    tip = ing.md_tips(str(md), meta)[0]
+
+    # then
+    assert tip["title"] == "2. 학생 수 확인과 진로별 전략"
