@@ -60,8 +60,24 @@ def test_given_group_h_i_collected_when_built_then_49_universities_and_no_mirror
     seed = plans.build()
     univs = {k["title"].split(" 2028학년도")[0] for k in seed["official_knowledge"]}
 
-    # then: 35곳 + 14곳 = 49곳, 원문 게시본(mirror)도 대학 원문으로 실려 보류가 없다
-    assert len(univs) == 49
+    # then: 35곳 + 14곳 = 49곳 이상(이후 묶음 J~N까지 79곳), 원문 게시본(mirror)도 대학 원문으로 실려 보류가 없다
+    assert len(univs) >= 49
     assert {"한양대학교(ERICA)", "부산대학교", "강원대학교"} <= univs
     assert any(k["id"] == "U2028-HYERICA-SUSI-TYPES" for k in seed["official_knowledge"])
+    assert seed["held"] == []
+
+
+def test_given_group_j_to_n_collected_when_built_then_79_universities_with_campus_names():
+    # given: 2026-12-04 묶음 J·K·L·M·N 30곳 추가(분교는 캠퍼스를 이름에 붙임)
+    # when
+    seed = plans.build()
+    univs = {k["title"].split(" 2028학년도")[0] for k in seed["official_knowledge"]}
+    ids = {k["id"] for k in seed["official_knowledge"]}
+
+    # then: 49곳 + 30곳 = 79곳, 분교는 본교와 다른 이름·코드로 들어간다
+    assert len(univs) == 79
+    assert {"고려대학교(세종)", "연세대학교(미래)", "동국대학교(WISE)", "경인교육대학교"} <= univs
+    assert "U2028-KOREA-SEJONG-SUSI-TYPES" in ids and "U2028-KMU-JEONGSI-RATIO" in ids
+    assert all(k["source_url"].startswith("https://") and "corecontact" not in k["source_url"]
+               for k in seed["official_knowledge"])
     assert seed["held"] == []
