@@ -74,10 +74,31 @@ def test_given_group_j_to_n_collected_when_built_then_79_universities_with_campu
     univs = {k["title"].split(" 2028학년도")[0] for k in seed["official_knowledge"]}
     ids = {k["id"] for k in seed["official_knowledge"]}
 
-    # then: 49곳 + 30곳 = 79곳, 분교는 본교와 다른 이름·코드로 들어간다
-    assert len(univs) == 79
+    # then: 49곳 + 30곳 = 79곳 이상(이후 묶음 O~S까지 117곳), 분교는 본교와 다른 이름·코드로 들어간다
+    assert len(univs) >= 79
     assert {"고려대학교(세종)", "연세대학교(미래)", "동국대학교(WISE)", "경인교육대학교"} <= univs
     assert "U2028-KOREA-SEJONG-SUSI-TYPES" in ids and "U2028-KMU-JEONGSI-RATIO" in ids
     assert all(k["source_url"].startswith("https://") and "corecontact" not in k["source_url"]
                for k in seed["official_knowledge"])
+    assert seed["held"] == []
+
+
+def test_given_group_o_to_s_collected_when_built_then_117_universities_unique_ids_and_busan_note():
+    # given: 2026-12-04 묶음 O~S 38곳(교대·지역 국립·과학기술원·지역 사립) 추가
+    # when
+    seed = plans.build()
+    items = seed["official_knowledge"]
+    univs = {k["title"].split(" 2028학년도")[0] for k in items}
+    ids = [k["id"] for k in items]
+
+    # then: 117곳, 같은 주제 중복이 병합돼 id가 겹치지 않는다
+    assert len(univs) == 117
+    assert len(ids) == len(set(ids))
+    assert {"한국과학기술원", "춘천교육대학교", "국립금오공과대학교", "우석대학교"} <= univs
+    # 변경표가 없다는 말만 있는 항목은 넣지 않는다(내용이 있는 광주교대·한체대 변경 항목은 남는다)
+    assert "U2028-SEOWON-CHANGES" not in ids and "U2028-GJUE-CHANGES" not in ids
+    assert "U2028-GNUE-CHANGES" in ids
+    # 부산교대는 부산대 연제캠퍼스 통합 안내가 본문 앞에 붙는다
+    busan_edu = [k for k in items if k["id"].startswith("U2028-BNUE-")]
+    assert busan_edu and all("부산대학교 연제캠퍼스" in k["content"] for k in busan_edu)
     assert seed["held"] == []
