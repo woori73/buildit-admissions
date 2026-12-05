@@ -91,8 +91,8 @@ def test_given_group_o_to_s_collected_when_built_then_117_universities_unique_id
     univs = {k["title"].split(" 2028학년도")[0] for k in items}
     ids = [k["id"] for k in items]
 
-    # then: 117곳, 같은 주제 중복이 병합돼 id가 겹치지 않는다
-    assert len(univs) == 117
+    # then: 117곳 이상(이후 묶음 T~X까지 154곳), 같은 주제 중복이 병합돼 id가 겹치지 않는다
+    assert len(univs) >= 117
     assert len(ids) == len(set(ids))
     assert {"한국과학기술원", "춘천교육대학교", "국립금오공과대학교", "우석대학교"} <= univs
     # 변경표가 없다는 말만 있는 항목은 넣지 않는다(내용이 있는 광주교대·한체대 변경 항목은 남는다)
@@ -101,4 +101,26 @@ def test_given_group_o_to_s_collected_when_built_then_117_universities_unique_id
     # 부산교대는 부산대 연제캠퍼스 통합 안내가 본문 앞에 붙는다
     busan_edu = [k for k in items if k["id"].startswith("U2028-BNUE-")]
     assert busan_edu and all("부산대학교 연제캠퍼스" in k["content"] for k in busan_edu)
+    assert seed["held"] == []
+
+
+def test_given_group_t_to_x_collected_when_built_then_154_universities_and_campus_codes_distinct():
+    # given: 2026-12-05 묶음 T~X 37곳(다른 캠퍼스 5·수도권 9·충청강원 8·영남 8·호남 7) 추가
+    # when
+    seed = plans.build()
+    items = seed["official_knowledge"]
+    univs = {k["title"].split(" 2028학년도")[0] for k in items}
+    ids = [k["id"] for k in items]
+
+    # then: 154곳, id 중복 없음, 캠퍼스는 본교와 다른 이름·코드
+    assert len(univs) == 154
+    assert len(ids) == len(set(ids))
+    assert {"단국대학교(천안)", "한국외국어대학교(글로벌)", "경희대학교(국제)", "한국기술교육대학교", "국립목포해양대학교"} <= univs
+    assert "U2028-HUFS-GLOBAL-SUSI-MINIMUM" in ids and "U2028-HUFS-SUSI-MINIMUM" in ids
+    # 한국외대(글로벌): 원문에 없는 등급 환산점수표(9.96 등)는 넣지 않는다
+    hufs_g = next(k for k in items if k["id"] == "U2028-HUFS-GLOBAL-GRADE-CONVERSION")
+    assert "9.96" not in hufs_g["content"] and "환산점수표" in hufs_g["content"]
+    # 남서울대 16~18구간은 원문 표 값
+    nsu = next(k for k in items if k["id"] == "U2028-NSU-GRADE-CONVERSION")
+    assert "16구간 2.56~2.75 / 4.06~4.46→71" in nsu["content"]
     assert seed["held"] == []
