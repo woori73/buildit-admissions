@@ -112,8 +112,8 @@ def test_given_group_t_to_x_collected_when_built_then_154_universities_and_campu
     univs = {k["title"].split(" 2028학년도")[0] for k in items}
     ids = [k["id"] for k in items]
 
-    # then: 154곳, id 중복 없음, 캠퍼스는 본교와 다른 이름·코드
-    assert len(univs) == 154
+    # then: 154곳 이상(이후 묶음 Y~ZB까지 183곳), id 중복 없음, 캠퍼스는 본교와 다른 이름·코드
+    assert len(univs) >= 154
     assert len(ids) == len(set(ids))
     assert {"단국대학교(천안)", "한국외국어대학교(글로벌)", "경희대학교(국제)", "한국기술교육대학교", "국립목포해양대학교"} <= univs
     assert "U2028-HUFS-GLOBAL-SUSI-MINIMUM" in ids and "U2028-HUFS-SUSI-MINIMUM" in ids
@@ -124,3 +124,22 @@ def test_given_group_t_to_x_collected_when_built_then_154_universities_and_campu
     nsu = next(k for k in items if k["id"] == "U2028-NSU-GRADE-CONVERSION")
     assert "16구간 2.56~2.75 / 4.06~4.46→71" in nsu["content"]
     assert seed["held"] == []
+
+
+def test_given_group_y_to_zb_collected_when_built_then_183_universities():
+    # given: 2026-12-05 묶음 Y~ZB 26곳(경동대 3·유원대 2 캠퍼스로 나눠 29개 이름). 송원대(제3자 사이트 사본)·루터대·칼빈대(http 출처)는 보류해 넣지 않음
+    # when
+    seed = plans.build()
+    items = seed["official_knowledge"]
+    univs = {k["title"].split(" 2028학년도")[0] for k in items}
+    ids = [k["id"] for k in items]
+
+    # then: 183곳, id 중복 없음
+    assert len(univs) == 183
+    assert len(ids) == len(set(ids))
+    assert {"경동대학교(메디컬)", "유원대학교(아산)", "부산가톨릭대학교", "제주국제대학교"} <= univs
+    assert not {"송원대학교", "루터대학교", "칼빈대학교"} & univs
+    assert seed["held"] == []
+    # 한국성서대: 원문 입학정원 233명·AI융합학부 일반학생 45명, 계산 합계 없음
+    kbu = next(k for k in items if k["id"] == "U2028-KBU-SUSI-TYPES")
+    assert "입학정원 233명" in kbu["content"] and "AI융합학부 45" in kbu["content"] and "119명" not in kbu["content"]
