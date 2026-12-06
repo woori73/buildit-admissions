@@ -1,16 +1,16 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-03T02:14:44Z",
+ "generated_at": "2026-12-06T12:56:28Z",
  "source": "사람이 영상 자막을 직접 보고 정리(뮤즈, 2026-12-01). 자막 원문은 저장하지 않음.",
  "usage_rule": "review_status가 APPROVED인 노하우만 상담 자료에 넣는다. 답할 때는 채널·영상 출처와 함께 '전문가 의견'으로 쓰고, 예측은 예측이라고 밝힌다.",
  "counts": {
   "videos": 42,
   "checks": 69,
-  "tips": 825,
+  "tips": 832,
   "duplicates": 4,
-  "held": 36,
-  "approval_candidates": 785,
-  "approved": 785
+  "held": 38,
+  "approval_candidates": 790,
+  "approved": 790
  },
  "checks": [
   {
@@ -25417,6 +25417,208 @@
     "date": "2026-12-03",
     "by": "원장"
    }
+  },
+  {
+   "id": "YT-T-U_MfzVmVP_8-01",
+   "video_id": "U_MfzVmVP_8",
+   "url": "https://www.youtube.com/watch?v=U_MfzVmVP_8",
+   "channel": "스튜디오 강인함(@스튜디오강인함, 구독자 3.92만명)",
+   "reliability_tier": "UNRATED",
+   "presenter": null,
+   "published_at": "2026-12-06",
+   "at": "",
+   "title": "1. 인트로 — 같은 수행평가, 왜 세특은 갈리는가",
+   "tip": "다들 같은 수행평가를 하고 보고서도 비슷하게 냈는데, 세특은 어떤 사람은 통과하고 어떤 사람은 떨어지는 이유를 묻는 것으로 시작한다. 생기부 마감은 시기가 지나면 되돌릴 수 없기에 정말 중요하다는 점을 강조한다.",
+   "reason": "",
+   "audience": "",
+   "trust": [
+    "PERSONAL_OPINION"
+   ],
+   "also_in_request_no": null,
+   "request_no": null,
+   "academic_year": "2028+",
+   "reviewer": "정리본",
+   "source_file": "38-studio-ganginham-seteuk-bokbut.md",
+   "review_status": "APPROVED",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null,
+   "approved": {
+    "date": "2026-12-06",
+    "by": "원장"
+   }
+  },
+  {
+   "id": "YT-T-U_MfzVmVP_8-02",
+   "video_id": "U_MfzVmVP_8",
+   "url": "https://www.youtube.com/watch?v=U_MfzVmVP_8",
+   "channel": "스튜디오 강인함(@스튜디오강인함, 구독자 3.92만명)",
+   "reliability_tier": "UNRATED",
+   "presenter": null,
+   "published_at": "2026-12-06",
+   "at": "",
+   "title": "3. 학생이 할 수 있는 일 — 보고서와 자기평가서가 재료다",
+   "tip": "옆자리 친구와 같은 문장이 될 수 있으니, 학생이 할 수 있는 일이 있다고 제시한다. 슬라이드 도식에 따르면 수업 산출물에 들어가는 것은 동료평가서, 자기평가서, 수업 산출물, 소감문, 독후감이며, 이들은 보고서로 모인다. 소감문과 독후감도 원리는 보고서와 같다고 한다. 즉 세특의 원재료는 학생이 제출하는 각종 기록물이다.",
+   "reason": "",
+   "audience": "",
+   "trust": [
+    "PERSONAL_OPINION"
+   ],
+   "also_in_request_no": null,
+   "request_no": null,
+   "academic_year": "2028+",
+   "reviewer": "정리본",
+   "source_file": "38-studio-ganginham-seteuk-bokbut.md",
+   "review_status": "APPROVED",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null,
+   "approved": {
+    "date": "2026-12-06",
+    "by": "원장"
+   }
+  },
+  {
+   "id": "YT-T-U_MfzVmVP_8-03",
+   "video_id": "U_MfzVmVP_8",
+   "url": "https://www.youtube.com/watch?v=U_MfzVmVP_8",
+   "channel": "스튜디오 강인함(@스튜디오강인함, 구독자 3.92만명)",
+   "reliability_tier": "UNRATED",
+   "presenter": null,
+   "published_at": "2026-12-06",
+   "at": "",
+   "title": "4. 자기평가서 — 선생님이 '옮길 수밖에 없게' 써라",
+   "tip": "자기평가서를 만드는 기회로 꼭 활용해야 한다고 강조한다. 다만 자기평가서도 보고서도 다들 내는 것이므로, 남들과 같은 제출물만으로는 차별화가 안 된다는 문제도 함께 짚는다. 4:20 지점 슬라이드의 자기평가서 구조는 ① 전체를 한데 묶는 문장(세특에 작성될 핵심 문장), ② 선생님의 확인이 미치지 않았다면 그 부분을 세특에 작성한다는 취지의 항목, 그리고 '세부능력 및 특기사항'이다. 핵심은 선생님이 세특을 쓸 때 자기평가서의 문장을 그대로 가져갈 수밖에 없도록, 핵심 내용을 앞쪽에 뭉뚱그리지 않고 또렷하게 적으라는 취지다.",
+   "reason": "",
+   "audience": "",
+   "trust": [
+    "PERSONAL_OPINION"
+   ],
+   "also_in_request_no": null,
+   "request_no": null,
+   "academic_year": "2028+",
+   "reviewer": "정리본",
+   "source_file": "38-studio-ganginham-seteuk-bokbut.md",
+   "review_status": "APPROVED",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null,
+   "approved": {
+    "date": "2026-12-06",
+    "by": "원장"
+   }
+  },
+  {
+   "id": "YT-T-U_MfzVmVP_8-04",
+   "video_id": "U_MfzVmVP_8",
+   "url": "https://www.youtube.com/watch?v=U_MfzVmVP_8",
+   "channel": "스튜디오 강인함(@스튜디오강인함, 구독자 3.92만명)",
+   "reliability_tier": "UNRATED",
+   "presenter": null,
+   "published_at": "2026-12-06",
+   "at": "",
+   "title": "5. 보고서 제목·요약 — 제목이 곧 탐구 내용이어야 한다",
+   "tip": "나쁜 제목 \"해외와 국내 복지정책 사례 비교\"는 무엇을 탐구했는지 알 수 없다. 좋은 제목 \"독일, 영국, 스웨덴의 복지정책 분석 및 우리나라 복지정책의 발전방안 탐구\"는 어느 나라를 봤는지 바로 드러난다. 제목만으로 탐구 대상과 목적이 드러나야 한다는 것이 핵심 조언이다. 요약 사례로 \"홍콩 카페인의 신체적 영향 연구\" 보고서에 '왜 시작했나, 어떻게 실험했나, 무엇을 알았나'라는 세 가지 질문이 제시되고, 요약은 \"300자에서 500자 안쪽으로 쓰세요. 너무 길면 … 500자 안쪽 작성 추천\"이라는 분량 지침이 확인된다. 300~500자는 영상 속 권장 분량이지 공식 기준이 아니다.",
+   "reason": "",
+   "audience": "",
+   "trust": [
+    "PERSONAL_OPINION"
+   ],
+   "also_in_request_no": null,
+   "request_no": null,
+   "academic_year": "2028+",
+   "reviewer": "정리본",
+   "source_file": "38-studio-ganginham-seteuk-bokbut.md",
+   "review_status": "APPROVED",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null,
+   "approved": {
+    "date": "2026-12-06",
+    "by": "원장"
+   }
+  },
+  {
+   "id": "YT-T-U_MfzVmVP_8-05",
+   "video_id": "U_MfzVmVP_8",
+   "url": "https://www.youtube.com/watch?v=U_MfzVmVP_8",
+   "channel": "스튜디오 강인함(@스튜디오강인함, 구독자 3.92만명)",
+   "reliability_tier": "UNRATED",
+   "presenter": null,
+   "published_at": "2026-12-06",
+   "at": "",
+   "title": "6. 요약 — \"내 활동을 자기평가서로 연결했느냐\"",
+   "tip": "말미 핵심 문장은 \"보고서입니다. 합격하는 생기부의 디테일은 내 활동을 자기평가서로 연결했느냐\"이다. 보고서·수행평가 활동을 자기평가서에 연결해 선생님이 세특에 옮길 수 있게 만드는 것이 이 영상의 결론이다.",
+   "reason": "",
+   "audience": "",
+   "trust": [
+    "PERSONAL_OPINION"
+   ],
+   "also_in_request_no": null,
+   "request_no": null,
+   "academic_year": "2028+",
+   "reviewer": "정리본",
+   "source_file": "38-studio-ganginham-seteuk-bokbut.md",
+   "review_status": "APPROVED",
+   "duplicate_of": null,
+   "hold_reason": null,
+   "caution": null,
+   "approved": {
+    "date": "2026-12-06",
+    "by": "원장"
+   }
+  },
+  {
+   "id": "YT-T-U_MfzVmVP_8-06",
+   "video_id": "U_MfzVmVP_8",
+   "url": "https://www.youtube.com/watch?v=U_MfzVmVP_8",
+   "channel": "스튜디오 강인함(@스튜디오강인함, 구독자 3.92만명)",
+   "reliability_tier": "UNRATED",
+   "presenter": null,
+   "published_at": "2026-12-06",
+   "at": "",
+   "title": "자막 오류로 의심되는 부분",
+   "tip": "4:20 슬라이드 문구 \"몽둥그린 문장\" — 문맥상 '뭉뚱그린 문장'의 오타 또는 자막 전사 오류로 보인다. 5:40 자막 \"편한 자기 평가서로 바뀝니다\" — 앞뒤 문맥상 주어가 불분명하고, '선생님이 쓰기 편한 자기평가서' 취지로 보이는데 자막만으로는 단정이 어렵다. 9:20 자막 \"합격하는 생기부의 디테일은 내 활동을 자기평가서로 연결했느냐\" — 문장이 의문형으로 끝나며 서술이 완전하지 않아, 자막이 끊겼거나 전사가 누락됐을 가능성이 있다. 화면 자막에 \"[음악]\" 표시가 말줄임표처럼 삽입되는 구간이 있어, 자동 자막 특유의 잡음이 섞여 있다.",
+   "reason": "",
+   "audience": "",
+   "trust": [
+    "PREDICTION"
+   ],
+   "also_in_request_no": null,
+   "request_no": null,
+   "academic_year": "2028+",
+   "reviewer": "정리본",
+   "source_file": "38-studio-ganginham-seteuk-bokbut.md",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": "원장 제외: 정리자 메모(자막 전사 오류 의심 — 노하우 아님)",
+   "caution": null
+  },
+  {
+   "id": "YT-T-U_MfzVmVP_8-07",
+   "video_id": "U_MfzVmVP_8",
+   "url": "https://www.youtube.com/watch?v=U_MfzVmVP_8",
+   "channel": "스튜디오 강인함(@스튜디오강인함, 구독자 3.92만명)",
+   "reliability_tier": "UNRATED",
+   "presenter": null,
+   "published_at": "2026-12-06",
+   "at": "",
+   "title": "제목과 본문의 간극",
+   "tip": "제목은 '감사원 폭로 + 기말 후 구제'라는 위기·구제 프레임을 쓰나, 실제 본문은 '평소 제출물을 세특 친화적으로 쓰는 방법'이라는 예방·작성법 중심 영상이다. 본문은 감사 결과의 구체적 내용(어느 해 감사인지, 어떤 학교·어떤 방식으로 집계했는지)을 다루지 않고, 대부분이 자기평가서·보고서를 어떻게 쓰면 선생님이 세특에 옮기기 쉬운가라는 실전 조언이다. 제목의 \"기말 후\"라는 시점도 본문의 조언(기말 전 수행평가·보고서 작성 시점에 적용되는 내용)과 어긋난다.",
+   "reason": "",
+   "audience": "",
+   "trust": [
+    "PERSONAL_OPINION"
+   ],
+   "also_in_request_no": null,
+   "request_no": null,
+   "academic_year": "2028+",
+   "reviewer": "정리본",
+   "source_file": "38-studio-ganginham-seteuk-bokbut.md",
+   "review_status": "PENDING_OWNER_REVIEW",
+   "duplicate_of": null,
+   "hold_reason": "원장 제외: 정리자 메모(영상 제목 비평 — 노하우 아님)",
+   "caution": null
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "note": "2026-12-02 원장 제공 정리본(1차 영상 21개, 2차 영상 15개 — 22~36번, 3차 37번(2026-12-03), 자막 전편 확인 기준). 원본 파일은 그대로 두고 빠진 정보·제외할 절·줄만 여기서 정한다.",
+ "note": "2026-12-02 원장 제공 정리본(1차 영상 21개, 2차 영상 15개 — 22~36번, 3차 37번(2026-12-03), 4차 38번(2026-12-06, 구간별 화면 자막·슬라이드 확인 기준), 자막 전편 확인 기준). 원본 파일은 그대로 두고 빠진 정보·제외할 절·줄만 여기서 정한다.",
  "overrides": {
   "18-lee-byunghoon-5grade-medical-sky.md": {
    "url": "https://www.youtube.com/live/3tKQrhh-n3g",
@@ -14,6 +14,11 @@
   "37-primelab-school-alimi-highschool-choice.md": {
    "url": "https://www.youtube.com/watch?v=fJj-kCwHqhc",
    "note": "정리본 주소의 공유 꼬리(?si=)를 뺀 주소"
+  },
+  "38-studio-ganginham-seteuk-bokbut.md": {
+   "url": "https://www.youtube.com/watch?v=U_MfzVmVP_8",
+   "published": "2026-12-06",
+   "note": "정리본 '원본 링크'의 공유 꼬리(?si=)를 뺀 주소"
   }
  },
  "hold_sections": {
@@ -39,6 +44,10 @@
   },
   "36-hyunwoojin-pre-highschool-naeshin.md": {
    "6.": "유료 강좌 소개(홍보)"
+  },
+  "38-studio-ganginham-seteuk-bokbut.md": {
+   "자막 오류": "정리자 메모(자막 전사 오류 의심 — 노하우 아님)",
+   "제목과 본문": "정리자 메모(영상 제목 비평 — 노하우 아님)"
   }
  },
  "drop_lines": {
@@ -60,6 +69,10 @@
    "학군지라": "특정 고교(숙명여고) 수치·평가",
    "이 학교에 간다면": "특정 고교(숙명여고) 수치·평가",
    "진선여고": "특정 고교 이름 비교"
+  },
+  "38-studio-ganginham-seteuk-bokbut.md": {
+   "1만 5천": "감사원 보고서명·발표 시기·집계 기준이 영상에 없는 수치(정리본 '확인 필요 수치')",
+   "형광펜": "본문 자막에서 확인되지 않은 챕터 제목 내용"
   }
  },
  "title_overrides": {
