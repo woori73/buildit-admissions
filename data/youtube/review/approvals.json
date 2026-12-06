@@ -94,6 +94,15 @@
     "37-primelab-school-alimi-highschool-choice.md"
    ],
    "rule": "공식 근거와 분리된 '참고: 전문가 의견'으로만 쓴다. 특정 고교 수치·평가 줄은 _meta.json drop_lines로 뺀다."
+  },
+  {
+   "date": "2026-12-06",
+   "by": "원장",
+   "scope": "ALL_CANDIDATES",
+   "source_files": [
+    "38-studio-ganginham-seteuk-bokbut.md"
+   ],
+   "rule": "공식 근거와 분리된 '참고: 전문가 의견'으로만 쓴다. 확인 안 된 '세특 복붙 1만 5천 명' 수치와 '형광펜' 줄은 _meta.json drop_lines로 뺀다. 요약 300~500자는 영상 속 권장 분량이다."
   }
  ]
 }

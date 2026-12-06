@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-06T12:48:42Z",
+ "generated_at": "2026-12-06T12:56:28Z",
  "source": "사람이 영상 자막을 직접 보고 정리(뮤즈, 2026-12-01). 자막 원문은 저장하지 않음.",
  "usage_rule": "review_status가 APPROVED인 노하우만 상담 자료에 넣는다. 답할 때는 채널·영상 출처와 함께 '전문가 의견'으로 쓰고, 예측은 예측이라고 밝힌다.",
  "counts": {
@@ -10,7 +10,7 @@
   "duplicates": 4,
   "held": 38,
   "approval_candidates": 790,
-  "approved": 785
+  "approved": 790
  },
  "checks": [
   {
@@ -25439,10 +25439,14 @@
    "academic_year": "2028+",
    "reviewer": "정리본",
    "source_file": "38-studio-ganginham-seteuk-bokbut.md",
-   "review_status": "PENDING_OWNER_REVIEW",
+   "review_status": "APPROVED",
    "duplicate_of": null,
    "hold_reason": null,
-   "caution": null
+   "caution": null,
+   "approved": {
+    "date": "2026-12-06",
+    "by": "원장"
+   }
   },
   {
    "id": "YT-T-U_MfzVmVP_8-02",
@@ -25465,10 +25469,14 @@
    "academic_year": "2028+",
    "reviewer": "정리본",
    "source_file": "38-studio-ganginham-seteuk-bokbut.md",
-   "review_status": "PENDING_OWNER_REVIEW",
+   "review_status": "APPROVED",
    "duplicate_of": null,
    "hold_reason": null,
-   "caution": null
+   "caution": null,
+   "approved": {
+    "date": "2026-12-06",
+    "by": "원장"
+   }
   },
   {
    "id": "YT-T-U_MfzVmVP_8-03",
@@ -25491,10 +25499,14 @@
    "academic_year": "2028+",
    "reviewer": "정리본",
    "source_file": "38-studio-ganginham-seteuk-bokbut.md",
-   "review_status": "PENDING_OWNER_REVIEW",
+   "review_status": "APPROVED",
    "duplicate_of": null,
    "hold_reason": null,
-   "caution": null
+   "caution": null,
+   "approved": {
+    "date": "2026-12-06",
+    "by": "원장"
+   }
   },
   {
    "id": "YT-T-U_MfzVmVP_8-04",
@@ -25517,10 +25529,14 @@
    "academic_year": "2028+",
    "reviewer": "정리본",
    "source_file": "38-studio-ganginham-seteuk-bokbut.md",
-   "review_status": "PENDING_OWNER_REVIEW",
+   "review_status": "APPROVED",
    "duplicate_of": null,
    "hold_reason": null,
-   "caution": null
+   "caution": null,
+   "approved": {
+    "date": "2026-12-06",
+    "by": "원장"
+   }
   },
   {
    "id": "YT-T-U_MfzVmVP_8-05",
@@ -25543,10 +25559,14 @@
    "academic_year": "2028+",
    "reviewer": "정리본",
    "source_file": "38-studio-ganginham-seteuk-bokbut.md",
-   "review_status": "PENDING_OWNER_REVIEW",
+   "review_status": "APPROVED",
    "duplicate_of": null,
    "hold_reason": null,
-   "caution": null
+   "caution": null,
+   "approved": {
+    "date": "2026-12-06",
+    "by": "원장"
+   }
   },
   {
    "id": "YT-T-U_MfzVmVP_8-06",
