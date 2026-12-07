@@ -112,7 +112,7 @@ def test_given_group_t_to_x_collected_when_built_then_154_universities_and_campu
     univs = {k["title"].split(" 2028학년도")[0] for k in items}
     ids = [k["id"] for k in items]
 
-    # then: 154곳 이상(이후 묶음 ZF까지 187곳), id 중복 없음, 캠퍼스는 본교와 다른 이름·코드
+    # then: 154곳 이상(이후 묶음 ZF까지 188곳), id 중복 없음, 캠퍼스는 본교와 다른 이름·코드
     assert len(univs) >= 154
     assert len(ids) == len(set(ids))
     assert {"단국대학교(천안)", "한국외국어대학교(글로벌)", "경희대학교(국제)", "한국기술교육대학교", "국립목포해양대학교"} <= univs
@@ -126,7 +126,7 @@ def test_given_group_t_to_x_collected_when_built_then_154_universities_and_campu
     assert seed["held"] == []
 
 
-def test_given_group_y_to_zb_collected_when_built_then_187_universities():
+def test_given_group_y_to_zb_collected_when_built_then_188_universities():
     # given: 2026-12-05 묶음 Y~ZB 26곳(경동대 3·유원대 2 캠퍼스로 나눠 29개 이름). 송원대(제3자 사이트 사본)·루터대·칼빈대(http 출처)는 보류해 넣지 않음
     # when
     seed = plans.build()
@@ -134,8 +134,8 @@ def test_given_group_y_to_zb_collected_when_built_then_187_universities():
     univs = {k["title"].split(" 2028학년도")[0] for k in items}
     ids = [k["id"] for k in items]
 
-    # then: 187곳, id 중복 없음
-    assert len(univs) == 187
+    # then: 188곳, id 중복 없음
+    assert len(univs) == 188
     assert len(ids) == len(set(ids))
     assert {"경동대학교(메디컬)", "유원대학교(아산)", "부산가톨릭대학교", "제주국제대학교"} <= univs
     assert not {"루터대학교", "칼빈대학교"} & univs
@@ -160,3 +160,18 @@ def test_given_group_zf_collected_when_built_then_four_universities_added_withou
     assert "수치 불일치" in htus["content"]
     song = next(k for k in items if k["id"] == "U2028-SONGWON-JEONGSI-RATIO")
     assert "나군" in song["content"] and "단정할 수 없" in song["content"]
+
+
+def test_given_group_zg_collected_when_built_then_only_knuh_added_and_no_computed_totals():
+    # given: 2026-12-07 묶음 ZG. 한국전통문화대만 넣고, 육군3사(제3자 사본·이미지 PDF)·경찰대 등 원본 미확보 학교는 넣지 않음
+    # when
+    seed = plans.build()
+    items = seed["official_knowledge"]
+    univs = {k["title"].split(" 2028학년도")[0] for k in items}
+
+    # then
+    assert "한국전통문화대학교" in univs
+    assert not {"육군3사관학교", "경찰대학", "육군사관학교"} & univs
+    assert seed["held"] == []
+    knuh = next(k for k in items if k["id"] == "U2028-KNUH-SUSI-TYPES")
+    assert "수시 정원내 64명" not in knuh["content"] and "합계 140" in knuh["content"]
