@@ -228,8 +228,12 @@ def test_given_group_zj_zk_collected_when_built_then_mtu_added_and_daeshin_sourc
 
     # then
     mtu = [k for k in items if k["id"].startswith("U2028-MTU-")]
-    assert [k["id"] for k in mtu] == ["U2028-MTU-SUSI-TYPES"]
-    assert "계 137명" in mtu[0]["content"]
+    # 2026-12-07 입학처 기본계획 PDF로 다시 정리: 모집인원·최저·학생부·정시 4개 항목
+    assert sorted(k["id"] for k in mtu) == ["U2028-MTU-GRADE-CONVERSION", "U2028-MTU-JEONGSI-RATIO",
+                                            "U2028-MTU-SUSI-MINIMUM", "U2028-MTU-SUSI-TYPES"]
+    assert all(k["source_url"] == "https://www.mtu.ac.kr/mtu/file/2028_basic_plan.pdf" for k in mtu)
+    jeongsi = next(k for k in mtu if k["id"] == "U2028-MTU-JEONGSI-RATIO")
+    assert "국어 40%, 영어 40%, 탐구 20%" in jeongsi["content"]
     daeshin = [k for k in items if k["id"].startswith("U2028-DAESHIN-")]
     assert len(daeshin) == 3
     assert all(k["source_url"].startswith("https://www.daeshin.ac.kr/") for k in daeshin)
