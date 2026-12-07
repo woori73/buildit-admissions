@@ -112,7 +112,7 @@ def test_given_group_t_to_x_collected_when_built_then_154_universities_and_campu
     univs = {k["title"].split(" 2028학년도")[0] for k in items}
     ids = [k["id"] for k in items]
 
-    # then: 154곳 이상(이후 묶음 Y~ZB까지 183곳), id 중복 없음, 캠퍼스는 본교와 다른 이름·코드
+    # then: 154곳 이상(이후 묶음 ZF까지 187곳), id 중복 없음, 캠퍼스는 본교와 다른 이름·코드
     assert len(univs) >= 154
     assert len(ids) == len(set(ids))
     assert {"단국대학교(천안)", "한국외국어대학교(글로벌)", "경희대학교(국제)", "한국기술교육대학교", "국립목포해양대학교"} <= univs
@@ -126,7 +126,7 @@ def test_given_group_t_to_x_collected_when_built_then_154_universities_and_campu
     assert seed["held"] == []
 
 
-def test_given_group_y_to_zb_collected_when_built_then_183_universities():
+def test_given_group_y_to_zb_collected_when_built_then_187_universities():
     # given: 2026-12-05 묶음 Y~ZB 26곳(경동대 3·유원대 2 캠퍼스로 나눠 29개 이름). 송원대(제3자 사이트 사본)·루터대·칼빈대(http 출처)는 보류해 넣지 않음
     # when
     seed = plans.build()
@@ -134,12 +134,29 @@ def test_given_group_y_to_zb_collected_when_built_then_183_universities():
     univs = {k["title"].split(" 2028학년도")[0] for k in items}
     ids = [k["id"] for k in items]
 
-    # then: 183곳, id 중복 없음
-    assert len(univs) == 183
+    # then: 187곳, id 중복 없음
+    assert len(univs) == 187
     assert len(ids) == len(set(ids))
     assert {"경동대학교(메디컬)", "유원대학교(아산)", "부산가톨릭대학교", "제주국제대학교"} <= univs
-    assert not {"송원대학교", "루터대학교", "칼빈대학교"} & univs
+    assert not {"루터대학교", "칼빈대학교"} & univs
     assert seed["held"] == []
     # 한국성서대: 원문 입학정원 233명·AI융합학부 일반학생 45명, 계산 합계 없음
     kbu = next(k for k in items if k["id"] == "U2028-KBU-SUSI-TYPES")
     assert "입학정원 233명" in kbu["content"] and "AI융합학부 45" in kbu["content"] and "119명" not in kbu["content"]
+
+
+def test_given_group_zf_collected_when_built_then_four_universities_added_without_computed_totals():
+    # given: 2026-12-07 묶음 ZF 4곳(광주가톨릭·호남신학·송원·예수). 광신대는 시행계획 원문을 구하지 못해 없음. 송원대는 학교 사이트 출처로 다시 받음
+    # when
+    seed = plans.build()
+    items = seed["official_knowledge"]
+    univs = {k["title"].split(" 2028학년도")[0] for k in items}
+
+    # then: 4곳 포함, 보류 없음, 원문 안 충돌은 본문에 밝힘
+    assert {"광주가톨릭대학교", "호남신학대학교", "송원대학교", "예수대학교"} <= univs
+    assert "광신대학교" not in univs
+    assert seed["held"] == []
+    htus = next(k for k in items if k["id"] == "U2028-HTUS-SUSI-TYPES")
+    assert "수치 불일치" in htus["content"]
+    song = next(k for k in items if k["id"] == "U2028-SONGWON-JEONGSI-RATIO")
+    assert "나군" in song["content"] and "단정할 수 없" in song["content"]
