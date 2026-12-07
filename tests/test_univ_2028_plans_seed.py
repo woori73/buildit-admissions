@@ -135,7 +135,7 @@ def test_given_group_y_to_zb_collected_when_built_then_188_universities():
     ids = [k["id"] for k in items]
 
     # then: 188곳, id 중복 없음
-    assert len(univs) == 205
+    assert len(univs) == 208
     assert len(ids) == len(set(ids))
     assert {"경동대학교(메디컬)", "유원대학교(아산)", "부산가톨릭대학교", "제주국제대학교"} <= univs
     assert seed["held"] == []
@@ -156,9 +156,10 @@ def test_given_group_zf_collected_when_built_then_four_universities_added_withou
     assert "광신대학교" not in univs
     assert seed["held"] == []
     htus = next(k for k in items if k["id"] == "U2028-HTUS-SUSI-TYPES")
-    assert "수치 불일치" in htus["content"]
+    # ZI 재확인: 목회자추천자 행은 비율(%), 일반학생 행은 점수(최저/최고)라 단위가 다를 뿐 숫자 오류가 아님
+    assert "수치 불일치" not in htus["content"] and "표기 단위가 다름" in htus["content"]
     song = next(k for k in items if k["id"] == "U2028-SONGWON-JEONGSI-RATIO")
-    assert "나군" in song["content"] and "단정할 수 없" in song["content"]
+    assert "나군 일반(간호학과)" in song["content"] and "이월될 때 나군 인원은 원문에 없다" in song["content"]
 
 
 def test_given_group_zg_collected_when_built_then_only_knuh_added_and_no_computed_totals():
@@ -193,4 +194,27 @@ def test_given_group_zc_to_ze_collected_when_built_then_17_universities_added_wi
     gs = next(k for k in items if k["id"] == "U2028-GANGSEO-SUSI-TYPES")
     assert "수시 합계 245명" not in gs["content"] and "정원내 합계 277명" in gs["content"]
     scu = next(k for k in items if k["id"] == "U2028-SCU-SUSI-TYPES")
-    assert "원문 안 불일치" in scu["content"]
+    assert "두 표의 수시 합계가 다름" in scu["content"] and "=118" not in scu["content"]
+
+
+def test_given_group_zh_zi_collected_when_built_then_three_added_and_eight_replaced_without_computed_totals():
+    # given: 2026-12-07 묶음 ZH(원문 재수집 3곳)와 ZI(출처·내용 재확인 8곳, 기존 항목 교체)
+    # when
+    seed = plans.build()
+    items = seed["official_knowledge"]
+    univs = {k["title"].split(" 2028학년도")[0] for k in items}
+    ids = [k["id"] for k in items]
+
+    # then: 새 3곳 포함, 교체된 대학은 한 벌만, 계산 합계·풀이식 없음
+    assert {"수원가톨릭대학교", "한국침례신학대학교", "한국농수산대학교"} <= univs
+    assert len(ids) == len(set(ids))
+    assert seed["held"] == []
+    jesus = next(k for k in items if k["id"] == "U2028-JESUS-SUSI-TYPES")
+    assert jesus["source_url"].startswith("https://jesus.ac.kr/")
+    iccu = next(k for k in items if k["id"] == "U2028-ICCU-SUSI-TYPES")
+    assert "= 29명" not in iccu["content"] and "정원외 전형 숫자가 함께 적혀" in iccu["content"]
+    calvin = next(k for k in items if k["id"] == "U2028-CALVIN-SUSI-TYPES")
+    assert "수시 76명" not in calvin["content"]
+    dtu = next(k for k in items if k["id"] == "U2028-DTU-SUSI-TYPES")
+    assert "202.12.22" not in dtu["content"] and "22028" not in dtu["content"]
+    assert all("ZI 재확인" not in k["content"] for k in items)
