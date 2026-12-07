@@ -78,7 +78,7 @@ def test_given_group_j_to_n_collected_when_built_then_79_universities_with_campu
     assert len(univs) >= 79
     assert {"고려대학교(세종)", "연세대학교(미래)", "동국대학교(WISE)", "경인교육대학교"} <= univs
     assert "U2028-KOREA-SEJONG-SUSI-TYPES" in ids and "U2028-KMU-JEONGSI-RATIO" in ids
-    assert all(k["source_url"].startswith("https://") and "corecontact" not in k["source_url"]
+    assert all((k["source_url"].startswith("https://") or k["source_url"] in plans.HTTP_OK) and "corecontact" not in k["source_url"]
                for k in seed["official_knowledge"])
     assert seed["held"] == []
 
@@ -135,10 +135,9 @@ def test_given_group_y_to_zb_collected_when_built_then_188_universities():
     ids = [k["id"] for k in items]
 
     # then: 188곳, id 중복 없음
-    assert len(univs) == 188
+    assert len(univs) == 205
     assert len(ids) == len(set(ids))
     assert {"경동대학교(메디컬)", "유원대학교(아산)", "부산가톨릭대학교", "제주국제대학교"} <= univs
-    assert not {"루터대학교", "칼빈대학교"} & univs
     assert seed["held"] == []
     # 한국성서대: 원문 입학정원 233명·AI융합학부 일반학생 45명, 계산 합계 없음
     kbu = next(k for k in items if k["id"] == "U2028-KBU-SUSI-TYPES")
@@ -175,3 +174,23 @@ def test_given_group_zg_collected_when_built_then_only_knuh_added_and_no_compute
     assert seed["held"] == []
     knuh = next(k for k in items if k["id"] == "U2028-KNUH-SUSI-TYPES")
     assert "수시 정원내 64명" not in knuh["content"] and "합계 140" in knuh["content"]
+
+
+def test_given_group_zc_to_ze_collected_when_built_then_17_universities_added_with_http_exception_and_no_computed_totals():
+    # given: 2026-12-07 묶음 ZC~ZE 17곳. 루터대·칼빈대는 http 출처, 대신대는 네이버 에듀 호스팅 인쇄본이지만 대표가 그대로 싣기로 함
+    # when
+    seed = plans.build()
+    items = seed["official_knowledge"]
+    univs = {k["title"].split(" 2028학년도")[0] for k in items}
+
+    # then
+    assert {"장로회신학대학교", "서울기독대학교", "인천가톨릭대학교", "대전가톨릭대학교", "영남신학대학교", "루터대학교", "칼빈대학교", "대신대학교"} <= univs
+    assert seed["held"] == []
+    ltu = next(k for k in items if k["id"] == "U2028-LTU-SUSI-TYPES")
+    assert ltu["source_url"].startswith("http://")
+    calvin = next(k for k in items if k["id"] == "U2028-CALVIN-SUSI-TYPES")
+    assert "수시 76명" not in calvin["content"] and "정시 '다'군 12명" not in calvin["content"]
+    gs = next(k for k in items if k["id"] == "U2028-GANGSEO-SUSI-TYPES")
+    assert "수시 합계 245명" not in gs["content"] and "정원내 합계 277명" in gs["content"]
+    scu = next(k for k in items if k["id"] == "U2028-SCU-SUSI-TYPES")
+    assert "원문 안 불일치" in scu["content"]
