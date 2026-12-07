@@ -135,7 +135,7 @@ def test_given_group_y_to_zb_collected_when_built_then_188_universities():
     ids = [k["id"] for k in items]
 
     # then: 188곳, id 중복 없음
-    assert len(univs) == 208
+    assert len(univs) == 209
     assert len(ids) == len(set(ids))
     assert {"경동대학교(메디컬)", "유원대학교(아산)", "부산가톨릭대학교", "제주국제대학교"} <= univs
     assert seed["held"] == []
@@ -218,3 +218,20 @@ def test_given_group_zh_zi_collected_when_built_then_three_added_and_eight_repla
     dtu = next(k for k in items if k["id"] == "U2028-DTU-SUSI-TYPES")
     assert "202.12.22" not in dtu["content"] and "22028" not in dtu["content"]
     assert all("ZI 재확인" not in k["content"] for k in items)
+
+
+def test_given_group_zj_zk_collected_when_built_then_mtu_added_and_daeshin_source_replaced():
+    # given: 2026-12-07 묶음 ZJ(감리교신학대, 입학처 페이지 모집인원 표)와 ZK(대신대 입학처 HTML 원본으로 교체)
+    # when
+    seed = plans.build()
+    items = seed["official_knowledge"]
+
+    # then
+    mtu = [k for k in items if k["id"].startswith("U2028-MTU-")]
+    assert [k["id"] for k in mtu] == ["U2028-MTU-SUSI-TYPES"]
+    assert "계 137명" in mtu[0]["content"]
+    daeshin = [k for k in items if k["id"].startswith("U2028-DAESHIN-")]
+    assert len(daeshin) == 3
+    assert all(k["source_url"].startswith("https://www.daeshin.ac.kr/") for k in daeshin)
+    assert all("단어 자체가 없음" not in k["content"] for k in daeshin)
+    assert seed["held"] == []
