@@ -19,6 +19,11 @@
    "url": "https://www.youtube.com/watch?v=U_MfzVmVP_8",
    "published": "2026-12-06",
    "note": "정리본 '원본 링크'의 공유 꼬리(?si=)를 뺀 주소"
+  },
+  "39-bbc-korea-jatoe-5grade.md": {
+   "url": "https://www.youtube.com/watch?v=1SS0eJ1V47k",
+   "published": "2026-12-13",
+   "note": "자막 없음 — 설명문과 연합뉴스 기사·팩트체크로 확인"
   }
  },
  "hold_sections": {
@@ -78,6 +83,12 @@
  "title_overrides": {
   "37-primelab-school-alimi-highschool-choice.md": {
    "2.": "2. 학생 수 확인과 진로별 전략"
+  }
+ },
+ "trust_overrides": {
+  "39-bbc-korea-jatoe-5grade.md": {
+   "1.": "공식과 맞음",
+   "3.": "공식과 맞음"
   }
  }
 }

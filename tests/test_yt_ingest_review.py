@@ -212,3 +212,19 @@ def test_given_title_override_when_parsed_then_section_title_replaced(tmp_path):
 
     # then
     assert tip["title"] == "2. 학생 수 확인과 진로별 전략"
+
+
+def test_given_trust_override_when_parsed_then_label_replaced_only_for_that_section(tmp_path):
+    # given: 통계 절과 인터뷰 절이 있는 정리본, 통계 절만 '공식과 맞음'으로 바꾸는 설정
+    md = tmp_path / "95-x.md"
+    md.write_text("# 제목\n\n- 원본 영상: https://youtu.be/EEEEEEEEEEE\n- 채널: 채널마\n\n"
+                  "## 1. 통계\n\n- 학업중단자 수가 늘었다.\n\n## 2. 현장 목소리\n\n- 불안이 크다고 말한다.\n",
+                  encoding="utf-8")
+    meta = {"trust_overrides": {"95-x.md": {"1.": "공식과 맞음"}}}
+
+    # when
+    tips = ing.md_tips(str(md), meta)
+
+    # then
+    assert tips[0]["trust"] == ["CONSISTENT_WITH_OFFICIAL"]
+    assert tips[1]["trust"] == ["PERSONAL_OPINION"]

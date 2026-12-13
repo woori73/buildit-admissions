@@ -213,6 +213,8 @@ def md_tips(path: str, meta: dict) -> list[dict]:
     holds = meta.get("hold_sections", {}).get(name, {})
     drops = meta.get("drop_lines", {}).get(name, {})
     titles = meta.get("title_overrides", {}).get(name, {})
+    # 통계·공식 입장을 옮긴 절은 '개인 의견'이 아니므로 _meta.json trust_overrides로 표시를 바꾼다(2026-12-13 39번 BBC).
+    trusts = meta.get("trust_overrides", {}).get(name, {})
     tips, n = [], 0
     for title, lines in md_sections(text):
         lines = [ln for ln in lines if not any(key in ln for key in drops)]
@@ -225,7 +227,11 @@ def md_tips(path: str, meta: dict) -> list[dict]:
         clean = next((new for prefix, new in titles.items() if title.startswith(prefix)), clean)
         for i, chunk in enumerate(md_chunks(lines)):
             n += 1
-            trust = ["PREDICTION"] if MD_PREDICT.search(clean + " " + chunk) else ["PERSONAL_OPINION"]
+            forced = next((label for prefix, label in trusts.items() if title.startswith(prefix)), None)
+            if forced:
+                trust = trust_codes(forced)
+            else:
+                trust = ["PREDICTION"] if MD_PREDICT.search(clean + " " + chunk) else ["PERSONAL_OPINION"]
             if MD_CLAIM.search(chunk):
                 trust.append("UNVERIFIED_CLAIM")
             tips.append({"id": "YT-T-%s-%02d" % (vid, n), "video_id": vid, "url": url,
