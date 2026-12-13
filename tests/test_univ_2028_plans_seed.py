@@ -135,7 +135,8 @@ def test_given_group_y_to_zb_collected_when_built_then_188_universities():
     ids = [k["id"] for k in items]
 
     # then: 188곳, id 중복 없음
-    assert len(univs) == 209
+    # 2026-12-13 ZL 광신대·영산선학대 추가로 211곳
+    assert len(univs) == 211
     assert len(ids) == len(set(ids))
     assert {"경동대학교(메디컬)", "유원대학교(아산)", "부산가톨릭대학교", "제주국제대학교"} <= univs
     assert seed["held"] == []
@@ -153,7 +154,7 @@ def test_given_group_zf_collected_when_built_then_four_universities_added_withou
 
     # then: 4곳 포함, 보류 없음, 원문 안 충돌은 본문에 밝힘
     assert {"광주가톨릭대학교", "호남신학대학교", "송원대학교", "예수대학교"} <= univs
-    assert "광신대학교" not in univs
+    # 광신대는 2026-12-13 묶음 ZL에서 어디가 원문으로 추가됨(아래 ZL 테스트)
     assert seed["held"] == []
     htus = next(k for k in items if k["id"] == "U2028-HTUS-SUSI-TYPES")
     # ZI 재확인: 목회자추천자 행은 비율(%), 일반학생 행은 점수(최저/최고)라 단위가 다를 뿐 숫자 오류가 아님
@@ -238,4 +239,23 @@ def test_given_group_zj_zk_collected_when_built_then_mtu_added_and_daeshin_sourc
     assert len(daeshin) == 3
     assert all(k["source_url"].startswith("https://www.daeshin.ac.kr/") for k in daeshin)
     assert all("단어 자체가 없음" not in k["content"] for k in daeshin)
+    assert seed["held"] == []
+
+
+def test_given_group_zl_collected_when_built_then_kwangshin_and_youngsan_added_from_adiga():
+    # given: 2026-12-13 묶음 ZL(광신대 모집요강(안)·영산선학대 시행계획(안), 어디가 원문 대조)
+    # when
+    seed = plans.build()
+    items = seed["official_knowledge"]
+
+    # then
+    ks = sorted(k["id"] for k in items if k["id"].startswith("U2028-KWANGSHIN-"))
+    ys = sorted(k["id"] for k in items if k["id"].startswith("U2028-YOUNGSAN-"))
+    assert ks == ["U2028-KWANGSHIN-GRADE-CONVERSION", "U2028-KWANGSHIN-JEONGSI-RATIO",
+                  "U2028-KWANGSHIN-SUSI-MINIMUM", "U2028-KWANGSHIN-SUSI-TYPES"]
+    assert ys == ["U2028-YOUNGSAN-GRADE-CONVERSION", "U2028-YOUNGSAN-SUSI-MINIMUM", "U2028-YOUNGSAN-SUSI-TYPES"]
+    grade = next(k for k in items if k["id"] == "U2028-KWANGSHIN-GRADE-CONVERSION")
+    assert "1등급 600, 2등급 520, 3등급 440, 4등급 360, 5등급 280점" in grade["content"]
+    assert all(k["source_url"].startswith("https://www.adiga.kr/") for k in items
+               if k["id"].startswith(("U2028-KWANGSHIN-", "U2028-YOUNGSAN-")))
     assert seed["held"] == []
