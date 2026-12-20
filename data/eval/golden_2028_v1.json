@@ -1,0 +1,403 @@
+{
+ "version": "golden_2028_v1",
+ "created": "2026-12-13",
+ "note": "2028학년도 입시상담 검색 시험 30문항. expected_id는 데이터 시드 id, expected_title은 운영 DB 제목(검색 결과 sources.title과 대조). 정답 1건이 상위 근거에 있으면 통과.",
+ "items": [
+  {
+   "no": 1,
+   "question": "2028학년도 내신 5등급제에서 1등급은 상위 몇 %인가요?",
+   "expected_id": "R2028-NAESIN",
+   "expected_title": "2028학년도 대입 개편 — 고교 내신 5등급제(1등급 상위 10%)와 성취도 병기",
+   "prod_knowledge_id": 14069
+  },
+  {
+   "no": 2,
+   "question": "2028 수능도 5등급제인가요?",
+   "expected_id": "R2028-CSAT-SCORE",
+   "expected_title": "2028학년도 수능 성적 표기 — 국어·수학·탐구는 표준점수·백분위·등급, 영어·한국사는 등급만",
+   "prod_knowledge_id": 14076
+  },
+  {
+   "no": 3,
+   "question": "2028 수능에서 사회탐구와 과학탐구는 어떻게 보나요?",
+   "expected_id": "R2028-CSAT",
+   "expected_title": "2028학년도 통합형 수능 — 선택과목 폐지, 영역별 범위·문항 수·시간",
+   "prod_knowledge_id": 14070
+  },
+  {
+   "no": 4,
+   "question": "2028학년도 수능 시험일과 성적 통지일은?",
+   "expected_id": "R2028-CSAT-DATE",
+   "expected_title": "2028학년도 수능 시험일 — 2027년 11월 18일(목), 성적 통지 12월 10일(금)",
+   "prod_knowledge_id": 14084
+  },
+  {
+   "no": 5,
+   "question": "2028학년도 수시와 정시 모집 비율은?",
+   "expected_id": "R2028-SCALE",
+   "expected_title": "2028학년도 대학입학전형 시행계획 — 전체 348,789명, 수시 80.8%·정시 19.2%"
+  },
+  {
+   "no": 6,
+   "question": "2028학년도 수시 원서접수는 언제인가요?",
+   "expected_id": "R2028-ADMISSION-SCHEDULE",
+   "expected_title": "2028 대입 일정 — 수시 원서 2027.9.20~23 중 3일 이상, 정시 원서 2028.1.3~6",
+   "prod_knowledge_id": 14088
+  },
+  {
+   "no": 7,
+   "question": "2028학년도 학생부교과전형 모집인원은 몇 명인가요?",
+   "expected_id": "R2028-QUOTA-BY-TYPE",
+   "expected_title": "2028 전형유형별 모집인원 — 학생부교과 158,501명(45.4%), 학생부종합 84,806명(24.3%)",
+   "prod_knowledge_id": 14089
+  },
+  {
+   "no": 8,
+   "question": "2028학년도 의대 정원은 몇 명인가요?",
+   "expected_id": "R2028-MED-QUOTA-2028-2031",
+   "expected_title": "의대 정원 2028~2031학년도 3,671명 — 2024년 대비 613명 증원(서울 8개 대학 제외)",
+   "prod_knowledge_id": 14091
+  },
+  {
+   "no": 9,
+   "question": "지역의사선발전형은 무엇이고 몇 명 뽑나요?",
+   "expected_id": "R2028-MED-REGIONAL",
+   "expected_title": "지역의사선발전형 — 2027학년도 490명 신설, 2028~2031학년도 매년 613명 선발 예정, 10년 지역 근무",
+   "prod_knowledge_id": 14081
+  },
+  {
+   "no": 10,
+   "question": "2028 수능 탐구 문항 수와 시험 시간은?",
+   "expected_id": "R2028-CSAT-SPEC-KICE",
+   "expected_title": "2028 수능 문항·배점 세부 — 탐구 25문항 50점(1.5·2·2.5점), 제2외국어/한문 20문항 30분",
+   "prod_knowledge_id": 14086
+  },
+  {
+   "no": 11,
+   "question": "서울대 2028 수시 수능최저 있나요?",
+   "expected_id": "U2028-SNU-SUSI-MINIMUM",
+   "expected_title": "서울대학교 2028학년도 수시 수능최저학력기준",
+   "prod_knowledge_id": 14099
+  },
+  {
+   "no": 12,
+   "question": "서울대 2028 정시에서 교과평가는 어떻게 반영하나요?",
+   "expected_id": "U2028-SNU-JEONGSI-RATIO",
+   "expected_title": "서울대학교 2028학년도 정시 영역별 반영비율·학생부 반영"
+  },
+  {
+   "no": 13,
+   "question": "서울대 2028 권장과목 알려 주세요",
+   "expected_id": "U2028-SNU-RECOMMENDED-COURSES",
+   "expected_title": "서울대학교 2028학년도 권장과목(전공 연계 과목)",
+   "prod_knowledge_id": 14102
+  },
+  {
+   "no": 14,
+   "question": "연세대 2028 논술전형 수능최저가 생겼나요?",
+   "expected_id": "U2028-YONSEI-SUSI-MINIMUM",
+   "expected_title": "연세대학교 2028학년도 수시 수능최저학력기준",
+   "prod_knowledge_id": 14105
+  },
+  {
+   "no": 15,
+   "question": "연세대 2028 수시 전형별 모집인원은?",
+   "expected_id": "U2028-YONSEI-SUSI-TYPES",
+   "expected_title": "연세대학교 2028학년도 전형과 모집인원",
+   "prod_knowledge_id": 14104
+  },
+  {
+   "no": 16,
+   "question": "고려대 2028 학교추천전형 수능최저 있나요?",
+   "expected_id": "U2028-KOREA-SUSI-MINIMUM",
+   "expected_title": "고려대학교 2028학년도 수시 수능최저학력기준",
+   "prod_knowledge_id": 14111
+  },
+  {
+   "no": 17,
+   "question": "고려대 2028 정시 교과우수 반영 방법은?",
+   "expected_id": "U2028-KOREA-JEONGSI-RATIO",
+   "expected_title": "고려대학교 2028학년도 정시 영역별 반영비율·학생부 반영"
+  },
+  {
+   "no": 18,
+   "question": "서강대 2028 5등급 내신 반영 방법은?",
+   "expected_id": "U2028-SOGANG-GRADE-CONVERSION",
+   "expected_title": "서강대학교 2028학년도 5등급 내신 반영 방법",
+   "prod_knowledge_id": 14166
+  },
+  {
+   "no": 19,
+   "question": "성균관대 2028 정시 영역별 반영비율은?",
+   "expected_id": "U2028-SKKU-JEONGSI-RATIO",
+   "expected_title": "성균관대학교 2028학년도 정시 영역별 반영비율·학생부 반영",
+   "prod_knowledge_id": 14119
+  },
+  {
+   "no": 20,
+   "question": "한양대 2028 수시 수능최저학력기준은?",
+   "expected_id": "U2028-HANYANG-SUSI-MINIMUM",
+   "expected_title": "한양대학교 2028학년도 수시 수능최저학력기준",
+   "prod_knowledge_id": 14122
+  },
+  {
+   "no": 21,
+   "question": "중앙대 2028 2027 대비 바뀐 점은?",
+   "expected_id": "U2028-CAU-CHANGES",
+   "expected_title": "중앙대학교 2028학년도 2027 대비 바뀐 점",
+   "prod_knowledge_id": 14175
+  },
+  {
+   "no": 22,
+   "question": "경희대 2028 수시 전형과 모집인원은?",
+   "expected_id": "U2028-KHU-SUSI-TYPES",
+   "expected_title": "경희대학교 2028학년도 전형과 모집인원",
+   "prod_knowledge_id": 14128
+  },
+  {
+   "no": 23,
+   "question": "이화여대 2028 내신 등급별 점수는?",
+   "expected_id": "U2028-EWHA-GRADE-CONVERSION",
+   "expected_title": "이화여자대학교 2028학년도 5등급 내신 반영 방법"
+  },
+  {
+   "no": 24,
+   "question": "건국대 2028 정시 반영비율 알려 주세요",
+   "expected_id": "U2028-KONKUK-JEONGSI-RATIO",
+   "expected_title": "건국대학교 2028학년도 정시 영역별 반영비율·학생부 반영",
+   "prod_knowledge_id": 14141
+  },
+  {
+   "no": 25,
+   "question": "부산대 2028 수시 수능최저는?",
+   "expected_id": "U2028-PNU-SUSI-MINIMUM",
+   "expected_title": "부산대학교 2028학년도 수시 수능최저학력기준",
+   "prod_knowledge_id": 15126
+  },
+  {
+   "no": 26,
+   "question": "경북대 2028 수시 모집인원은?",
+   "expected_id": "U2028-KNU-SUSI-TYPES",
+   "expected_title": "경북대학교 2028학년도 전형과 모집인원",
+   "prod_knowledge_id": 15097
+  },
+  {
+   "no": 27,
+   "question": "인하대 2028 5등급 내신 반영은?",
+   "expected_id": "U2028-INHA-GRADE-CONVERSION",
+   "expected_title": "인하대학교 2028학년도 5등급 내신 반영 방법",
+   "prod_knowledge_id": 14456
+  },
+  {
+   "no": 28,
+   "question": "가천대 2028 바뀐 점은?",
+   "expected_id": "U2028-GACHON-CHANGES",
+   "expected_title": "가천대학교 2028학년도 2027 대비 바뀐 점",
+   "prod_knowledge_id": 14463
+  },
+  {
+   "no": 29,
+   "question": "광신대 2028 수시 모집인원은?",
+   "expected_id": "U2028-KWANGSHIN-SUSI-TYPES",
+   "expected_title": "광신대학교 2028학년도 전형과 모집인원",
+   "prod_knowledge_id": 15860
+  },
+  {
+   "no": 30,
+   "question": "감리교신학대 2028 정시 반영비율은?",
+   "expected_id": "U2028-MTU-JEONGSI-RATIO",
+   "expected_title": "감리교신학대학교 2028학년도 정시 영역별 반영비율·학생부 반영",
+   "prod_knowledge_id": 15856
+  }
+ ],
+ "runs": [
+  {
+   "date": "2026-12-13",
+   "method": "운영 /api/admin/admissions/retrieval-check, academicYear=2028, 5문항씩",
+   "pass_in_sources": 26,
+   "top1": 14,
+   "results": [
+    {
+     "no": 1,
+     "rank": 1,
+     "sources": 1,
+     "top_when_missed": null
+    },
+    {
+     "no": 2,
+     "rank": 5,
+     "sources": 6,
+     "top_when_missed": null
+    },
+    {
+     "no": 3,
+     "rank": 4,
+     "sources": 4,
+     "top_when_missed": null
+    },
+    {
+     "no": 4,
+     "rank": 1,
+     "sources": 2,
+     "top_when_missed": null
+    },
+    {
+     "no": 5,
+     "rank": null,
+     "sources": null,
+     "top_when_missed": "2028학년도 대입 개편 — 고교 내신 5등급제(1등급 상위 10%)와 성취도 병기"
+    },
+    {
+     "no": 6,
+     "rank": 1,
+     "sources": 5,
+     "top_when_missed": null
+    },
+    {
+     "no": 7,
+     "rank": 1,
+     "sources": 1,
+     "top_when_missed": null
+    },
+    {
+     "no": 8,
+     "rank": 3,
+     "sources": 4,
+     "top_when_missed": null
+    },
+    {
+     "no": 9,
+     "rank": 2,
+     "sources": 2,
+     "top_when_missed": null
+    },
+    {
+     "no": 10,
+     "rank": 5,
+     "sources": 6,
+     "top_when_missed": null
+    },
+    {
+     "no": 11,
+     "rank": 3,
+     "sources": 3,
+     "top_when_missed": null
+    },
+    {
+     "no": 12,
+     "rank": null,
+     "sources": null,
+     "top_when_missed": "남서울대학교 2028학년도 2027 대비 바뀐 점"
+    },
+    {
+     "no": 13,
+     "rank": 2,
+     "sources": 2,
+     "top_when_missed": null
+    },
+    {
+     "no": 14,
+     "rank": 2,
+     "sources": 4,
+     "top_when_missed": null
+    },
+    {
+     "no": 15,
+     "rank": 3,
+     "sources": 4,
+     "top_when_missed": null
+    },
+    {
+     "no": 16,
+     "rank": 2,
+     "sources": 2,
+     "top_when_missed": null
+    },
+    {
+     "no": 17,
+     "rank": null,
+     "sources": null,
+     "top_when_missed": "고려대학교 2028학년도 5등급 내신 반영 방법"
+    },
+    {
+     "no": 18,
+     "rank": 1,
+     "sources": 2,
+     "top_when_missed": null
+    },
+    {
+     "no": 19,
+     "rank": 2,
+     "sources": 2,
+     "top_when_missed": null
+    },
+    {
+     "no": 20,
+     "rank": 1,
+     "sources": 1,
+     "top_when_missed": null
+    },
+    {
+     "no": 21,
+     "rank": 1,
+     "sources": 3,
+     "top_when_missed": null
+    },
+    {
+     "no": 22,
+     "rank": 1,
+     "sources": 1,
+     "top_when_missed": null
+    },
+    {
+     "no": 23,
+     "rank": null,
+     "sources": null,
+     "top_when_missed": "이화여자대학교 2028학년도 정시 영역별 반영비율·학생부 반영"
+    },
+    {
+     "no": 24,
+     "rank": 1,
+     "sources": 1,
+     "top_when_missed": null
+    },
+    {
+     "no": 25,
+     "rank": 3,
+     "sources": 3,
+     "top_when_missed": null
+    },
+    {
+     "no": 26,
+     "rank": 1,
+     "sources": 1,
+     "top_when_missed": null
+    },
+    {
+     "no": 27,
+     "rank": 1,
+     "sources": 1,
+     "top_when_missed": null
+    },
+    {
+     "no": 28,
+     "rank": 1,
+     "sources": 1,
+     "top_when_missed": null
+    },
+    {
+     "no": 29,
+     "rank": 1,
+     "sources": 1,
+     "top_when_missed": null
+    },
+    {
+     "no": 30,
+     "rank": 1,
+     "sources": 1,
+     "top_when_missed": null
+    }
+   ]
+  }
+ ]
+}
